@@ -6,6 +6,19 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.17] - 2026-11-30
+
+### Changed
+
+- New typefaces to download for Korean and Japanese translations: choose one in Settings › Appearance › Translation Typeface; it is used on screen and in the exported PDF.
+- With your own API, you can set a limit of requests per minute (RPM), so the service does not turn requests away.
+- Reading uses fewer resources.
+- Typing a note is smoother.
+
+### Fixed
+
+- on Windows, text was blurred and doubled in dark mode.
+
 ## [0.8.16] - 2026-11-27
 
 ### Changed
