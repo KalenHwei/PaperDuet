@@ -30,7 +30,7 @@
 
 <p align="center">
   <strong>PaperDuet pomaga porządkować, studiować i rozumieć każdy artykuł.</strong><br>
-  Sześć modeli tłumaczeniowych AI typu open source działa na Twoim komputerze, możesz też podłączyć API online.<br>
+  Siedem modeli tłumaczeniowych AI typu open source działa na Twoim komputerze, możesz też podłączyć API online.<br>
   Za darmo i bez rejestracji!
 </p>
 
@@ -42,7 +42,7 @@ PaperDuet to narzędzie do porządkowania, studiowania i rozumienia artykułów:
   <img src="assets/pl/open.gif" width="880" alt="PaperDuet tłumaczy Attention Is All You Need od zera: najpierw spis treści na pasku bocznym staje się polski, potem tytuł i streszczenie prawej strony pojawiają się po polsku w miejscu, w którym są w oryginale">
 </p>
 
-Upuść plik PDF, a tłumaczenie się zacznie. Najpierw nagłówki: spis treści na pasku bocznym od razu jest po polsku i widać, jak zbudowany jest artykuł; potem tytuł, streszczenie i wstęp. Sześć otwartych modeli tłumaczących działa na Twoim komputerze, można też podłączyć internetowe API.
+Upuść plik PDF, a tłumaczenie się zacznie. Najpierw nagłówki: spis treści na pasku bocznym od razu jest po polsku i widać, jak zbudowany jest artykuł; potem tytuł, streszczenie i wstęp. Siedem otwartych modeli tłumaczących działa na Twoim komputerze, można też podłączyć internetowe API.
 
 ## Twoja biblioteka to Twoje gwiaździste niebo
 
@@ -109,14 +109,14 @@ Gdy cały artykuł jest przetłumaczony, pierścień na pasku narzędzi zmienia 
   <img src="docs/images/screenshot-dark.png" width="880" alt="PaperDuet w ciemnym motywie: strona 3 ze schematem Transformera po lewej i po prawej, żółte i zielone wyróżnienie w oryginale i w tłumaczeniu oraz dwujęzyczny spis treści na pasku bocznym">
 </p>
 
-## Sześć modeli, wszystkie na Twoim komputerze
+## Siedem modeli, wszystkie na Twoim komputerze
 
 Wybierz model przy pierwszym uruchomieniu PaperDuet, a zmienisz go w dowolnej chwili w Ustawieniach › Model › Zmień model. Wszystkie są stworzone do tłumaczenia i po pobraniu działają całkowicie offline.
 
 | Model | Twórca | Rozmiar | Kiedy wybrać |
 | --- | --- | --- | --- |
-| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) **(zalecany)** | Zespół Index z bilibili | 2.1 GB | Najlepszy wszechstronny wybór; kontrole i glosariusz PaperDuet są dostrojone właśnie do niego |
-| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | Tencent Hunyuan | 1.3 GB | Szybki i lekki |
+| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(zalecany)** | Tencent Hunyuan | 1.3 GB | Szybki i lekki |
+| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | Zespół Index z bilibili | 2.1 GB | Najlepszy wszechstronny wybór; kontrole i glosariusz PaperDuet są dostrojone właśnie do niego |
 | [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | Szybki i lekki |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Gdy tłumaczenie ma być bliskie oryginałowi |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Słabsze komputery: najmniejszy i najszybszy |
@@ -191,7 +191,7 @@ H, N i klawisze od 1 do 5 działają na zaznaczonym tekście. W systemach Window
 
 ### Który model wybrać?
 
-Zacznij od Index-Translate-2B. Jeśli zależy Ci na szybkości, wybierz Hy-MT2-1.8B. Po najpłynniejsze tłumaczenie na komputerze z 16 GB pamięci lub więcej sięgnij po Hy-MT2-7B. Jeśli komputer sobie nie radzi, wybierz „Użyj API”.
+Zacznij od Hy-MT3-1.8B. Po najpłynniejsze tłumaczenie na komputerze z 16 GB pamięci lub więcej sięgnij po Hy-MT2-7B. Jeśli komputer sobie nie radzi, wybierz „Użyj API”.
 
 ### Czy PaperDuet jest bezpłatny?
 
@@ -203,6 +203,7 @@ Tak, do osobistej nauki i badań, a także dla uczelni, szkół, instytutów bad
 
 ## Historia zmian
 
+- **0.8.18** (2026-12-02): PaperDuet 0.8.18 już jest🎉! Nowość: Terminy wspólne. W panelu Glosariusz artykułu kliknij „＋” za angielskim terminem, aby dodać jego tłumaczenie do terminów wspólnych; od tej pory jest używane przy tłumaczeniu wszystkich artykułów. Kliknij „Terminy wspólne” na Półce, aby przeglądać, dodawać, edytować i eksportować własne terminy. Nowość: własne kategorie. Wybierz do nich artykuły przez wyszukiwanie (użytkownicy PaperDuet Pro i własnego API mogą szukać z pomocą AI). Jeden artykuł może być w kilku kategoriach jednocześnie. Domyślnym modelem tłumaczenia dla nowych użytkowników jest teraz Hy-MT3-1.8B. Podczas pobierania aktualizacji widać stan połączenia, postęp i prędkość pobierania. Lepsze tłumaczenie przypisów w artykułach humanistycznych i społecznych; przypisy już na siebie nie nachodzą. Naprawiono: na niektórych komputerach z Windows nie dało się otworzyć plików PDF. Naprawiono: adnotacje po stronie tłumaczenia czasem się nie pokazywały, ponowne tłumaczenie po zmianie terminu nie działało, a część przetłumaczonego tekstu była szara.
 - **0.8.17** (2026-11-30): PaperDuet 0.8.17 już jest🎉! Nowe kroje pisma do pobrania dla tłumaczeń na koreański i japoński: wybierz w Ustawienia › Wygląd › Krój pisma tłumaczenia; jest używany na ekranie i w eksportowanym PDF. Przy własnym API można ustawić limit żądań na minutę (RPM), aby usługa ich nie odrzucała. Czytanie zużywa mniej zasobów. Pisanie notatek jest płynniejsze. Naprawiono: w systemie Windows tekst w trybie ciemnym był rozmyty i zdwojony.
 - **0.8.16** (2026-11-27): PaperDuet 0.8.16 już jest🎉! Nowość: zapisywanie po przetłumaczeniu – włącz w Ustawienia › Tłumaczenie. Można wkleić kilka linków arXiv naraz – pobierają się w kolejce; żółty znacznik na Półce pokazuje kolejkę i pozwala wstrzymać lub anulować. Nowy lokalny model tłumaczenia: Tencent Hunyuan Hy-MT3-1.8B. Nowość w menu kontekstowym artykułu: Oznacz jako przeczytane. Lepszy przycisk AI w polu wyszukiwania: widoczny przy modelu online (Twoje API lub PaperDuet Pro). Lepszy wskaźnik postępu tłumaczenia. Lepsze rozpoznawanie artykułów dwukolumnowych. Naprawiono: po „Przetłumacz ponownie” obrazy wzorów były przesunięte. Naprawiono: w niektórych językach tekst w Ustawieniach nakładał się na siebie.
 - **0.8.15** (2026-11-24): PaperDuet 0.8.15 już jest🎉! Lepsze pole wyszukiwania: włącz przycisk AI po prawej, opisz szukany artykuł jednym zdaniem i naciśnij Enter. Z modelem online (Twoje API lub PaperDuet Pro) artykuł jest czytany w całości, gdy trafia do biblioteki: streszczenie i kluczowe punkty, automatyczna klasyfikacja i grupowanie, a podobne artykuły są łączone w Przestrzeni. Można to wyłączyć w Ustawieniach. Lepszy postęp czytania: liczony jest według rzeczywistego czasu czytania, a przeczytany artykuł zamienia się w małą iskierkę. Lepszy PaperDuet Pro: strona konta z użyciem w tym miesiącu i zmianą hasła. Lepsze modele lokalne: po zakończeniu tłumaczenia pamięć jest zwalniana. Lepsze rozpoznawanie śródtytułów. Naprawiono: w niektórych artykułach IEEE w tłumaczeniu zostawał tekst oryginału, a słowa nakładały się na siebie. Naprawiono: ponownie otwarty, przetłumaczony już artykuł stale pokazywał „Przygotowywanie tłumaczenia”. Naprawiono: w systemie Windows aktualizacja mogła zatrzymać się na komunikacie „nie można zapisać ggml-base.dll”. Naprawiono: w systemie Windows wyeksportowanego pliku nie dało się pokazać w Eksploratorze plików.

@@ -30,7 +30,7 @@
 
 <p align="center">
   <strong>PaperDuet helps you manage, study and understand every paper you read.</strong><br>
-  Six open-source AI translation models run on your computer, or connect an online API.<br>
+  Seven open-source AI translation models run on your computer, or connect an online API.<br>
   Free to use, no sign-up needed!
 </p>
 
@@ -42,7 +42,7 @@ PaperDuet is a tool for managing, studying and understanding papers: the origina
   <img src="assets/en/open.gif" width="880" alt="PaperDuet translating Attention Is All You Need from scratch: the outline in the sidebar turns Chinese first, then the title and the abstract of the right-hand page appear in Chinese where the original has them">
 </p>
 
-Drop a PDF in and translation starts. The headings come first, so the outline in the sidebar is in your language at once and you can see how the paper is built; the title, the abstract and the introduction follow. Six open-source translation models run on your computer, or you can connect an online API.
+Drop a PDF in and translation starts. The headings come first, so the outline in the sidebar is in your language at once and you can see how the paper is built; the title, the abstract and the introduction follow. Seven open-source translation models run on your computer, or you can connect an online API.
 
 ## Your library is your night sky
 
@@ -109,13 +109,14 @@ When the whole paper is translated, the ring in the toolbar turns into a green c
   <img src="docs/images/screenshot-dark.png" width="880" alt="PaperDuet in dark appearance: page 3 with the Transformer diagram on both sides, a yellow and a green highlight on the original and on the translation, and the bilingual outline in the sidebar">
 </p>
 
-## Six models, all on your computer
+## Seven models, all on your computer
 
 Pick a model the first time you open PaperDuet, and switch anytime in Settings › Model › Change Model. Every one of them is built for translation and runs fully offline once it is downloaded.
 
 | Model | By | Size | Best for |
 | --- | --- | --- | --- |
-| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) **(recommended)** | bilibili Index team | 2.1 GB | The best all-rounder, tuned for PaperDuet's checks and glossary |
+| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(recommended)** | Tencent Hunyuan | 1.3 GB | Fast and light |
+| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | bilibili Index team | 2.1 GB | The best all-rounder, tuned for PaperDuet's checks and glossary |
 | [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | Fast and light |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Translations that stay close to the source |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Modest computers: the smallest and fastest |
@@ -190,7 +191,7 @@ H, N and 1 to 5 work on selected text. On Windows and Linux, use Ctrl for ⌘ an
 
 ### Which model should I choose?
 
-Start with Index-Translate-2B. For more speed, pick Hy-MT2-1.8B. For the most fluent Chinese on a computer with 16 GB of memory or more, pick Hy-MT2-7B. If your computer struggles, pick **Use an API**.
+Start with Hy-MT3-1.8B. For the most fluent Chinese on a computer with 16 GB of memory or more, pick Hy-MT2-7B. If your computer struggles, pick **Use an API**.
 
 ### Is it free?
 
@@ -202,6 +203,7 @@ Yes, for personal study and research, and for universities, schools, research in
 
 ## Changelog
 
+- **0.8.18** (2026-12-02): PaperDuet 0.8.18 is here🎉! New: Global Terms. In a paper’s Glossary panel, click “＋” after an English term to add its translation to Global Terms; from then on, every paper is translated with it. Click “Global Terms” on the Shelf to view, add, edit and export your own terms. New: custom categories. Pick the papers to put in by searching (PaperDuet Pro and API users can search with AI). A paper can be in several categories at once. Hy-MT3-1.8B is now the default translation model for new users. While an update downloads, its connection status, progress and download speed are shown. Better footnote translation in humanities and social science papers; footnotes no longer overlap. Fixed: on some Windows computers, PDFs could not be opened. Fixed: annotations on the translation side sometimes did not show, retranslating after changing a term had no effect, and some translated text looked gray.
 - **0.8.17** (2026-11-30): PaperDuet 0.8.17 is here🎉! New typefaces to download for Korean and Japanese translations: choose one in Settings › Appearance › Translation Typeface; it is used on screen and in the exported PDF. With your own API, you can set a limit of requests per minute (RPM), so the service does not turn requests away. Reading uses fewer resources. Typing a note is smoother. Fixed: on Windows, text was blurred and doubled in dark mode.
 - **0.8.16** (2026-11-27): PaperDuet 0.8.16 is here🎉! New: save after translating. Turn it on in Settings › Translation. Several arXiv links can be pasted at once and are downloaded in a queue; the yellow mark on the Shelf shows the queue and lets you pause or cancel. New local translation model: Tencent Hunyuan Hy-MT3-1.8B. New in a paper’s right-click menu: Mark as Read. A better AI button in the search field: it is shown with an online model (your API or PaperDuet Pro). A better translation progress ring. Two-column papers are laid out better. Fixed: formula images were out of place after Retranslate. Fixed: text overlapped in Settings in some languages.
 - **0.8.15** (2026-11-24): PaperDuet 0.8.15 is here🎉! A better search field: light the AI button at its right, describe the paper you want in a sentence, then press Enter. With an online model (your API or PaperDuet Pro), a paper is read through when it comes into the library: a summary and key points are written, it is filed and grouped by itself, and papers alike are joined in the Space. You can turn this off in Settings. Better reading progress: it now follows the time you actually spend reading, and a paper read through turns into a small spark. A better PaperDuet Pro: a new account page with this month’s usage and a way to change your password. Better local models: their memory is given back once a translation is finished. Section headings are recognized better. Fixed: in some IEEE papers, the original text was left inside the translation and words overlapped. Fixed: a paper already translated, opened again, kept saying “Preparing to translate”. Fixed: on Windows, an update could stop with “ggml-base.dll could not be written”. Fixed: on Windows, an exported file could not be shown in File Explorer.

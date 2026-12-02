@@ -30,7 +30,7 @@
 
 <p align="center">
   <strong>PaperDuet hilft dir, jedes Paper zu verwalten, zu lernen und zu verstehen.</strong><br>
-  Sechs Open-Source-KI-Übersetzungsmodelle laufen auf deinem Computer, oder du bindest eine Online-API an.<br>
+  Sieben Open-Source-KI-Übersetzungsmodelle laufen auf deinem Computer, oder du bindest eine Online-API an.<br>
   Kostenlos, ohne Anmeldung!
 </p>
 
@@ -42,7 +42,7 @@ PaperDuet ist ein Werkzeug zum Verwalten, Lernen und Verstehen von Papern: Origi
   <img src="assets/de/open.gif" width="880" alt="PaperDuet übersetzt Attention Is All You Need von Grund auf: Zuerst wird die Gliederung in der Seitenleiste deutsch, dann erscheinen Titel und Abstract der rechten Seite auf Deutsch an der Stelle, an der sie im Original stehen">
 </p>
 
-PDF hineinziehen, und die Übersetzung beginnt. Zuerst kommen die Überschriften: Die Gliederung in der Seitenleiste ist sofort deutsch, und du siehst, wie das Paper aufgebaut ist; es folgen Titel, Abstract und Einleitung. Sechs quelloffene Übersetzungsmodelle laufen auf deinem Computer, oder du bindest eine Online-API an.
+PDF hineinziehen, und die Übersetzung beginnt. Zuerst kommen die Überschriften: Die Gliederung in der Seitenleiste ist sofort deutsch, und du siehst, wie das Paper aufgebaut ist; es folgen Titel, Abstract und Einleitung. Sieben quelloffene Übersetzungsmodelle laufen auf deinem Computer, oder du bindest eine Online-API an.
 
 ## Deine Bibliothek ist dein Sternenhimmel
 
@@ -109,14 +109,14 @@ Ist das ganze Paper übersetzt, wird der Ring in der Symbolleiste zum grünen Ha
   <img src="docs/images/screenshot-dark.png" width="880" alt="PaperDuet im dunklen Erscheinungsbild: Seite 3 mit dem Transformer-Diagramm auf beiden Seiten, je eine gelbe und eine grüne Hervorhebung im Original und in der Übersetzung, und das zweisprachige Inhaltsverzeichnis in der Seitenleiste">
 </p>
 
-## Sechs Modelle, alle auf deinem Computer
+## Sieben Modelle, alle auf deinem Computer
 
 Wähle beim ersten Start von PaperDuet ein Modell und wechsle jederzeit unter Einstellungen › Modell › Modell wechseln. Alle sind für die Übersetzung gebaut und laufen nach dem Download komplett offline.
 
 | Modell | Von | Größe | Am besten für |
 | --- | --- | --- | --- |
-| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) **(empfohlen)** | bilibili-Index-Team | 2.1 GB | Der beste Allrounder, abgestimmt auf die Prüfungen und das Glossar von PaperDuet |
-| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | Tencent Hunyuan | 1.3 GB | Schnell und leicht |
+| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(empfohlen)** | Tencent Hunyuan | 1.3 GB | Schnell und leicht |
+| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | bilibili-Index-Team | 2.1 GB | Der beste Allrounder, abgestimmt auf die Prüfungen und das Glossar von PaperDuet |
 | [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | Schnell und leicht |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Übersetzungen nah am Ausgangstext |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Einfachere Computer: das kleinste und schnellste |
@@ -191,7 +191,7 @@ H, N und 1 bis 5 wirken auf markierten Text. Unter Windows und Linux steht Strg 
 
 ### Welches Modell soll ich nehmen?
 
-Fang mit Index-Translate-2B an. Für mehr Tempo nimm Hy-MT2-1.8B. Für die flüssigsten Übersetzungen auf einem Computer mit 16 GB Arbeitsspeicher oder mehr nimm Hy-MT2-7B. Ist dein Computer überfordert, wähle „API verwenden“.
+Fang mit Hy-MT3-1.8B an. Für die flüssigsten Übersetzungen auf einem Computer mit 16 GB Arbeitsspeicher oder mehr nimm Hy-MT2-7B. Ist dein Computer überfordert, wähle „API verwenden“.
 
 ### Ist es kostenlos?
 
@@ -203,6 +203,7 @@ Ja, für persönliches Lernen und Forschen sowie für Universitäten, Schulen, F
 
 ## Änderungen
 
+- **0.8.18** (2026-12-02): PaperDuet 0.8.18 ist da🎉! Neu: Globale Begriffe. Klicke im Glossar eines Papers auf „＋“ hinter einem englischen Begriff, um seine Übersetzung zu den globalen Begriffen hinzuzufügen; danach wird sie beim Übersetzen jedes Papers verwendet. Über „Globale Begriffe“ im Regal kannst du eigene Begriffe ansehen, hinzufügen, bearbeiten und exportieren. Neu: eigene Kategorien. Wähle per Suche die Paper aus, die hineinsollen (mit PaperDuet Pro oder deiner API auch per KI-Suche). Ein Paper kann in mehreren Kategorien zugleich sein. Neue Nutzer bekommen jetzt Hy-MT3-1.8B als Standard-Übersetzungsmodell. Beim Laden eines Updates werden Verbindungsstatus, Fortschritt und Geschwindigkeit angezeigt. Bessere Übersetzung von Fußnoten in geistes- und sozialwissenschaftlichen Papers; Fußnoten überlappen sich nicht mehr. Behoben: Auf manchen Windows-Computern ließen sich PDFs nicht öffnen. Behoben: Anmerkungen auf der Übersetzungsseite wurden manchmal nicht angezeigt, Neu übersetzen nach dem Ändern eines Begriffs wirkte nicht, und manche übersetzten Texte wirkten grau.
 - **0.8.17** (2026-11-30): PaperDuet 0.8.17 ist da🎉! Neue Schriften zum Laden für koreanische und japanische Übersetzungen: unter Einstellungen › Darstellung › Schrift der Übersetzung wählen; sie wird am Bildschirm und im exportierten PDF verwendet. Mit deiner eigenen API kannst du ein Limit für Anfragen pro Minute (RPM) setzen, damit der Dienst keine Anfragen abweist. Das Lesen braucht weniger Ressourcen. Notizen lassen sich flüssiger tippen. Behoben: Unter Windows war Text im dunklen Modus unscharf und doppelt.
 - **0.8.16** (2026-11-27): PaperDuet 0.8.16 ist da🎉! Neu: Nach dem Übersetzen sichern – einzuschalten unter Einstellungen › Übersetzung. Mehrere arXiv-Links lassen sich auf einmal einfügen und werden der Reihe nach geladen; die gelbe Markierung im Regal zeigt die Warteschlange und erlaubt Anhalten oder Abbrechen. Neues lokales Übersetzungsmodell: Tencent Hunyuan Hy-MT3-1.8B. Neu im Kontextmenü eines Papers: Als gelesen markieren. Bessere KI-Taste im Suchfeld: Sie erscheint mit einem Online-Modell (deine API oder PaperDuet Pro). Bessere Fortschrittsanzeige der Übersetzung. Zweispaltige Paper werden besser erkannt. Behoben: Nach „Neu übersetzen“ saßen Formelbilder an der falschen Stelle. Behoben: In manchen Sprachen überlagerte sich Text in den Einstellungen.
 - **0.8.15** (2026-11-24): PaperDuet 0.8.15 ist da🎉! Besseres Suchfeld: Schalte rechts die KI-Taste ein, beschreibe das gesuchte Paper in einem Satz und drücke Enter. Mit einem Online-Modell (deine API oder PaperDuet Pro) wird ein Paper ganz gelesen, sobald es in die Bibliothek kommt: Zusammenfassung und Kernpunkte, automatisches Einordnen und Gruppieren, und ähnliche Paper werden im Raum verbunden. In den Einstellungen abschaltbar. Besserer Lesefortschritt: Er richtet sich nach der tatsächlich gelesenen Zeit, und ein fertig gelesenes Paper wird zu einem kleinen Funken. Besseres PaperDuet Pro: eine Kontoseite mit dem Verbrauch des Monats und der Passwortänderung. Bessere lokale Modelle: Nach der Übersetzung wird der Speicher wieder freigegeben. Zwischenüberschriften werden besser erkannt. Behoben: In manchen IEEE-Papern blieb Originaltext in der Übersetzung stehen und Wörter überlagerten sich. Behoben: Ein fertig übersetztes Paper zeigte beim erneuten Öffnen dauerhaft „Übersetzung wird vorbereitet“. Behoben: Unter Windows konnte ein Update mit „ggml-base.dll kann nicht geschrieben werden“ abbrechen. Behoben: Unter Windows ließ sich eine exportierte Datei nicht im Datei-Explorer anzeigen.

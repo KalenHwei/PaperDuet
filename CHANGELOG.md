@@ -6,6 +6,24 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.18] - 2026-12-02
+
+### Added
+
+- Global Terms: in a paper’s Glossary panel, click “＋” after an English term to add its translation to Global Terms, used for every paper from then on. Click “Global Terms” on the Shelf to view, add, edit and export your own terms.
+- Custom categories: pick the papers to put in by searching (PaperDuet Pro and API users can search with AI). A paper can be in several categories at once.
+
+### Changed
+
+- Hy-MT3-1.8B is now the default translation model for new users.
+- While an update downloads, its connection status, progress and download speed are shown.
+- Better footnote translation in humanities and social science papers; footnotes no longer overlap.
+
+### Fixed
+
+- On some Windows computers, PDFs could not be opened.
+- Annotations on the translation side sometimes did not show, retranslating after changing a term had no effect, and some translated text looked gray.
+
 ## [0.8.17] - 2026-11-30
 
 ### Changed
