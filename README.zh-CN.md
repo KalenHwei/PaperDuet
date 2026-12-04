@@ -6,7 +6,8 @@
 
 <p align="center">
   <em>专为科研人员打造的论文管理、学习、理解工具！</em><br>
-  <a href="https://paperduet.com">paperduet.com</a>
+  <a href="https://paperduet.com"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-paperduet.com-0A84FF?style=flat-square&labelColor=111111" alt="官网：paperduet.com" height="22"></a>
+  <a href="https://paperduet.com.cn"><img src="https://img.shields.io/badge/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86-paperduet.com.cn-0A84FF?style=flat-square&labelColor=111111" alt="中国大陆：paperduet.com.cn" height="22"></a>
 </p>
 
 <p align="center">

@@ -6,7 +6,8 @@
 
 <p align="center">
   <em>A tool for researchers to manage, study and understand papers!</em><br>
-  <a href="https://paperduet.com">paperduet.com</a>
+  <a href="https://paperduet.com"><img src="https://img.shields.io/badge/Website-paperduet.com-0A84FF?style=flat-square&labelColor=111111" alt="Website: paperduet.com" height="22"></a>
+  <a href="https://paperduet.com.cn"><img src="https://img.shields.io/badge/Mainland%20China-paperduet.com.cn-0A84FF?style=flat-square&labelColor=111111" alt="Mainland China: paperduet.com.cn" height="22"></a>
 </p>
 
 <p align="center">
