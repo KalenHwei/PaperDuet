@@ -6,6 +6,23 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.19] - 2026-12-03
+
+### Added
+
+- Citation bubbles: rest the pointer on a citation in the text and its reference pops up; if that paper is in your library, you can open it right there.
+- Custom categories can now have subcategories.
+
+### Changed
+
+- The paper list on the Shelf has been updated.
+- When importing annotations into Notes, you can choose the original text or the translation.
+- Refined visual effects on buttons.
+
+### Fixed
+
+- In some scanned papers, the translated text was scrambled and large parts were left untranslated.
+
 ## [0.8.18] - 2026-12-02
 
 ### Added
