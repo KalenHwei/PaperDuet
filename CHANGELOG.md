@@ -6,6 +6,12 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.20] - 2026-12-03
+
+### Fixed
+
+- Some known issues.
+
 ## [0.8.19] - 2026-12-03
 
 ### Added
