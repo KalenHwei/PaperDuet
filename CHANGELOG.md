@@ -6,6 +6,27 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.22] - 2026-12-07
+
+### Added
+
+- Servers in mainland China. Users in mainland China can now download directly, faster and more reliably 🎉
+- Bookmarks. Click the small arrow in the lower right corner to bring out the tools, and bookmark the page you are on; bookmarks sit beside the scroll bar on the right. Click one to slide to its page, right-click it to delete it.
+- Go to a page. Click the page number in the toolbar (or press ⌘G) and type the page you want.
+- Back to where you were: after jumping away from a citation, a page number or a bookmark, “Back to Page N” appears at the bottom; click it to go back (or press ⌘[).
+
+### Changed
+
+- The Notes and other buttons in the lower right corner can now be put away.
+- When a category name in the sidebar is too long, rest the pointer on it to see it in full.
+
+### Fixed
+
+- no menu on right-click after selecting text across pages.
+- in some cases, highlights on the translation disappeared after reopening a paper.
+- “Change AI Field” did not work while the library was grouped by custom categories.
+- the citation bubble disappeared when pressing Ctrl / ⌘ to copy.
+
 ## [0.8.21] - 2026-12-03
 
 ### Fixed

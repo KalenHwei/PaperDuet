@@ -700,3 +700,58 @@ main, footer { transition: opacity 0.22s var(--ease), transform 0.22s var(--ease
   .qa.skel span { animation: none; }
   .done-ic circle, .done-ic path { animation: none; stroke-dashoffset: 0; }
 }
+
+/* Visitors in mainland China on paperduet.com: the bar offering the Chinese site (site.js), over the
+   top as on Apple's site; it slides down and the page with it. */
+.region {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 max(20px, calc(50% - 560px));
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  transform: translateY(-100%);
+  transition: transform 0.4s var(--ease);
+}
+.has-region .region { transform: none; }
+.nav { transition: border-color 0.3s, top 0.4s var(--ease); }
+.has-region .nav { top: 52px; }
+body { transition: padding-top 0.4s var(--ease); }
+.has-region body { padding-top: 52px; }
+.region-text { margin: 0; color: var(--text); }
+.region-go {
+  flex: none;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.region-go:hover { text-decoration: none; filter: brightness(1.08); }
+.region-x {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.region-x:hover { background: var(--line); color: var(--text); }
+@media (max-width: 640px) {
+  .region { gap: 10px; font-size: 13px; }
+  .region-text { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .region, .nav, body { transition: none; }
+}

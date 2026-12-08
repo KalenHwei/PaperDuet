@@ -112,20 +112,35 @@
   // the one in the top bar follows the visitor's system), and show its version.
   var onWindows = /Windows/i.test(navigator.userAgent);
   var onLinux = /Linux/i.test(navigator.userAgent) && !/Android/i.test(navigator.userAgent);
+  var point = function (sel, href) {
+    if (href) document.querySelectorAll(sel).forEach(function (a) { a.href = href; });
+  };
+  var show = function (dmg, exe, deb, version) {
+    point(".js-dl", dmg);
+    point(".js-dl-win", exe);
+    point(".js-dl-linux", deb);
+    point(".js-dl-auto", onWindows ? exe : onLinux ? deb : dmg);
+    if (version) document.querySelectorAll(".js-ver").forEach(function (s) { s.textContent = " \u00b7 v" + version; });
+  };
+  // The copy in mainland China (paperduet.com.cn) reads its own list, written when a version is uploaded
+  // (scripts/publish/cn/release.sh): { version, dmg, exe, deb } with addresses on dl.paperduet.com.cn.
+  var own = document.body.getAttribute("data-downloads");
+  if (own) {
+    fetch(own, { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) show(d.dmg, d.exe, d.deb, d.version); })
+      .catch(function () {});
+    return;
+  }
   fetch("https://api.github.com/repos/KalenHwei/PaperDuet/releases/latest")
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (rel) {
       if (!rel) return;
-      var find = function (re) { return (rel.assets || []).filter(function (a) { return re.test(a.name); })[0]; };
-      var dmg = find(/\.dmg$/), exe = find(/_x64-setup\.exe$/), deb = find(/_amd64\.deb$/);
-      var point = function (sel, asset) {
-        if (asset) document.querySelectorAll(sel).forEach(function (a) { a.href = asset.browser_download_url; });
+      var find = function (re) {
+        var a = (rel.assets || []).filter(function (a) { return re.test(a.name); })[0];
+        return a && a.browser_download_url;
       };
-      point(".js-dl", dmg);
-      point(".js-dl-win", exe);
-      point(".js-dl-linux", deb);
-      point(".js-dl-auto", onWindows ? exe : onLinux ? deb : dmg);
-      document.querySelectorAll(".js-ver").forEach(function (s) { s.textContent = " · " + rel.tag_name; });
+      show(find(/\.dmg$/), find(/_x64-setup\.exe$/), find(/_amd64\.deb$/), String(rel.tag_name || "").replace(/^v/, ""));
     })
     .catch(function () {});
 })();
@@ -325,4 +340,47 @@
     });
     say(cards.length ? (n ? "" : words.none) : words.empty);
   });
+})();
+
+// Visitors in mainland China, on paperduet.com: a bar over the top, as on Apple's site, offering
+// the Chinese site (paperduet.com.cn: the site and the downloads from inside China). Where the
+// visitor is comes from Cloudflare, which paperduet.com is behind (/cdn-cgi/trace, "loc=CN";
+// Hong Kong, Macao and Taiwan are not CN). Closed, it does not come back on this browser.
+(function () {
+  var KEY = "pd.region";
+  if (/\.com\.cn$/.test(location.hostname) || document.body.hasAttribute("data-downloads")) return;
+  try {
+    if (localStorage.getItem(KEY)) return;
+  } catch (e) {}
+  var ctl = "AbortController" in window ? new AbortController() : null;
+  var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 3000);
+  fetch("/cdn-cgi/trace", { cache: "no-store", signal: ctl ? ctl.signal : undefined })
+    .then(function (r) { return r.ok ? r.text() : ""; })
+    .then(function (text) {
+      clearTimeout(timer);
+      if (!/^loc=CN$/m.test(text)) return;
+      var path = /^\/zh-CN(\/|$)/.test(location.pathname) ? location.pathname : "/";
+      var bar = document.createElement("div");
+      bar.className = "region";
+      bar.setAttribute("role", "region");
+      bar.setAttribute("aria-label", "切换到中文版网站");
+      bar.innerHTML =
+        '<p class="region-text">你似乎在中国大陆。切换到中文版网站，下载更快、更稳定。</p>' +
+        '<a class="region-go" href="https://paperduet.com.cn' + path + '">切换到中文版</a>' +
+        '<button class="region-x" type="button" aria-label="关闭"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>';
+      document.body.insertBefore(bar, document.body.firstChild);
+      // (Laid out first, then shown: it slides down and the page with it.)
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { document.documentElement.classList.add("has-region"); });
+      });
+      bar.querySelector(".region-go").addEventListener("click", function () {
+        try { localStorage.setItem(KEY, "cn"); } catch (e) {}
+      });
+      bar.querySelector(".region-x").addEventListener("click", function () {
+        try { localStorage.setItem(KEY, "stay"); } catch (e) {}
+        document.documentElement.classList.remove("has-region");
+        setTimeout(function () { bar.remove(); }, 400);
+      });
+    })
+    .catch(function () { clearTimeout(timer); });
 })();
