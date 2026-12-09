@@ -6,6 +6,21 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.23] - 2026-12-09
+
+### Added
+
+- Cloud sync: papers, translations, annotations and notes sync automatically between the computers you sign in on, encrypted on your computer so your content stays completely private (currently for Pro beta users only) 🎉
+- After you sign in to Pro on a new computer, you are asked whether to turn on sync there; your account password is all it takes, no pairing code. When a new device signs in, your other computers are notified.
+- When the same paper differs between two computers, you choose which version to keep.
+- An account button in the upper right corner. Sign in to Pro there, and see this month’s usage and the devices signed in.
+- “Files” in a paper’s right-click menu shows where its original and the files exported from it are; an original that was moved is found again automatically.
+
+### Changed
+
+- Settings are reorganized, and open and close with the same animation as Space.
+- When a category name in the sidebar is too long, it widens under the pointer to show in full.
+
 ## [0.8.22] - 2026-12-07
 
 ### Added
