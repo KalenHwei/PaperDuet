@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Mac%20%C2%B7%20Apple%20%EC%8B%A4%EB%A6%AC%EC%BD%98-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac용 다운로드(Apple 실리콘)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Windows용 다운로드(64비트)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Linux%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Linux용 다운로드(64비트)" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Android%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Android용 다운로드(64비트)" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="Apple 실리콘, macOS 13.3 이상">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10·11, 64비트">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 이상, 64비트">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 이상, 64비트">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="번역 언어: 10가지 중 선택">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="라이선스: PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ LM Studio, llama.cpp, Hugging Face로 이미 이 모델들을 받아 두셨나�
 
 ## 시작하기
 
-Mac은 Apple 실리콘(M1 이상)과 macOS 13.3 이상, Windows는 Windows 10 또는 11(64비트), Linux는 64비트 Ubuntu 22.04 이상(또는 그만큼 새로운 배포판)이 필요합니다.
+Mac은 Apple 실리콘(M1 이상)과 macOS 13.3 이상, Windows는 Windows 10 또는 11(64비트), Linux는 64비트 Ubuntu 22.04 이상(또는 그만큼 새로운 배포판)이 필요합니다. Android는 Android 7 이상의 64비트 휴대폰이 필요합니다.
 
 **Mac**
 
@@ -159,6 +161,12 @@ Mac은 Apple 실리콘(M1 이상)과 macOS 13.3 이상, Windows는 Windows 10 �
 1. [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest)에서 최신 `.deb`(Ubuntu, Debian) 또는 `.AppImage`(다른 배포판이거나 관리자 권한이 없을 때)를 다운로드합니다.
 2. `.deb`는 터미널에서 `sudo apt install ./PaperDuet_*_amd64.deb`를 실행한 뒤 애플리케이션 메뉴에서 엽니다. `.AppImage`는 설치할 필요 없이 `chmod +x PaperDuet_*_amd64.AppImage`를 실행한 뒤 바로 엽니다.
 3. 모델을 고릅니다. PaperDuet가 모델을 다운로드하거나 이미 있는 사본을 찾아 바로 번역을 시작합니다.
+
+**Android**
+
+1. 휴대폰에서 [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest)의 최신 `.apk`(`_arm64.apk`)를 다운로드합니다.
+2. 열어서 설치합니다. 처음 한 번만: Android가 물으면 이 출처의 앱 설치를 허용합니다.
+3. PaperDuet Pro에 로그인하거나 직접 쓰는 온라인 API를 연결합니다. 휴대폰에서는 로컬 모델을 실행하지 않습니다.
 
 이게 전부입니다. 번역 엔진은 앱에 내장되어 있고, 업데이트도 클릭 한 번이면 됩니다.
 
@@ -203,6 +211,7 @@ Hy-MT3-1.8B로 시작하세요. 메모리 16GB 이상 컴퓨터에서 가장 자
 
 ## 변경 기록
 
+- **0.8.24** (2026-12-09): PaperDuet 0.8.24이 나왔습니다🎉! Android용 PaperDuet를 선보입니다! Zotero 라이브러리 가져오기를 지원합니다: arXiv 입력란 옆의 Zotero 버튼을 누르고 Zotero 데이터 폴더나 내보낸 RDF / BibTeX 파일을 선택하면 논문과 PDF가 함께 들어오고, Zotero의 컬렉션은 ‘Zotero’라는 분류 묶음이 됩니다. 나만의 분류 묶음을 이제 최대 세 개까지 만들 수 있습니다. 텍스트를 선택했을 때 나오는 메뉴를 새로 디자인했습니다. 이제 목차가 읽고 있는 위치를 따라 스크롤됩니다. 설정의 논문 출처에서 자동 업데이트 폴더를 여러 개 추가할 수 있습니다. 다운로드 경로(중국 본토 / 국제)를 선택할 수 있으며, 설정 › 정보에서 바꿀 수 있습니다.
 - **0.8.23** (2026-12-09): PaperDuet 0.8.23이 나왔습니다🎉! 클라우드 동기화를 새롭게 선보입니다: 논문, 번역문, 주석, 메모가 로그인한 여러 컴퓨터 사이에서 자동으로 동기화되며, 컴퓨터에서 암호화되므로 내용은 완전히 비공개로 유지됩니다(현재 Pro 베타 사용자만 이용 가능) 🎉 새 컴퓨터에서 Pro 계정에 로그인하면 이 컴퓨터에서 동기화를 켤지 묻습니다. 계정 비밀번호만으로 켤 수 있고 페어링 코드는 필요 없습니다. 새 기기가 로그인하면 다른 컴퓨터에 알림이 표시됩니다. 같은 논문의 내용이 두 컴퓨터에서 다르면 어느 쪽을 남길지 선택할 수 있습니다. 오른쪽 위에 계정 버튼 추가: Pro에 로그인하고 이번 달 사용량과 로그인한 기기를 확인할 수 있습니다. 논문 오른쪽 클릭 메뉴에 ‘파일’ 추가: 논문 원본과 내보낸 파일이 어디에 있는지 볼 수 있으며, 원본을 옮겨도 자동으로 다시 찾습니다. 설정을 새로 정리했고, 열고 닫는 애니메이션을 ‘공간’과 같게 했습니다. 사이드바의 분류 이름이 너무 길면 포인터를 올렸을 때 바로 넓어지며 전체 이름이 보입니다.
 - **0.8.22** (2026-12-07): PaperDuet 0.8.22가 나왔습니다🎉! 중국 본토 서버를 추가했습니다. 중국 본토 사용자는 이제 직접 다운로드할 수 있어 더 빠르고 안정적입니다 🎉 책갈피 추가: 오른쪽 아래의 작은 화살표로 도구를 펼치면 지금 페이지에 책갈피를 달 수 있습니다. 책갈피는 오른쪽 스크롤 막대 옆에 나타나며, 클릭하면 그 페이지로 미끄러지듯 이동하고 오른쪽 클릭으로 삭제할 수 있습니다. 페이지 이동 추가: 도구 막대의 페이지 번호를 클릭(또는 ⌘G)하고 페이지 번호를 입력하면 이동합니다. 인용에서 ‘원래 자리로 돌아가기’: 인용, 페이지 번호, 책갈피로 이동한 뒤 아래쪽에 ‘N쪽으로 돌아가기’가 나타나며, 클릭하면 돌아갑니다(⌘[도 가능). 화면 오른쪽 아래의 메모 등 버튼을 접어 둘 수 있게 되었습니다. 사이드바의 분류 이름이 너무 길면 포인터를 올려 전체 이름을 볼 수 있습니다. 수정: 여러 페이지에 걸쳐 텍스트를 선택한 뒤 오른쪽 클릭 메뉴가 나오지 않던 문제. 수정: 경우에 따라 논문을 다시 열면 번역문의 하이라이트가 사라지던 문제. 수정: 사용자 분류로 묶어 볼 때 ‘AI 분야 변경’을 쓸 수 없던 문제. 수정: 인용 말풍선이 Ctrl / ⌘로 복사하려 할 때 사라지던 문제.
 - **0.8.21** (2026-12-03): 알려진 문제를 수정했습니다.

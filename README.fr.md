@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Mac-Apple%20silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Télécharger pour Mac (Apple silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-64%20bits-111111?style=for-the-badge" alt="Télécharger pour Windows (64 bits)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Linux-64%20bits-111111?style=for-the-badge" alt="Télécharger pour Linux (64 bits)" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Android-64%20bits-111111?style=for-the-badge" alt="Télécharger pour Android (64 bits)" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 ou plus récent sur Apple silicon">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 et 11, 64 bits">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux : Ubuntu 22.04 ou plus récent, 64 bits">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 ou plus récent, 64 bits">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Langues de traduction : 10 au choix">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="Licence : PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ Votre ordinateur peine avec les modèles locaux ? Choisissez « Utiliser une API
 
 ## Pour commencer
 
-Sur Mac, il faut une puce Apple (M1 ou plus récent) et macOS 13.3 ou plus récent ; sur PC, Windows 10 ou 11 en 64 bits ; sous Linux, Ubuntu 22.04 ou plus récent en 64 bits (ou une distribution aussi récente).
+Sur Mac, il faut une puce Apple (M1 ou plus récent) et macOS 13.3 ou plus récent ; sur PC, Windows 10 ou 11 en 64 bits ; sous Linux, Ubuntu 22.04 ou plus récent en 64 bits (ou une distribution aussi récente). Sur Android, il faut Android 7 ou plus récent sur un téléphone 64 bits.
 
 **Mac**
 
@@ -159,6 +161,12 @@ Sur Mac, il faut une puce Apple (M1 ou plus récent) et macOS 13.3 ou plus réce
 1. Téléchargez le dernier `.deb` (Ubuntu, Debian) ou le dernier `.AppImage` (autres distributions, ou sans droits d'administrateur) depuis les [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. `.deb` : lancez `sudo apt install ./PaperDuet_*_amd64.deb` dans un terminal, puis ouvrez PaperDuet depuis le menu des applications. `.AppImage` : rien à installer ; lancez `chmod +x PaperDuet_*_amd64.AppImage`, puis ouvrez le fichier.
 3. Choisissez un modèle. PaperDuet le télécharge, ou trouve la copie que vous avez déjà, et commence à traduire aussitôt.
+
+**Android**
+
+1. Sur votre téléphone, téléchargez le dernier `.apk` (`_arm64.apk`) depuis les [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
+2. Ouvrez-le pour l’installer. La première fois seulement : si Android le demande, autorisez l’installation d’applications depuis cette source.
+3. Connectez-vous à PaperDuet Pro, ou branchez votre propre API en ligne. Le téléphone ne fait pas tourner de modèle local.
 
 C'est tout. Le moteur de traduction est intégré à l'app, et les mises à jour se font en un clic.
 
@@ -203,6 +211,7 @@ Oui, pour les études et la recherche personnelles, ainsi que pour les universit
 
 ## Journal des modifications
 
+- **0.8.24** (2026-12-09) : PaperDuet 0.8.24 est là🎉 ! Voici PaperDuet pour Android ! Importez votre bibliothèque Zotero : cliquez sur le bouton Zotero à côté du champ arXiv, puis choisissez le dossier de données de Zotero ou un fichier RDF / BibTeX exporté. Les articles arrivent avec leurs PDF, et vos collections Zotero deviennent un ensemble de catégories nommé « Zotero ». Vous pouvez maintenant créer jusqu’à trois ensembles de catégories personnelles. Le menu qui s’ouvre quand vous sélectionnez du texte a été repensé. La table des matières suit désormais l’endroit où vous lisez. Dans les Réglages, parmi les sources d’articles, vous pouvez ajouter plusieurs dossiers mis à jour automatiquement. Nouveau : choisissez la source de téléchargement (Chine continentale ou International) ; modifiable dans Réglages › À propos.
 - **0.8.23** (2026-12-09) : PaperDuet 0.8.23 est là🎉 ! Voici la synchronisation dans le cloud : articles, traductions, annotations et notes se synchronisent automatiquement entre les ordinateurs où vous êtes connecté, chiffrés sur votre ordinateur pour que votre contenu reste entièrement privé (pour l’instant réservée aux utilisateurs Pro en bêta) 🎉 Après une connexion à Pro sur un nouvel ordinateur, PaperDuet propose d’y activer la synchronisation ; le mot de passe du compte suffit, sans code d’appairage. Quand un nouvel appareil se connecte, vos autres ordinateurs en sont avertis. Quand un même article diffère entre deux ordinateurs, vous choisissez la version à garder. Nouveau : un bouton de compte en haut à droite. Connectez-vous à Pro et consultez l’utilisation du mois et les appareils connectés. Nouveau : « Fichiers » dans le menu contextuel d’un article indique où se trouvent l’original et les fichiers exportés ; un original déplacé est retrouvé automatiquement. Les Réglages sont réorganisés, et s’ouvrent et se ferment avec la même animation que l’Espace. Quand le nom d’une catégorie est trop long dans la barre latérale, il s’élargit sous le pointeur pour s’afficher en entier.
 - **0.8.22** (2026-12-07) : PaperDuet 0.8.22 est là🎉 ! Nouveau : des serveurs en Chine continentale. Les utilisateurs en Chine continentale peuvent désormais télécharger directement, plus vite et de façon plus fiable 🎉 Nouveau : les signets. Cliquez sur la petite flèche en bas à droite pour faire sortir les outils et ajoutez un signet à la page en cours ; les signets s’affichent à côté de la barre de défilement à droite. Un clic y fait glisser la page, un clic droit les supprime. Nouveau : aller à une page. Cliquez sur le numéro de page dans la barre d’outils (ou appuyez sur ⌘G) et tapez la page voulue. Revenir à l’endroit précédent : après un saut depuis une citation, un numéro de page ou un signet, « Revenir à la page N » apparaît en bas ; un clic vous y ramène (ou ⌘[). Les boutons Notes et les autres, en bas à droite, peuvent désormais être rangés. Quand le nom d’une catégorie est trop long dans la barre latérale, laissez le pointeur dessus pour le voir en entier. Correction : pas de menu au clic droit après une sélection de texte sur plusieurs pages. Correction : dans certains cas, les surlignages de la traduction disparaissaient en rouvrant un article. Correction : « Changer le domaine IA » ne fonctionnait pas quand la bibliothèque était regroupée par catégories personnelles. Correction : la bulle de citation disparaissait en appuyant sur Ctrl / ⌘ pour copier.
 - **0.8.21** (2026-12-03) : Correction de problèmes connus.

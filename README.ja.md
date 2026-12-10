@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Mac%20%C2%B7%20Apple%20%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac 版をダウンロード（Apple シリコン）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Windows%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Windows 版をダウンロード（64 ビット）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Linux%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Linux 版をダウンロード（64 ビット）" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Android%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Android 版をダウンロード（64 ビット）" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 以降、Apple シリコン">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10・11、64 ビット">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux：Ubuntu 22.04 以降、64 ビット">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 以降、64 ビット">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="訳文の言語：10 種類から選択">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="ライセンス：PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ LM Studio、llama.cpp、Hugging Face でこれらのモデルをすでにダウ�
 
 ## はじめかた
 
-Mac は Apple シリコン（M1 以降）と macOS 13.3 以降、Windows は Windows 10 または 11（64 ビット）、Linux は 64 ビット版の Ubuntu 22.04 以降（または同程度に新しいディストリビューション）が必要です。
+Mac は Apple シリコン（M1 以降）と macOS 13.3 以降、Windows は Windows 10 または 11（64 ビット）、Linux は 64 ビット版の Ubuntu 22.04 以降（または同程度に新しいディストリビューション）が必要です。Android は Android 7 以降の 64 ビット端末が必要です。
 
 **Mac**
 
@@ -159,6 +161,12 @@ Mac は Apple シリコン（M1 以降）と macOS 13.3 以降、Windows は Win
 1. [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) から最新の `.deb`（Ubuntu、Debian）か `.AppImage`（その他のディストリビューション、または管理者権限がない場合）をダウンロードします。
 2. `.deb` はターミナルで `sudo apt install ./PaperDuet_*_amd64.deb` を実行し、アプリケーションメニューから開きます。`.AppImage` はインストール不要で、`chmod +x PaperDuet_*_amd64.AppImage` を実行してからそのまま開きます。
 3. モデルを選びます。PaperDuet がダウンロードするか、手元にあるものを見つけて、すぐに翻訳を始めます。
+
+**Android**
+
+1. スマートフォンで [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) から最新の `.apk`（`_arm64.apk`）をダウンロードします。
+2. 開いてインストールします。初回のみ：Android に確認されたら、この提供元からのアプリのインストールを許可します。
+3. PaperDuet Pro にログインするか、自分のオンライン API を接続します。スマートフォンではローカルモデルは動きません。
 
 これだけです。翻訳エンジンはアプリに組み込まれていて、アップデートもクリック 1 回です。
 
@@ -203,6 +211,7 @@ H、N、1〜5 は選択中のテキストに使えます。Windows と Linux で
 
 ## 更新履歴
 
+- **0.8.24**（2026-12-09）：PaperDuet 0.8.24 が登場🎉！Android 版 PaperDuet が登場しました！ Zotero のライブラリを読み込めるようになりました：arXiv の入力欄の横にある Zotero ボタンをクリックし、Zotero のデータフォルダ、または書き出した RDF / BibTeX ファイルを選びます。論文と PDF がまとめて読み込まれ、Zotero のコレクションは「Zotero」という分類のセットになります。 自分の分類はセットを最大 3 つまで作れるようになりました。 テキストを選択したときのメニューを作り直しました。 目次が読んでいる位置に合わせてスクロールするようになりました。 設定の論文の取り込み元で、自動更新するフォルダを複数追加できるようになりました。 ダウンロード元（中国本土 / 国際）を選べるようになりました。設定 › 情報 で変更できます。
 - **0.8.23**（2026-12-09）：PaperDuet 0.8.23 が登場🎉！クラウド同期を新たに導入：論文・訳文・注釈・メモが、ログインしている複数のパソコンの間で自動的に同期されます。パソコン上で暗号化されるので、内容は完全にプライベートに保たれます（現在は Pro のベータユーザーのみ） 🎉 新しいパソコンで Pro アカウントにログインすると、このパソコンで同期をオンにするか確認されます。アカウントのパスワードだけでオンにでき、ペアリングコードは不要です。新しいデバイスがログインすると、ほかのパソコンに通知されます。 同じ論文の内容が 2 台のパソコンで異なるときは、どちらを残すか選べます。 右上にアカウントボタンを追加：Pro へのログイン、今月の使用量、ログイン中のデバイスを確認できます。 論文の右クリックメニューに「ファイル」を追加：論文の原本と書き出したファイルの場所を確認できます。原本が移動されても自動的に見つけ直します。 設定を整理し、開閉のアニメーションを「スペース」と同じにしました。 サイドバーの分類名が長いとき、ポインタを置くとその場で広がって全体が表示されます。
 - **0.8.22**（2026-12-07）：PaperDuet 0.8.22 が登場🎉！中国本土のサーバーを追加しました。中国本土のユーザーは直接ダウンロードでき、より速く安定します 🎉 ブックマークを追加：右下の小さな矢印でツールを開くと、今のページをブックマークできます。ブックマークは右のスクロールバーの横に表示され、クリックするとそのページへスライドし、右クリックで削除できます。 ページ移動を追加：ツールバーのページ番号をクリック（または ⌘G）して、ページ番号を入力すると移動します。 引用から「元の位置に戻る」：引用・ページ番号・ブックマークで移動したあと、下に「N ページに戻る」が表示され、クリックで戻れます（⌘[ でも可）。 画面右下のメモなどのボタンをしまえるようになりました。 サイドバーの分類名が長いとき、ポインタを置くと全体が表示されます。 修正：ページをまたいで文字を選択したあと、右クリックでメニューが出ない問題。 修正：場合によって、論文を開き直すと訳文のハイライトが消える問題。 修正：カスタム分類でグループ化しているとき、「AI 分野を変更」が使えない問題。 修正：引用の吹き出しが Ctrl / ⌘ でコピーしようとすると消える問題。
 - **0.8.21**（2026-12-03）：既知の不具合を修正しました。

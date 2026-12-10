@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Mac-Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download für Mac (Apple Silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Windows-64%20Bit-111111?style=for-the-badge" alt="Download für Windows (64 Bit)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Linux-64%20Bit-111111?style=for-the-badge" alt="Download für Linux (64 Bit)" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Android-64%20Bit-111111?style=for-the-badge" alt="Download für Android (64 Bit)" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 oder neuer auf Apple Silicon">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 und 11, 64 Bit">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 oder neuer, 64 Bit">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 oder neuer, 64 Bit">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Zielsprachen: 10 zur Auswahl">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="Lizenz: PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ Ist dein Computer mit den lokalen Modellen überfordert? Wähle in der Modellaus
 
 ## Los geht's
 
-Auf dem Mac brauchst du Apple Silicon (M1 oder neuer) und macOS 13.3 oder neuer, auf dem PC Windows 10 oder 11 in 64 Bit, unter Linux Ubuntu 22.04 oder neuer in 64 Bit (oder eine ähnlich aktuelle Distribution).
+Auf dem Mac brauchst du Apple Silicon (M1 oder neuer) und macOS 13.3 oder neuer, auf dem PC Windows 10 oder 11 in 64 Bit, unter Linux Ubuntu 22.04 oder neuer in 64 Bit (oder eine ähnlich aktuelle Distribution). Für Android brauchst du Android 7 oder neuer auf einem 64-Bit-Smartphone.
 
 **Mac**
 
@@ -159,6 +161,12 @@ Auf dem Mac brauchst du Apple Silicon (M1 oder neuer) und macOS 13.3 oder neuer,
 1. Lade das neueste `.deb` (Ubuntu, Debian) oder `.AppImage` (andere Distributionen oder ohne Administratorrechte) unter [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) herunter.
 2. `.deb`: Führe im Terminal `sudo apt install ./PaperDuet_*_amd64.deb` aus und öffne PaperDuet dann über das Anwendungsmenü. `.AppImage`: Keine Installation nötig; führe `chmod +x PaperDuet_*_amd64.AppImage` aus und öffne die Datei.
 3. Wähle ein Modell. PaperDuet lädt es herunter oder findet die Kopie, die du schon hast, und beginnt sofort mit der Übersetzung.
+
+**Android**
+
+1. Lade auf dem Smartphone das neueste `.apk` (`_arm64.apk`) unter [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) herunter.
+2. Öffne es zum Installieren. Nur beim ersten Mal: Wenn Android fragt, erlaube die Installation von Apps aus dieser Quelle.
+3. Melde dich bei PaperDuet Pro an oder verbinde eine eigene Online-API. Auf dem Smartphone läuft kein lokales Modell.
 
 Das war's. Die Übersetzungs-Engine ist in die App eingebaut, und Updates brauchen nur einen Klick.
 
@@ -203,6 +211,7 @@ Ja, für persönliches Lernen und Forschen sowie für Universitäten, Schulen, F
 
 ## Änderungen
 
+- **0.8.24** (2026-12-09): PaperDuet 0.8.24 ist da🎉! Neu: PaperDuet für Android! Zotero-Bibliothek importieren: Klicke auf die Zotero-Schaltfläche neben dem arXiv-Feld und wähle deinen Zotero-Datenordner oder eine exportierte RDF- oder BibTeX-Datei. Die Paper kommen mit ihren PDFs, und deine Zotero-Sammlungen werden zu einem Kategoriensatz namens „Zotero“. Du kannst jetzt bis zu drei Sätze eigener Kategorien anlegen. Das Menü, das beim Markieren von Text erscheint, wurde neu gestaltet. Das Inhaltsverzeichnis folgt jetzt der Stelle, an der du liest. In den Einstellungen kannst du bei den Quellen für Paper mehrere automatisch aktualisierte Ordner hinzufügen. Neu: Download-Quelle wählen (Festlandchina oder International); änderbar unter Einstellungen › Info.
 - **0.8.23** (2026-12-09): PaperDuet 0.8.23 ist da🎉! Neu: Cloud-Synchronisierung. Paper, Übersetzungen, Anmerkungen und Notizen werden automatisch zwischen den Computern synchronisiert, auf denen du angemeldet bist, und auf deinem Computer verschlüsselt, sodass deine Inhalte vollständig privat bleiben (derzeit nur für Pro-Betanutzer) 🎉 Meldest du dich auf einem neuen Computer bei Pro an, wirst du gefragt, ob die Synchronisierung dort aktiviert werden soll; dein Kontopasswort genügt, ein Kopplungscode ist nicht nötig. Meldet sich ein neues Gerät an, erhalten deine anderen Computer einen Hinweis. Unterscheidet sich dasselbe Paper auf zwei Computern, wählst du, welche Fassung bleibt. Neu: eine Konto-Schaltfläche oben rechts. Dort meldest du dich bei Pro an und siehst die Nutzung dieses Monats und die angemeldeten Geräte. Neu: „Dateien“ im Rechtsklickmenü eines Papers zeigt, wo das Original und die daraus exportierten Dateien liegen; ein verschobenes Original wird automatisch wiedergefunden. Die Einstellungen sind neu geordnet und öffnen und schließen sich mit derselben Animation wie der Raum. Ist ein Kategoriename in der Seitenleiste zu lang, wird er unter dem Zeiger breiter und ganz angezeigt.
 - **0.8.22** (2026-12-07): PaperDuet 0.8.22 ist da🎉! Neu: Server in Festlandchina. Nutzer in Festlandchina laden jetzt direkt herunter, schneller und zuverlässiger 🎉 Neu: Lesezeichen. Klick auf den kleinen Pfeil unten rechts, um die Werkzeuge einzublenden, und setz ein Lesezeichen für die aktuelle Seite; Lesezeichen erscheinen neben der Bildlaufleiste rechts. Ein Klick gleitet zur Seite, ein Rechtsklick löscht das Lesezeichen. Neu: zu einer Seite springen. Klick auf die Seitenzahl in der Werkzeugleiste (oder drück ⌘G) und gib die Seite ein. Zurück zur vorherigen Stelle: Nach einem Sprung über ein Zitat, eine Seitenzahl oder ein Lesezeichen erscheint unten „Zurück zu Seite N“; ein Klick bringt dich zurück (oder ⌘[). Die Notizen- und anderen Schaltflächen unten rechts lassen sich jetzt einklappen. Ist ein Kategoriename in der Seitenleiste zu lang, zeigt er sich ganz, wenn der Zeiger darauf ruht. Behoben: kein Menü beim Rechtsklick, nachdem Text über mehrere Seiten markiert wurde. Behoben: In manchen Fällen verschwanden Markierungen in der Übersetzung, wenn ein Paper erneut geöffnet wurde. Behoben: „KI-Fachgebiet ändern“ funktionierte nicht, solange die Bibliothek nach eigenen Kategorien gruppiert war. Behoben: Die Zitat-Sprechblase verschwand beim Drücken von Strg / ⌘ zum Kopieren.
 - **0.8.21** (2026-12-03): Bekannte Probleme behoben.

@@ -6,6 +6,21 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.24] - 2026-12-09
+
+### Added
+
+- PaperDuet for Android.
+- Import your Zotero library: click the Zotero button beside the arXiv field and choose your Zotero data folder, or an exported RDF or BibTeX file. Papers come in with their PDFs, and your Zotero collections become a category set named “Zotero”.
+- Download source: Mainland China or International, changed in Settings › About.
+
+### Changed
+
+- You can now create up to three sets of your own categories.
+- The menu that appears when you select text has been redesigned.
+- The contents now follow where you are in the paper.
+- In Settings, under where papers come from, you can add several folders that are kept up to date.
+
 ## [0.8.23] - 2026-12-09
 
 ### Added

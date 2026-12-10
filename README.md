@@ -18,6 +18,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Mac-Apple%20silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac (Apple silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-64--bit-111111?style=for-the-badge" alt="Download for Windows (64-bit)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Linux-64--bit-111111?style=for-the-badge" alt="Download for Linux (64-bit)" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-64--bit-111111?style=for-the-badge" alt="Download for Android (64-bit)" height="36"></a>
 </p>
 
 <p align="center">
@@ -25,6 +26,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 or later on Apple silicon">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 and 11, 64-bit">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 or later, 64-bit">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 or later, 64-bit">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Languages: 10 to translate into">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="License: PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -140,7 +142,7 @@ Computer too slow for a local model? Pick **Use an API** in the model choice and
 
 ## Get started
 
-A Mac needs Apple silicon (M1 or later) and macOS 13.3 or later; a PC needs 64-bit Windows 10 or 11; Linux needs 64-bit Ubuntu 22.04 or later (or a similarly recent distribution).
+A Mac needs Apple silicon (M1 or later) and macOS 13.3 or later; a PC needs 64-bit Windows 10 or 11; Linux needs 64-bit Ubuntu 22.04 or later (or a similarly recent distribution). Android needs Android 7 or later on a 64-bit phone.
 
 **Mac**
 
@@ -160,6 +162,12 @@ A Mac needs Apple silicon (M1 or later) and macOS 13.3 or later; a PC needs 64-b
 1. Download the latest `.deb` (Ubuntu, Debian) or `.AppImage` (other distributions, or without administrator rights) from [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. `.deb`: run `sudo apt install ./PaperDuet_*_amd64.deb` in a terminal, then open PaperDuet from the applications menu. `.AppImage`: nothing to install; run `chmod +x PaperDuet_*_amd64.AppImage`, then open it.
 3. Pick a model. PaperDuet downloads it, or finds the copy you already have, and starts translating right away.
+
+**Android**
+
+1. Download the latest `.apk` (`_arm64.apk`) from [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) on your phone.
+2. Open it to install. First time only: if Android asks, allow installing apps from this source.
+3. Sign in to PaperDuet Pro, or connect an online API of your own. The phone doesn't run a local model.
 
 That's all. The translation engine is built into the app, and updates take one click.
 
@@ -204,6 +212,7 @@ Yes, for personal study and research, and for universities, schools, research in
 
 ## Changelog
 
+- **0.8.24** (2026-12-09): PaperDuet 0.8.24 is here🎉! Introducing PaperDuet for Android! Import your Zotero library: click the Zotero button beside the arXiv field and choose your Zotero data folder, or an exported RDF or BibTeX file. Papers come in with their PDFs, and your Zotero collections become a category set named “Zotero”. You can now create up to three sets of your own categories. The menu that appears when you select text has been redesigned. The contents now follow where you are in the paper. In Settings, under where papers come from, you can add several folders that are kept up to date. New: choose a download source (Mainland China or International); change it in Settings › About.
 - **0.8.23** (2026-12-09): PaperDuet 0.8.23 is here🎉! Introducing cloud sync: papers, translations, annotations and notes sync automatically between the computers you sign in on, encrypted on your computer so your content stays completely private (currently for Pro beta users only) 🎉 After you sign in to Pro on a new computer, you are asked whether to turn on sync there; your account password is all it takes, no pairing code. When a new device signs in, your other computers are notified. When the same paper differs between two computers, you choose which version to keep. New: an account button in the upper right corner. Sign in to Pro there, and see this month’s usage and the devices signed in. New: “Files” in a paper’s right-click menu shows where its original and the files exported from it are; an original that was moved is found again automatically. Settings are reorganized, and open and close with the same animation as Space. When a category name in the sidebar is too long, it widens under the pointer to show in full.
 - **0.8.22** (2026-12-07): PaperDuet 0.8.22 is here🎉! New: servers in mainland China. Users in mainland China can now download directly, faster and more reliably 🎉 New: bookmarks. Click the small arrow in the lower right corner to bring out the tools, and bookmark the page you are on; bookmarks sit beside the scroll bar on the right. Click one to slide to its page, right-click it to delete it. New: go to a page. Click the page number in the toolbar (or press ⌘G) and type the page you want. Back to where you were: after jumping away from a citation, a page number or a bookmark, “Back to Page N” appears at the bottom; click it to go back (or press ⌘[). The Notes and other buttons in the lower right corner can now be put away. When a category name in the sidebar is too long, rest the pointer on it to see it in full. Fixed: no menu on right-click after selecting text across pages. Fixed: in some cases, highlights on the translation disappeared after reopening a paper. Fixed: “Change AI Field” did not work while the library was grouped by custom categories. Fixed: the citation bubble disappeared when pressing Ctrl / ⌘ to copy.
 - **0.8.21** (2026-12-03): Fixed known issues.

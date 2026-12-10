@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Scarica%20per%20Mac-Apple%20silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Scarica per Mac (Apple silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Scarica%20per%20Windows-64%20bit-111111?style=for-the-badge" alt="Scarica per Windows (64 bit)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Scarica%20per%20Linux-64%20bit-111111?style=for-the-badge" alt="Scarica per Linux (64 bit)" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Scarica%20per%20Android-64%20bit-111111?style=for-the-badge" alt="Scarica per Android (64 bit)" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 o successivo su Apple silicon">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 e 11, 64 bit">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 o successivo, 64 bit">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 o successivo, 64 bit">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Lingue di traduzione: 10 tra cui scegliere">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="Licenza: PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ Il tuo computer fatica con i modelli locali? Scegli «Usa un’API» nella scelt
 
 ## Per iniziare
 
-Un Mac deve avere Apple silicon (M1 o successivo) e macOS 13.3 o successivo; un PC, Windows 10 o 11 a 64 bit; Linux, Ubuntu 22.04 o successivo a 64 bit (o un’altra distribuzione altrettanto recente).
+Un Mac deve avere Apple silicon (M1 o successivo) e macOS 13.3 o successivo; un PC, Windows 10 o 11 a 64 bit; Linux, Ubuntu 22.04 o successivo a 64 bit (o un’altra distribuzione altrettanto recente). Su Android serve Android 7 o successivo su un telefono a 64 bit.
 
 **Mac**
 
@@ -159,6 +161,12 @@ Un Mac deve avere Apple silicon (M1 o successivo) e macOS 13.3 o successivo; un 
 1. Scarica l’ultimo `.deb` (Ubuntu, Debian) o `.AppImage` (altre distribuzioni, o senza permessi di amministratore) da [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. `.deb`: esegui `sudo apt install ./PaperDuet_*_amd64.deb` in un terminale, poi apri PaperDuet dal menu delle applicazioni. `.AppImage`: non serve installarlo; esegui `chmod +x PaperDuet_*_amd64.AppImage` e aprilo.
 3. Scegli un modello. PaperDuet lo scarica, o trova la copia che hai già, e inizia subito a tradurre.
+
+**Android**
+
+1. Sul telefono, scarica l’ultimo `.apk` (`_arm64.apk`) da [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
+2. Aprilo per installarlo. Solo la prima volta: se Android lo chiede, consenti l’installazione di app da questa origine.
+3. Accedi a PaperDuet Pro o collega una tua API online. Il telefono non esegue un modello locale.
 
 Tutto qui. Il motore di traduzione è integrato nell’app e gli aggiornamenti richiedono un clic.
 
@@ -203,6 +211,7 @@ Sì, per lo studio e la ricerca personali, e per università, scuole, istituti d
 
 ## Registro delle modifiche
 
+- **0.8.24** (2026-12-09): PaperDuet 0.8.24 è qui🎉! Ecco PaperDuet per Android! Importa la tua libreria Zotero: fai clic sul pulsante Zotero accanto al campo arXiv e scegli la cartella dei dati di Zotero o un file RDF / BibTeX esportato. Gli articoli arrivano con i loro PDF, e le raccolte di Zotero diventano un insieme di categorie chiamato «Zotero». Ora puoi creare fino a tre insiemi di categorie tue. Il menu che compare quando selezioni del testo è stato ridisegnato. L’indice ora segue il punto in cui stai leggendo. Nelle Impostazioni, tra le fonti degli articoli, puoi aggiungere più cartelle aggiornate automaticamente. Novità: scegli la fonte di download (Cina continentale o Internazionale); si cambia in Impostazioni › Info.
 - **0.8.23** (2026-12-09): PaperDuet 0.8.23 è arrivato🎉! Ecco la sincronizzazione nel cloud: articoli, traduzioni, annotazioni e note si sincronizzano automaticamente tra i computer su cui hai effettuato l’accesso, cifrati sul tuo computer perché i contenuti restino del tutto privati (per ora solo per gli utenti Pro della beta) 🎉 Dopo l’accesso a Pro su un nuovo computer, ti viene chiesto se attivare lì la sincronizzazione; basta la password dell’account, senza codice di abbinamento. Quando accede un nuovo dispositivo, gli altri computer ricevono un avviso. Quando lo stesso articolo è diverso su due computer, scegli quale versione tenere. Novità: un pulsante dell’account in alto a destra. Da lì accedi a Pro e vedi l’utilizzo di questo mese e i dispositivi collegati. Novità: «File» nel menu del clic destro di un articolo mostra dove si trovano l’originale e i file esportati; un originale spostato viene ritrovato automaticamente. Le Impostazioni sono riorganizzate e si aprono e chiudono con la stessa animazione dello Spazio. Quando il nome di una categoria nella barra laterale è troppo lungo, si allarga sotto il puntatore e si vede per intero.
 - **0.8.22** (2026-12-07): PaperDuet 0.8.22 è arrivato🎉! Novità: server nella Cina continentale. Gli utenti nella Cina continentale ora scaricano direttamente, più veloce e in modo più stabile 🎉 Novità: segnalibri. Fai clic sulla piccola freccia in basso a destra per far uscire gli strumenti e aggiungi un segnalibro alla pagina corrente; i segnalibri compaiono accanto alla barra di scorrimento a destra. Un clic scorre fino alla pagina, un clic destro lo elimina. Novità: vai a una pagina. Fai clic sul numero di pagina nella barra degli strumenti (o premi ⌘G) e scrivi la pagina. Torna al punto precedente: dopo un salto da una citazione, un numero di pagina o un segnalibro, in basso compare «Torna a pagina N»; un clic ti riporta indietro (oppure ⌘[). I pulsanti Note e gli altri in basso a destra ora si possono riporre. Quando il nome di una categoria nella barra laterale è troppo lungo, lascia il puntatore sopra per vederlo per intero. Corretto: nessun menu con il clic destro dopo aver selezionato testo su più pagine. Corretto: in alcuni casi le evidenziazioni della traduzione sparivano riaprendo un articolo. Corretto: «Cambia settore (IA)» non funzionava con la libreria raggruppata per categorie personali. Corretto: il fumetto della citazione spariva premendo Ctrl / ⌘ per copiare.
 - **0.8.21** (2026-12-03): Risolti problemi noti.

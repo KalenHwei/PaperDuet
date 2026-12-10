@@ -17,6 +17,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Mac%20%C2%B7%20Apple%20%E6%99%B6%E7%89%87-111111?style=for-the-badge&logo=apple&logoColor=white" alt="下載 Mac 版（Apple 晶片）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Windows%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Windows 版（64 位元）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Linux%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Linux 版（64 位元）" height="36"></a>
+  <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Android%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Android 版（64 位元）" height="36"></a>
 </p>
 
 <p align="center">
@@ -24,6 +25,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 以上，Apple 晶片">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 和 11，64 位元">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux：Ubuntu 22.04 以上，64 位元">
+  <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 以上，64 位元">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="譯文語言：十種可選">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="授權：PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -139,7 +141,7 @@ PaperDuet 是一款論文管理、學習、理解工具：原文與譯文鏡像�
 
 ## 開始使用
 
-Mac 需要 Apple 晶片（M1 以後）和 macOS 13.3 以上；Windows 需要 Windows 10 或 11（64 位元）；Linux 需要 64 位元的 Ubuntu 22.04 以上（或同樣新的發行版）。
+Mac 需要 Apple 晶片（M1 以後）和 macOS 13.3 以上；Windows 需要 Windows 10 或 11（64 位元）；Linux 需要 64 位元的 Ubuntu 22.04 以上（或同樣新的發行版）。Android 需要 Android 7 以上的 64 位元手機。
 
 **Mac**
 
@@ -159,6 +161,12 @@ Mac 需要 Apple 晶片（M1 以後）和 macOS 13.3 以上；Windows 需要 Win
 1. 從 [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) 下載最新的 `.deb`（Ubuntu、Debian）或 `.AppImage`（其他發行版，或沒有管理員權限時）。
 2. `.deb`：在終端機執行 `sudo apt install ./PaperDuet_*_amd64.deb`，之後從應用程式選單打開。`.AppImage`：不必安裝，執行 `chmod +x PaperDuet_*_amd64.AppImage` 後直接打開。
 3. 選一個模型。PaperDuet 會下載它，或找到你已有的那份，然後馬上開始翻譯。
+
+**Android**
+
+1. 在手機上從 [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) 下載最新的 `.apk`（`_arm64.apk`）。
+2. 打開它安裝。僅限第一次：Android 詢問時，允許從這個來源安裝應用程式。
+3. 登入 PaperDuet Pro，或接上自己的線上 API。手機上不執行本機模型。
 
 就這麼簡單。翻譯引擎已經內建在 App 裡，更新也只要點一下。
 
@@ -203,6 +211,7 @@ H、N、1 到 5 作用於選取的文字。Windows 和 Linux 上用 Ctrl 代替 
 
 ## 更新紀錄
 
+- **0.8.24**（2026-12-09）：PaperDuet 0.8.24 來了🎉！隆重推出 Android 版 PaperDuet！ 支援匯入 Zotero 文獻庫：點 arXiv 輸入框旁的 Zotero 按鈕，選擇 Zotero 資料資料夾，或匯出的 RDF / BibTeX 檔案，論文和 PDF 會一起匯入，Zotero 裡的分類自動成為「Zotero類」。 自訂分類現在最多可以新增三組。 重新設計選取文字後的選單。 目錄現在會跟著頁面位置捲動。 設定中論文的來源，可以加入多個自動更新的資料夾。 新增下載來源選擇（中國大陸 / 國際），可以在設定 › 關於裡修改。
 - **0.8.23**（2026-12-09）：PaperDuet 0.8.23 來了🎉！隆重推出雲端同步功能：論文、譯文、批註和筆記在你登入的幾台電腦之間自動同步，且支援本機加密，內容保證完全隱私（目前僅支援內測 Pro 使用者） 🎉 新電腦登入 Pro 帳戶後，會詢問是否在這台電腦上開啟同步，用帳號密碼就能開啟，不需要配對碼；有新裝置登入時，其他電腦會收到提示。 兩台電腦上有同一篇論文但內容不同時，會讓你選擇保留哪一份。 新增右上角的帳號按鈕：可以登入 Pro，查看本月用量和已登入的裝置。 論文右鍵選單新增「檔案」：可以看到這篇論文的原文和匯出過的檔案在哪裡；原文被移走後會自動找回。 設定重新整理，開啟和關閉的動畫和「空間」一致。 側欄的分類名稱太長時，滑鼠停在上面會直接展開顯示全名。
 - **0.8.22**（2026-12-07）：PaperDuet 0.8.22 來了🎉！新增中國大陸地區伺服器。中國大陸地區使用者現在可以直連下載，更快更穩定 🎉 新增書籤：點右下角的小箭頭展開工具，就能為目前這一頁加書籤；書籤顯示在右側捲軸旁，點一下滑到那一頁，按右鍵可以刪除。 新增頁碼跳轉：點頂欄的頁碼（或按 ⌘G），輸入頁碼即可跳轉。 點擊引文能夠快速「回到原處」：點引文、頁碼或書籤跳走後，底部會出現「回到第 N 頁」，點一下就回去（也可以按 ⌘[）。 主頁面右下角的筆記等按鈕新增收納功能。 側欄的分類名稱太長時，滑鼠停在上面可以看到全名。 修正：跨頁選取文字後，按右鍵沒有選單的問題。 修正：部分情況下，重新開啟論文後譯文的醒目標示消失的問題。 修正：依自訂分類分組時，「修改 AI 學科聚類」無法使用的問題。 修正：引文氣泡在按 Ctrl / ⌘ 複製時消失的問題。
 - **0.8.21**（2026-12-03）：修正已知問題。

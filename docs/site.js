@@ -108,27 +108,30 @@
     window.addEventListener("pageshow", function () { document.body.classList.remove("leaving"); });
   }
 
-  // Download buttons go straight to the newest installer (.dmg for Mac, .exe for Windows, .deb for Linux;
+  // Download buttons go straight to the newest installer (.dmg for Mac, .exe for Windows, .deb for Linux,
+  // .apk for Android;
   // the one in the top bar follows the visitor's system), and show its version.
   var onWindows = /Windows/i.test(navigator.userAgent);
-  var onLinux = /Linux/i.test(navigator.userAgent) && !/Android/i.test(navigator.userAgent);
+  var onAndroid = /Android/i.test(navigator.userAgent);
+  var onLinux = /Linux/i.test(navigator.userAgent) && !onAndroid;
   var point = function (sel, href) {
     if (href) document.querySelectorAll(sel).forEach(function (a) { a.href = href; });
   };
-  var show = function (dmg, exe, deb, version) {
+  var show = function (dmg, exe, deb, version, apk) {
     point(".js-dl", dmg);
     point(".js-dl-win", exe);
     point(".js-dl-linux", deb);
-    point(".js-dl-auto", onWindows ? exe : onLinux ? deb : dmg);
+    point(".js-dl-android", apk);
+    point(".js-dl-auto", onAndroid && apk ? apk : onWindows ? exe : onLinux ? deb : dmg);
     if (version) document.querySelectorAll(".js-ver").forEach(function (s) { s.textContent = " \u00b7 v" + version; });
   };
   // The copy in mainland China (paperduet.com.cn) reads its own list, written when a version is uploaded
-  // (scripts/publish/cn/release.sh): { version, dmg, exe, deb } with addresses on dl.paperduet.com.cn.
+  // (scripts/publish/cn/release.sh): { version, dmg, exe, deb, apk } with addresses on dl.paperduet.com.cn.
   var own = document.body.getAttribute("data-downloads");
   if (own) {
     fetch(own, { cache: "no-cache" })
       .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { if (d) show(d.dmg, d.exe, d.deb, d.version); })
+      .then(function (d) { if (d) show(d.dmg, d.exe, d.deb, d.version, d.apk); })
       .catch(function () {});
     return;
   }
@@ -140,7 +143,8 @@
         var a = (rel.assets || []).filter(function (a) { return re.test(a.name); })[0];
         return a && a.browser_download_url;
       };
-      show(find(/\.dmg$/), find(/_x64-setup\.exe$/), find(/_amd64\.deb$/), String(rel.tag_name || "").replace(/^v/, ""));
+      show(find(/\.dmg$/), find(/_x64-setup\.exe$/), find(/_amd64\.deb$/), String(rel.tag_name || "").replace(/^v/, ""),
+        find(/_arm64\.apk$/));
     })
     .catch(function () {});
 })();
