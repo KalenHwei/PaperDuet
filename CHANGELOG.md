@@ -6,6 +6,22 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.25] - 2026-12-10
+
+### Added
+
+- When importing from Zotero, you can choose which collections to bring in.
+
+### Changed
+
+- In Settings, the menus for the translation language and the interface language now look like the translation font menu.
+- Tables, figure and table captions, paper titles and journal mastheads are recognized better.
+
+### Fixed
+
+- Translations that overlapped, kept stray English or skipped text around inline formulas in some papers.
+- List items set on the wrong lines in some papers.
+
 ## [0.8.24] - 2026-12-09
 
 ### Added
