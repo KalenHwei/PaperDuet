@@ -6,6 +6,16 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.27] - 2026-12-12
+
+### Added
+
+- PaperDuet Layout 0.1.0, a layout analysis model trained by PaperDuet: 50 times faster than the previous method built on an open-source model (Heron), with a third of the memory.
+
+### Changed
+
+- Heron is no longer downloaded unless chosen in Settings › Translation › Layout analysis.
+
 ## [0.8.26] - 2026-12-11
 
 ### Added
