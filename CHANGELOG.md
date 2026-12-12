@@ -6,6 +6,16 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.26] - 2026-12-11
+
+### Added
+
+- References can now be translated.
+
+### Fixed
+
+- Translated copies of some locked PDFs that were saved blank or garbled.
+
 ## [0.8.25] - 2026-12-10
 
 ### Added
