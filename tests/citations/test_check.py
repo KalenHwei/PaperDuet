@@ -23,6 +23,12 @@ class CitationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 list(read_ris(path))
 
+    def test_cjk_spacing_does_not_hide_a_lost_subtitle(self):
+        ref = [{"T1": "谁知道？——小组记忆"}]
+        self.assertEqual(compare(ref, [{"TI": "谁知道？ —— 小组记忆"}]), [])
+        self.assertTrue(compare(ref, [{"TI": "谁知道？"}]))
+        self.assertTrue(compare([{"TI": "A part"}], [{"TI": "Apart"}]))
+
     def test_author_block_and_lost_prefix(self):
         refs = [{"T1": "A full title"}, {"T1": "Part one: Part two"}]
         wrong = [{"T1": "Example University user@example.invalid"}, {"T1": "Part two"}]

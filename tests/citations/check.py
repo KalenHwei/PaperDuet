@@ -40,9 +40,10 @@ def read_ris(path):
 def title(record):
     text = record.get("T1") or record.get("TI", "")
     text = unicodedata.normalize("NFKC", text).casefold().strip().rstrip(".")
-    # Chinese titles in PDFs often have extra space around Latin acronyms.
+    # PDF line breaks can add spaces around CJK text and subtitle separators.
     text = " ".join(text.split())
-    return re.sub(r"(?<=[\u3400-\u9fff]) | (?=[\u3400-\u9fff])", "", text)
+    cjk = r"[\u3040-\u30ff\u3400-\u9fff—]"
+    return re.sub(rf"(?<={cjk}) | (?={cjk})", "", text)
 
 
 def doi(record):
