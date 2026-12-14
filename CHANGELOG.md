@@ -6,6 +6,14 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.28] - 2026-12-13
+
+### Fixed
+
+- Signing in and importing PDFs on Android.
+- Saving the translation of a large paper on Windows, which never finished.
+- Saving a translation on Windows failing in some cases with “the file already exists”.
+
 ## [0.8.27] - 2026-12-12
 
 ### Added
