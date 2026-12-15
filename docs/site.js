@@ -1085,7 +1085,8 @@
     proStage.append(gold,proTitle,promises);
     vista.append(sun,air,flecks,proStage);
     announcement.append(vista);
-    models.after(announcement);
+    // (Not on paperduet.com.cn: a site filed for personal use announces no paid service.)
+    if (!document.body.hasAttribute("data-downloads")) models.after(announcement);
     const benefits=Array.from(promises.children);
     let lastProgress=-1,lastExit=-1;
     function updateSunlight(vh) {
