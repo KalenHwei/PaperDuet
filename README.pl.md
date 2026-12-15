@@ -5,7 +5,11 @@
 <h1 align="center">PaperDuet</h1>
 
 <p align="center">
-  <em>Narzędzie dla badaczy do porządkowania, studiowania i rozumienia artykułów!</em><br>
+  <em>W zwierciadle przekładu.</em><br>
+  Tłumaczenie offline nie wymaga konta.
+</p>
+
+<p align="center">
   <a href="https://paperduet.com">paperduet.com</a>
 </p>
 
@@ -31,144 +35,143 @@
 </p>
 
 <p align="center">
-  <strong>PaperDuet pomaga porządkować, studiować i rozumieć każdy artykuł.</strong><br>
-  Siedem modeli tłumaczeniowych AI typu open source działa na Twoim komputerze, możesz też podłączyć API online.<br>
-  Za darmo i bez rejestracji!
+  <img src="assets/pl/layout.gif" width="880" alt="Schemat i wzory w tych samych miejscach po obu stronach. Podświetlenie wskazuje odpowiadające sobie akapity.">
 </p>
 
-PaperDuet to narzędzie do porządkowania, studiowania i rozumienia artykułów: oryginał i tłumaczenie stoją obok siebie jak w lustrze, a wzory, rysunki i tabele są wyrównane strona po stronie; przeczytane artykuły trafiają na półkę i do przestrzeni, gdzie AI odnajduje je na nowo. PaperDuet jest darmowy: z modelem lokalnym wszystko działa na Twoim komputerze, a w razie potrzeby można podłączyć internetowe API.
+## Obok siebie, strona po stronie.
 
-## Otwórz – i już po polsku
+Po lewej widzisz oryginał, po prawej tłumaczenie. Obie wersje przewijasz i powiększasz jednocześnie. Wskaż akapit, by podświetlić jego odpowiednik. Po zmianie języka układ kolumn, podpisów, przypisów i bibliografii pozostaje taki sam.
+Tłumacz za pomocą lokalnego modelu lub własnego klucza API.
 
 <p align="center">
-  <img src="assets/pl/open.gif" width="880" alt="PaperDuet tłumaczy Attention Is All You Need od zera: najpierw spis treści na pasku bocznym staje się polski, potem tytuł i streszczenie prawej strony pojawiają się po polsku w miejscu, w którym są w oryginale">
+  <img src="assets/pl/open.gif" width="880" alt="Po prawej stronie oryginału stopniowo pojawia się polskie tłumaczenie tytułu i streszczenia artykułu „Attention Is All You Need”.">
 </p>
 
-Upuść plik PDF, a tłumaczenie się zacznie. Najpierw nagłówki: spis treści na pasku bocznym od razu jest po polsku i widać, jak zbudowany jest artykuł; potem tytuł, streszczenie i wstęp. Siedem otwartych modeli tłumaczących działa na Twoim komputerze, można też podłączyć internetowe API.
+## Twoje artykuły rozświetlają niebo.
 
-## Twoja biblioteka to Twoje gwiaździste niebo
+W widoku „Przestrzeń” każda gwiazda to jeden artykuł. Prace o podobnej tematyce tworzą skupiska. Przybliż wybrany obszar mapy i kliknij dwukrotnie gwiazdę, aby otworzyć artykuł.
 
 <p align="center">
-  <img src="assets/pl/space.gif" width="880" alt="Przestrzeń nocą: kamera cofa się z wnętrza galaktyki, aż widać całą bibliotekę; potem kolejno dwukrotne kliknięcia „Sztuczna inteligencja”, „Widzenie komputerowe” i „Sieci konwolucyjne”, poziom po poziomie w głąb, a na końcu artykuł, który otwiera się z oryginałem i tłumaczeniem obok siebie">
+  <img src="assets/pl/space.gif" width="880" alt="Powiększenie mapy od dziedziny sztucznej inteligencji po pojedynczy artykuł o sieciach splotowych.">
 </p>
 
-Przedstawiamy Space: Twoje artykuły rozpościerają się teraz przed Tobą jak gwiaździste niebo. Możesz w bardziej intuicyjny sposób zbudować własną, widoczną bazę wiedzy.
+## Powrót do lektur, strona po stronie.
 
-## Każdy postęp zapisany
+Każda kratka na półce to tydzień. Im ciemniejsza, tym więcej czasu zajęła lektura. Wybierz dziedzinę, aby zobaczyć listę artykułów i daty lektury. Kliknij artykuł prawym przyciskiem myszy, by dodać etykietę.
 
 <p align="center">
-  <img src="assets/pl/shelf.gif" width="880" alt="Półka na stronie startowej: u góry liczba artykułów, łączny czas czytania i dni z rzędu; wskaźnik na kratce tygodnia pokazuje, ile artykułów przeczytano w tym tygodniu i jak długo; kliknięcie „Sztuczna inteligencja” rozwija jej poddziedziny i filtruje artykuły poniżej; prawym przyciskiem artykuł dostaje etykietę, a dwukrotne kliknięcie go otwiera">
+  <img src="assets/pl/shelf.gif" width="880" alt="Na półce widać czas czytania w kolejnych tygodniach, artykuły z wybranej dziedziny i menu dodawania etykiet.">
 </p>
 
-Półka na stronie startowej zapisuje, ile artykułów przeczytano, jak długo łącznie i ile dni z rzędu. Każda kratka to tydzień, tym ciemniejsza, im dłużej czytano; kliknij dziedzinę, a artykuły i oś czasu poniżej pójdą za nią. Prawym przyciskiem nadasz artykułowi własne etykiety.
+## Gdy tytuł umyka, a myśl zostaje.
 
-## Nie możesz znaleźć artykułu? Zapytaj AI!
+Wpisz na przykład „artykuł, który dzieli obrazy na fragmenty dla Transformera”. Wyszukiwarka AI sprawdza tytuły, oryginały, tłumaczenia i streszczenia w bibliotece. Wyróżnia znalezione słowa w kontekście. Do wyszukiwania po polsku lub angielsku potrzebujesz własnego klucza API lub PaperDuet Pro.
 
 <p align="center">
-  <img src="assets/pl/ask.gif" width="880" alt="W wyszukiwaniu AI na stronie startowej wpisano „artykuł, który dzieli obrazy na fragmenty dla Transformera” i ten artykuł trafia na górę razem ze znalezionym fragmentem; drugie zdanie, o uczeniu ze wzmocnieniem i rozumowaniu matematycznym, znajduje inny">
+  <img src="assets/pl/ask.gif" width="880" alt="Pierwszym wynikiem wyszukiwania o podziale obrazów na fragmenty jest artykuł o modelu Vision Transformer.">
 </p>
 
-Nie trzeba pamiętać tytułu: powiedz jednym zdaniem, czego szukasz, a wyszukiwanie AI znajdzie to w tytułach, oryginałach, tłumaczeniach i streszczeniach i pokaże znaleziony fragment. Pytaj po polsku albo po angielsku.
+## Jedna notatka na obu stronach.
 
-## Każda strona taka, jaka była
+Zaznacz tekst kolorem, podkreśl zdanie lub dodaj notatkę w tłumaczeniu. Te same oznaczenia pojawią się w oryginale. Po eksporcie odczytasz je jako standardowe adnotacje PDF w aplikacji Podgląd, w Zotero i w innych czytnikach PDF.
 
 <p align="center">
-  <img src="assets/pl/layout.gif" width="880" alt="Przewijanie artykułu: schemat architektury, rysunki i wzory są po obu stronach dokładnie w tych samych miejscach; wskaźnik na akapicie podświetla jego odpowiednik po drugiej stronie; inny język tłumaczenia, ten sam układ">
+  <img src="assets/pl/notes.gif" width="880" alt="Zdanie zaznaczone w polskim tłumaczeniu i ta sama notatka przy angielskim oryginale.">
 </p>
 
-Po lewej oryginał, po prawej tłumaczenie; obie strony przewijają się i powiększają razem. Kolumny, nagłówki, podpisy, przypisy i bibliografia są rozpoznawane same, a wzory, rysunki i tabele zostają na swoich miejscach; wskaż akapit, a jego odpowiednik po drugiej stronie się podświetli. Zmień język tłumaczenia, a układ zostanie ten sam.
+## Artykuł razem z notatkami.
 
-## Chcesz robić notatki? Załatwione!
+Po zakończeniu tłumaczenia kliknij zielony znacznik. W jednym folderze zapisz oryginał z adnotacjami w PDF oraz przekład w PDF lub Markdown. Kliknij żarówkę, by zobaczyć streszczenie z pytaniem badawczym, metodami i wynikami.
 
 <p align="center">
-  <img src="assets/pl/notes.gif" width="880" alt="Włączono zakreślacz i wybrano kolor; zaznaczono zdanie polskiego tłumaczenia i dopisano notatkę, a odpowiadające mu angielskie zdanie po lewej dostaje to samo zaznaczenie, które otwiera tę samą notatkę">
+  <img src="assets/pl/finish.gif" width="880" alt="Zapis tłumaczenia w dwóch formatach i oryginału z adnotacjami oraz podgląd streszczenia artykułu.">
 </p>
 
-Zakreślaj, podkreślaj i pisz notatki bezpośrednio w tłumaczeniu; odpowiadające zdanie oryginału zaznaczy się samo. Oryginał wyeksportowany z Twoimi notatkami zawiera standardowe adnotacje PDF, więc Podgląd, Zotero i inne aplikacje pokazują je bez zmian.
+## What's more
 
-## Przeczytane? Zabierz ze sobą.
+- **Dziesięć języków** Na pasku narzędzi wybierz język tłumaczenia. Dostępne są chiński uproszczony i tradycyjny, japoński, koreański, francuski, niemiecki, hiszpański, włoski, polski i rosyjski.
+- **Kolejność tłumaczenia** Kliknij dwukrotnie akapit w oryginale, by przetłumaczyć go jako następny.
+- **Kontrola jakości** PaperDuet porównuje wzory, liczby i kolejność zdań z oryginałem. W razie rozbieżności ponawia tłumaczenie. Dla każdego artykułu tworzy osobny słownik terminów.
+- **Wybór fragmentów** Kliknij blok tekstu prawym przyciskiem myszy i wybierz, czy chcesz go przetłumaczyć, czy pozostawić w oryginale.
+- **Widok i wyszukiwanie** Wyświetl jedną wersję lub obie obok siebie. Przeszukuj oba teksty naraz i korzystaj z dwujęzycznego spisu treści. Po ponownym otwarciu artykułu wrócisz do miejsca przerwania lektury.
+- **Własna terminologia** Ustal, jak przetłumaczyć dany termin w całym artykule.
+- **Rozpoznawanie tekstu** Jeśli w pliku PDF tekst ma postać obrazu, PaperDuet na Macu i w systemie Windows rozpozna go przed tłumaczeniem za pomocą systemowej funkcji OCR.
+- **Import folderów** Pliki PDF dodane do zaimportowanego folderu automatycznie pojawią się w bibliotece.
+- **Aktualizacje i pamięć podręczna** Na komputerze możesz instalować aktualizacje w aplikacji i czyścić pamięć podręczną w ustawieniach.
+- **Wygląd** Wybierz jasny lub ciemny motyw albo włącz tryb nocny.
 
 <p align="center">
-  <img src="assets/pl/finish.gif" width="880" alt="Ostatnie akapity artykułu zostają przetłumaczone, a pierścień postępu na pasku narzędzi zmienia się w zielony znacznik; jedno kliknięcie zapisuje przetłumaczony PDF, Markdown i oryginał z adnotacjami w folderze artykułu; potem otwiera się żarówkę obok i słowo po słowie pojawia się napisane przez AI streszczenie całego artykułu; na końcu zapisane pliki widać w Finderze">
+  <img src="docs/images/screenshot-dark.png" width="880" alt="Ciemny motyw, dwujęzyczny spis treści i schemat transformera z oznaczeniami w obu wersjach artykułu.">
 </p>
 
-Gdy cały artykuł jest przetłumaczony, pierścień na pasku narzędzi zmienia się w zielony znacznik: jedno kliknięcie zapisuje razem przetłumaczony PDF, Markdown i oryginał z adnotacjami w folderze artykułu. Żarówka obok to streszczenie AI, napisane przez model po przeczytaniu całego artykułu: pytanie, metoda i wyniki na pierwszy rzut oka.
+## Siedem modeli do tłumaczenia offline
 
-## I to nie wszystko
-
-- **Dziesięć języków tłumaczenia.** Jednym kliknięciem na pasku narzędzi przełączasz się między językami: 简体中文, 繁體中文, 日本語, 한국어, Français, Deutsch, Español, Italiano, Polski i Русский.
-- **Dwuklik, by przetłumaczyć wcześniej.** Chcesz najpierw przeczytać dalszy akapit? Kliknij go dwukrotnie w oryginale, a zostanie przetłumaczony jako następny, bez czekania na postęp.
-- **Wbudowana kontrola jakości.** Wzory, liczby i kolejność zdań są sprawdzane w każdej odpowiedzi modelu, z automatycznymi ponownymi próbami, a glosariusz tworzony dla każdego artykułu dba o spójność terminów.
-- **Ty decydujesz, co tłumaczyć.** Kliknij prawym przyciskiem dowolny blok, aby go przetłumaczyć lub zostawić oryginał.
-- **Czytaj po swojemu.** Przeszukuj oryginał i tłumaczenie jednocześnie, przeglądaj dwujęzyczny spis treści, wskaż akapit, aby znaleźć jego odpowiednik, i wyświetlaj oryginał, tłumaczenie albo oba naraz. PaperDuet pamięta ostatnio czytane miejsce.
-- **Własne terminy.** Wskaż, jak tłumaczyć dany termin, a cały artykuł będzie się tego trzymał.
-- **Skany też da się czytać.** Pliki PDF, w których tekst jest narysowany jako kształty, a nie zapisany jako tekst, są odczytywane systemowym rozpoznawaniem tekstu na Macu i w Windows, a potem tłumaczone.
-- **Foldery zawsze aktualne.** Zaimportuj folder raz, a artykuły włożone do niego później same pojawią się w bibliotece.
-- **Jedno kliknięcie, by zaktualizować, jedno, by posprzątać.** Nowa wersja instaluje się jednym kliknięciem; pamięć podręczną czyści się jednym kliknięciem w Ustawieniach.
-- **Zaprojektowany, by cieszyć oko.** Czysty, elegancki szklany wygląd z motywem jasnym, ciemnym i trybem czytania nocnego.
-
-<p align="center">
-  <img src="docs/images/screenshot-dark.png" width="880" alt="PaperDuet w ciemnym motywie: strona 3 ze schematem Transformera po lewej i po prawej, żółte i zielone wyróżnienie w oryginale i w tłumaczeniu oraz dwujęzyczny spis treści na pasku bocznym">
-</p>
-
-## Siedem modeli, wszystkie na Twoim komputerze
-
-Wybierz model przy pierwszym uruchomieniu PaperDuet, a zmienisz go w dowolnej chwili w Ustawieniach › Model › Zmień model. Wszystkie są stworzone do tłumaczenia i po pobraniu działają całkowicie offline.
+Przy pierwszym uruchomieniu na komputerze wybierz model. Po pobraniu możesz tłumaczyć bez internetu i bez zakładania konta. Model zmienisz w sekcji Ustawienia › Model › Zmień model.
 
 | Model | Twórca | Rozmiar | Kiedy wybrać |
 | --- | --- | --- | --- |
-| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(zalecany)** | Tencent Hunyuan | 1.3 GB | Szybki i lekki |
-| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | Zespół Index z bilibili | 2.1 GB | Najlepszy wszechstronny wybór; kontrole i glosariusz PaperDuet są dostrojone właśnie do niego |
-| [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | Szybki i lekki |
-| [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Gdy tłumaczenie ma być bliskie oryginałowi |
-| [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Słabsze komputery: najmniejszy i najszybszy |
-| [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | Tencent Hunyuan | 8.0 GB | Gdy chcesz najpłynniejszego tłumaczenia, na komputerze z 16 GB pamięci lub więcej |
-| [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (eksperymentalny) | Google | 4.1 GB | Gdy chcesz wypróbować model tłumaczeniowy Google |
+| [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(zalecany)** | Tencent Hunyuan | 1.3 GB | Mały, szybki model do tłumaczenia |
+| [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | Zespół Index z bilibili | 2.1 GB | Do tego modelu dostosowano kontrolę jakości i słownik terminów w PaperDuet |
+| [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | Mały, szybki model do tłumaczenia |
+| [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Tłumaczenie bliskie oryginałowi |
+| [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Do komputerów z małą ilością pamięci |
+| [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | Tencent Hunyuan | 8.0 GB | Tłumaczenie na chiński na komputerach z co najmniej 16 GB RAM |
+| [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (eksperymentalny) | Google | 4.1 GB | Do porównywania tłumaczeń z innymi modelami |
 
-Z zalecanym modelem tłumaczenie 15-stronicowego artykułu trwa na M5 Pro około 2 minut, a po ustawieniu opcji „Akapitów jednocześnie” na 2 lub 3 w Ustawieniach › Model – około minuty.
+## PaperDuet Pro · Już wkrótce
 
-Masz już któryś z tych modeli z LM Studio, llama.cpp lub Hugging Face? PaperDuet go znajdzie i użyje tam, gdzie jest, bez ponownego pobierania.
+- **Szybkie tłumaczenie AI w chmurze**<br>
+  Tłumacz całe artykuły bez pobierania modelu.
+- **Grupowanie według tematów z AI**<br>
+  Grupuj artykuły według tematu i przeglądaj powiązane prace na mapie w Space.
+- **Wyszukiwanie AI**<br>
+  Opisz, co pamiętasz, aby odnaleźć przeczytany artykuł.
+- **Synchronizacja w chmurze między urządzeniami**<br>
+  Synchronizuj artykuły, tłumaczenia, adnotacje i notatki między urządzeniami.
 
-Komputer nie radzi sobie z lokalnymi modelami? Wybierz „Użyj API” przy wyborze modelu i wpisz własny klucz API, aby korzystać z OpenAI, Claude, DeepSeek, Qwen, Kimi, GLM, Doubao lub dowolnej usługi zgodnej z OpenAI. Lista lokalnych modeli się zwinie, a tłumaczenie, streszczenia oraz porządkowanie i wyszukiwanie z AI będą działać przez tę usługę. Klucz zostaje na Twoim komputerze.
+*Część funkcji jest już dostępna w wersji beta PaperDuet Pro.*
 
-## Prywatność od podstaw
+## Instalacja
 
-- Twoje artykuły, tłumaczenia i notatki zostają na Twoim komputerze. Przy korzystaniu z API tłumaczony tekst trafia do wybranej usługi. Gdy model online (Twoje API lub PaperDuet Pro) porządkuje bibliotekę, trafia do niego także tekst artykułów, by je streścić i sklasyfikować; można to wyłączyć w Ustawieniach.
-- Tylko jeśli się zgodzisz, PaperDuet wysyła anonimowe dane o użytkowaniu i diagnostyce (wersja, system, język interfejsu, model i rodzaje błędów), nigdy treść artykułów, a wysyłanie możesz w każdej chwili wyłączyć w Ustawieniach.
-- Gdy coś pójdzie nie tak, PaperDuet wysyła twórcy raport o błędzie: co się nie udało, wersję i system, bez ścieżek plików i treści artykułów. Możesz to wyłączyć w Ustawieniach › Dane. Zawiera też nazwy ostatnich czynności i kilka faktów, np. przedział liczby stron artykułu.
-- Gdy napiszesz w aplikacji opinię i klikniesz Wyślij, Twój tekst (i adres e-mail, jeśli go podasz) trafia do twórcy razem z wersją i systemem.
-- Z modelem lokalnym PaperDuet łączy się z internetem tylko po to, by pobrać model, sprawdzić uaktualnienia i wysłać powyższe dane i raporty oraz Twoje opinie; wyłączyć możesz wszystko oprócz pobierania modelu.
-
-## Pierwsze kroki
-
-Na Macu potrzebujesz czipu Apple (M1 lub nowszego) i systemu macOS 13.3 lub nowszego; na PC – 64-bitowego systemu Windows 10 lub 11; na Linuksie – 64-bitowego Ubuntu 22.04 lub nowszego (albo innej równie nowej dystrybucji). Android wymaga telefonu 64-bitowego z Androidem 7 lub nowszym.
+PaperDuet działa na Macach z czipem Apple M1 lub nowszym i systemem macOS 13.3 lub nowszym. Obsługuje też 64-bitowe wersje Windows 10 i 11, Ubuntu od wersji 22.04 i porównywalne dystrybucje Linuksa. Na telefonie wymaga 64-bitowego Androida 7 lub nowszego.
 
 **Mac**
 
-1. Pobierz najnowszy plik `.dmg` z [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
-2. Przeciągnij PaperDuet do folderu Aplikacje i otwórz go stamtąd.
-3. Tylko przy pierwszym uruchomieniu: PaperDuet nie przeszedł jeszcze notaryzacji Apple, więc macOS poprosi Cię o potwierdzenie. Otwórz Ustawienia systemowe › Prywatność i ochrona i kliknij **Otwórz mimo to**. (Możesz też wykonać w Terminalu polecenie `xattr -dr com.apple.quarantine /Applications/PaperDuet.app`.)
-4. Wybierz model. PaperDuet go pobierze albo znajdzie kopię, którą już masz, i od razu zacznie tłumaczyć.
+1. Pobierz plik `.dmg` ze strony [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest).
+2. Otwórz plik i przeciągnij PaperDuet do folderu Aplikacje. Uruchom aplikację z tego folderu.
+3. Aplikacja nie ma jeszcze poświadczenia Apple. Jeśli macOS wstrzyma jej otwieranie, sprawdź źródło pliku. Jeśli mu ufasz, przejdź do Ustawień systemowych › Prywatność i ochrona i kliknij **Otwórz mimo to**.
+4. Wybierz model. PaperDuet użyje kopii z komputera lub pobierze brakujące pliki.
 
 **Windows**
 
-1. Pobierz najnowszy instalator dla Windows (`_x64-setup.exe`) z [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
-2. Uruchom go. Tylko za pierwszym razem: jeśli Windows wyświetli komunikat „System Windows ochronił ten komputer”, kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
-3. Wybierz model. PaperDuet go pobierze albo znajdzie kopię, którą już masz, i od razu zacznie tłumaczyć.
+1. Pobierz instalator dla Windows (`_x64-setup.exe`) ze strony [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest).
+2. Uruchom instalator. Jeśli Windows wyświetli ostrzeżenie, kliknij **Więcej informacji** i sprawdź źródło pliku. Wybierz **Uruchom mimo to** tylko wtedy, gdy ufasz źródłu.
+3. Wybierz model. PaperDuet użyje kopii z komputera lub pobierze brakujące pliki.
 
 **Linux**
 
-1. Pobierz najnowszy plik `.deb` (Ubuntu, Debian) lub `.AppImage` (inne dystrybucje albo brak uprawnień administratora) z [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
-2. `.deb`: uruchom w terminalu `sudo apt install ./PaperDuet_*_amd64.deb`, a potem otwórz PaperDuet z menu aplikacji. `.AppImage`: nie trzeba niczego instalować – uruchom `chmod +x PaperDuet_*_amd64.AppImage` i otwórz plik.
-3. Wybierz model. PaperDuet go pobierze albo znajdzie kopię, którą już masz, i od razu zacznie tłumaczyć.
+1. Ze strony [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest) pobierz pakiet `.deb` dla Ubuntu lub Debiana. Jeśli używasz innej dystrybucji lub nie masz uprawnień administratora, wybierz plik `.AppImage`.
+2. Aby zainstalować pakiet `.deb`, uruchom `sudo apt install ./PaperDuet_*_amd64.deb` w terminalu i otwórz PaperDuet z menu aplikacji. Plik `.AppImage` otworzysz bez instalacji po wykonaniu polecenia `chmod +x PaperDuet_*_amd64.AppImage`.
+3. Wybierz model. PaperDuet użyje kopii z komputera lub pobierze brakujące pliki.
 
 **Android**
 
-1. Na telefonie pobierz najnowszy plik `.apk` (`_arm64.apk`) z [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
-2. Otwórz go, aby zainstalować. Tylko za pierwszym razem: gdy Android zapyta, zezwól na instalowanie aplikacji z tego źródła.
-3. Zaloguj się do PaperDuet Pro albo podłącz własne API online. Telefon nie uruchamia lokalnego modelu.
+1. Na telefonie otwórz stronę [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest) i pobierz plik z końcówką `_arm64.apk`.
+2. Otwórz plik, aby zainstalować aplikację. Jeśli Android poprosi o zgodę na instalację z tego źródła, sprawdź je przed zatwierdzeniem.
+3. Zaloguj się do PaperDuet Pro lub podaj własny klucz API. Wersja na Androida nie obsługuje modeli lokalnych.
 
-To wszystko. Silnik tłumaczenia jest wbudowany w aplikację, a uaktualnienie wymaga jednego kliknięcia.
+Aby zaktualizować aplikację na Androidzie, pobierz najnowszy plik APK ze strony PaperDuet lub z sekcji Releases na GitHubie.
+
+<details>
+<summary><b>Pierwsza strona.</b></summary>
+
+Na komputerze możesz tłumaczyć offline lub korzystać z własnego klucza API.
+
+Otwórz PDF. Na pasku bocznym zobaczysz nagłówki sekcji w obu językach. Możesz już czytać pierwsze zdania streszczenia, gdy PaperDuet tłumaczy resztę, lub przejść do wybranej sekcji ze spisu treści.
+
+Najpierw pojawia się tłumaczenie tytułu, a potem kolejne akapity streszczenia. Jeśli chcesz zacząć od innego fragmentu, kliknij go dwukrotnie w oryginale.
+
+</details>
 
 <details>
 <summary><b>Skróty klawiszowe</b></summary>
@@ -195,66 +198,85 @@ H, N i klawisze od 1 do 5 działają na zaznaczonym tekście. W systemach Window
 
 </details>
 
-## Często zadawane pytania
+## Częste pytania
 
 ### Który model wybrać?
 
-Zacznij od Hy-MT3-1.8B. Po najpłynniejsze tłumaczenie na komputerze z 16 GB pamięci lub więcej sięgnij po Hy-MT2-7B. Jeśli komputer sobie nie radzi, wybierz „Użyj API”.
+Na początek polecamy Hy-MT3-1.8B. Jeśli zależy Ci na naturalnym brzmieniu przekładu na chiński i masz co najmniej 16 GB RAM, wypróbuj Hy-MT2-7B. Jeśli tłumaczenie na komputerze trwa zbyt długo, wybierz „Użyj API”.
 
-### Czy PaperDuet jest bezpłatny?
+### Czy mogę użyć wcześniej pobranego modelu?
 
-Tak, do osobistej nauki i badań, a także dla uczelni, szkół, instytutów badawczych i innych organizacji non-profit. Korzystanie z PaperDuet w firmie lub na rzecz firmy wymaga licencji komercyjnej: napisz na [support@paperduet.com](mailto:support@paperduet.com).
+PaperDuet wykrywa modele pobrane wcześniej z LM Studio, llama.cpp lub Hugging Face i korzysta z nich bez ponownego pobierania.
 
-## Plany
+### Jak użyć własnego klucza API?
 
-- **Złożone tłumaczenia artykułów z arXiv.** Tłumaczenie kodu źródłowego LaTeX artykułu i kompilacja z fontami języka docelowego, aby otrzymać przetłumaczone wydanie w pełnym składzie.
+Na liście modeli wybierz „Użyj API” i wpisz swój klucz. PaperDuet obsługuje OpenAI, Claude, DeepSeek, Qwen, Kimi, GLM, Doubao oraz usługi zgodne z API OpenAI. Wybrana usługa będzie tłumaczyć, streszczać i klasyfikować artykuły oraz obsługiwać wyszukiwanie z użyciem AI. Klucz jest przechowywany tylko na Twoim urządzeniu.
+
+### Kto może korzystać z PaperDuet bezpłatnie?
+
+Osoby uczące się lub prowadzące własne badania, uczelnie, szkoły, instytuty badawcze i inne organizacje non-profit. Korzystanie z PaperDuet w firmie lub na jej rzecz wymaga licencji komercyjnej. W tej sprawie napisz na [support@paperduet.com](mailto:support@paperduet.com).
+
+## W planach
+
+- **Skład artykułów z arXiv** Planujemy tłumaczyć artykuły bezpośrednio z plików źródłowych LaTeX i kompilować je z użyciem fontów odpowiednich dla języka przekładu.
+
+## Prywatność i dane
+
+- Przy tłumaczeniu lokalnym tekst jest przetwarzany na komputerze. Gdy korzystasz z usługi online, dostawca otrzymuje tekst do tłumaczenia. Jeśli do porządkowania biblioteki używasz własnego API lub PaperDuet Pro, usługa otrzymuje też teksty artykułów do streszczenia i klasyfikacji. Automatyczne porządkowanie możesz wyłączyć w ustawieniach.
+- Tylko za Twoją zgodą PaperDuet przesyła anonimowe dane o użytkowaniu i diagnostyce. Obejmują one wersję aplikacji, system, język interfejsu, model i rodzaje błędów. Nie zawierają treści artykułów. Zgodę możesz wycofać w ustawieniach.
+- W razie błędu twórca aplikacji otrzymuje raport z opisem błędu, wersją aplikacji, nazwą systemu, nazwami ostatnich czynności i informacjami takimi jak przybliżona liczba stron. Raport nie zawiera ścieżek do plików ani treści artykułów. Wysyłanie raportów wyłączysz w sekcji Ustawienia › Dane.
+- Po kliknięciu „Wyślij” twórca aplikacji otrzyma Twoją opinię, informacje o wersji aplikacji i systemie oraz adres e-mail, jeśli go podasz.
+- PaperDuet korzysta z internetu m.in. do pobierania modeli, sprawdzania aktualizacji oraz wysyłania danych diagnostycznych, raportów o błędach i opinii. Z Crossref i arXiv pobiera informacje o autorach, miejscu i roku publikacji. Możesz to wyłączyć w sekcji Ustawienia › Dane. Jeśli włączysz synchronizację w chmurze w wersji beta PaperDuet Pro, aplikacja zaszyfruje artykuły, tłumaczenia, adnotacje i notatki na komputerze przed przesłaniem ich na inne komputery powiązane z tym samym kontem.
 
 ## Historia zmian
 
-- **0.8.28** (2026-12-13): PaperDuet 0.8.28 już jest🎉! Naprawiono logowanie i import plików PDF na Androidzie. Naprawiono zapisywanie tłumaczenia dużego artykułu w Windows, które się zawieszało. Naprawiono zapisywanie tłumaczenia w Windows, które czasem kończyło się błędem „plik już istnieje”. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
-- **0.8.27** (2026-12-12): PaperDuet 0.8.27 już jest🎉! Przedstawiamy PaperDuet Layout 0.1.0 – model analizy układu wytrenowany przez PaperDuet: 50 razy szybszy od obecnej metody opartej na modelu open source, przy jednej trzeciej pamięci. Jeśli układ strony wychodzi źle, możesz wrócić do dotychczasowej metody w Ustawienia › Tłumaczenie › Analiza układu. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
-- **0.8.26** (2026-12-11): PaperDuet 0.8.26 już jest🎉! Bibliografię można teraz przetłumaczyć. Naprawiono zapis tłumaczeń niektórych zaszyfrowanych plików PDF, które były puste lub nieczytelne. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
-- **0.8.25** (2026-12-10): PaperDuet 0.8.25 już jest🎉! Przy imporcie z Zotero możesz wybrać kolekcje do zaimportowania. W Ustawieniach menu języka tłumaczenia i języka interfejsu wyglądają teraz tak jak menu czcionki tłumaczenia. Lepiej rozpoznawane są tabele, podpisy rysunków i tabel, tytuły artykułów i winiety czasopism. Naprawiono tłumaczenia, które w niektórych artykułach nakładały się, zawierały angielski tekst lub pomijały fragmenty przy wzorach w wierszu. Naprawiono elementy list ustawiane w niewłaściwych wierszach w niektórych artykułach. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
-- **0.8.24** (2026-12-09): PaperDuet 0.8.24 już jest🎉! Przedstawiamy PaperDuet na Androida! Import biblioteki Zotero: kliknij przycisk Zotero obok pola arXiv i wybierz folder danych Zotero albo wyeksportowany plik RDF / BibTeX. Artykuły trafiają razem z plikami PDF, a kolekcje Zotero stają się zestawem kategorii o nazwie „Zotero”. Możesz teraz utworzyć do trzech zestawów własnych kategorii. Menu pojawiające się po zaznaczeniu tekstu zostało zaprojektowane na nowo. Spis treści podąża teraz za miejscem, w którym czytasz. W Ustawieniach, wśród źródeł artykułów, możesz dodać kilka automatycznie aktualizowanych folderów. Nowość: wybór źródła pobierania (Chiny kontynentalne lub międzynarodowe); można go zmienić w Ustawienia › O programie.
-- **0.8.23** (2026-12-09): PaperDuet 0.8.23 już jest🎉! Przedstawiamy synchronizację w chmurze: artykuły, tłumaczenia, adnotacje i notatki synchronizują się automatycznie między komputerami, na których się logujesz, i są szyfrowane na Twoim komputerze, więc treści pozostają całkowicie prywatne (na razie tylko dla użytkowników Pro w wersji beta) 🎉 Po zalogowaniu do Pro na nowym komputerze pojawi się pytanie, czy włączyć na nim synchronizację; wystarczy hasło do konta, bez kodu parowania. Gdy zaloguje się nowe urządzenie, pozostałe komputery dostaną powiadomienie. Gdy ten sam artykuł różni się na dwóch komputerach, wybierasz, którą wersję zachować. Nowość: przycisk konta w prawym górnym rogu. Tam zalogujesz się do Pro i zobaczysz wykorzystanie w tym miesiącu oraz zalogowane urządzenia. Nowość: „Pliki” w menu prawego przycisku artykułu pokazują, gdzie są oryginał i wyeksportowane z niego pliki; przeniesiony oryginał zostaje odnaleziony automatycznie. Ustawienia są uporządkowane na nowo i otwierają się oraz zamykają z tą samą animacją co Przestrzeń. Gdy nazwa kategorii na pasku bocznym jest za długa, pod wskaźnikiem rozszerza się i widać ją w całości.
-- **0.8.22** (2026-12-07): PaperDuet 0.8.22 już jest🎉! Nowość: serwery w Chinach kontynentalnych. Użytkownicy w Chinach kontynentalnych mogą teraz pobierać bezpośrednio, szybciej i stabilniej 🎉 Nowość: zakładki. Kliknij małą strzałkę w prawym dolnym rogu, aby wysunąć narzędzia, i dodaj zakładkę do bieżącej strony; zakładki pojawiają się obok paska przewijania po prawej. Kliknięcie przewija do strony, prawy przycisk ją usuwa. Nowość: przejście do strony. Kliknij numer strony na pasku narzędzi (lub naciśnij ⌘G) i wpisz numer strony. Powrót do poprzedniego miejsca: po przejściu z cytowania, numeru strony lub zakładki na dole pojawia się „Wróć do strony N”; kliknięcie przenosi z powrotem (lub ⌘[). Przyciski Notatek i inne w prawym dolnym rogu można teraz schować. Gdy nazwa kategorii na pasku bocznym jest za długa, zatrzymaj na niej wskaźnik, aby zobaczyć ją w całości. Naprawiono: brak menu pod prawym przyciskiem po zaznaczeniu tekstu na kilku stronach. Naprawiono: w niektórych przypadkach wyróżnienia w tłumaczeniu znikały po ponownym otwarciu artykułu. Naprawiono: „Zmień dziedzinę (AI)” nie działało przy bibliotece pogrupowanej według własnych kategorii. Naprawiono: dymek cytowania znikał po naciśnięciu Ctrl / ⌘ w celu skopiowania.
+<details>
+<summary>Pokaż historię wersji</summary>
+
+- **0.8.28** (2026-12-13): Naprawiono logowanie i import plików PDF na Androidzie. Naprawiono zapisywanie tłumaczenia dużego artykułu w Windows, które się zawieszało. Naprawiono zapisywanie tłumaczenia w Windows, które czasem kończyło się błędem „plik już istnieje”. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
+- **0.8.27** (2026-12-12): Wytrenowaliśmy własny model do analizy układu stron, PaperDuet Layout 0.1.0. Działa 50 razy szybciej i zużywa trzy razy mniej pamięci niż poprzednie rozwiązanie oparte na modelu open source. Jeśli układ strony wychodzi źle, możesz wrócić do dotychczasowej metody w Ustawienia › Tłumaczenie › Analiza układu. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
+- **0.8.26** (2026-12-11): Bibliografię można teraz przetłumaczyć. Naprawiono zapis tłumaczeń niektórych zaszyfrowanych plików PDF, które były puste lub nieczytelne. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
+- **0.8.25** (2026-12-10): Przy imporcie z Zotero możesz wybrać kolekcje do zaimportowania. W Ustawieniach menu języka tłumaczenia i języka interfejsu wyglądają teraz tak jak menu czcionki tłumaczenia. Lepiej rozpoznawane są tabele, podpisy rysunków i tabel, tytuły artykułów i winiety czasopism. Naprawiono tłumaczenia, które w niektórych artykułach nakładały się, zawierały angielski tekst lub pomijały fragmenty przy wzorach w wierszu. Naprawiono elementy list ustawiane w niewłaściwych wierszach w niektórych artykułach. Aby zaktualizować wersję na Androida, odwiedź stronę internetową lub stronę GitHub.
+- **0.8.24** (2026-12-09): PaperDuet jest już dostępny na Androida. Import biblioteki Zotero: kliknij przycisk Zotero obok pola arXiv i wybierz folder danych Zotero albo wyeksportowany plik RDF / BibTeX. Artykuły trafiają razem z plikami PDF, a kolekcje Zotero stają się zestawem kategorii o nazwie „Zotero”. Możesz teraz utworzyć do trzech zestawów własnych kategorii. Menu pojawiające się po zaznaczeniu tekstu zostało zaprojektowane na nowo. Spis treści podąża teraz za miejscem, w którym czytasz. W Ustawieniach, wśród źródeł artykułów, możesz dodać kilka automatycznie aktualizowanych folderów. Nowość: wybór źródła pobierania (Chiny kontynentalne lub międzynarodowe); można go zmienić w Ustawienia › O programie.
+- **0.8.23** (2026-12-09): W wersji beta Pro możesz synchronizować artykuły, tłumaczenia, adnotacje i notatki między komputerami, na których się logujesz. Przed synchronizacją PaperDuet szyfruje pliki na komputerze. Po zalogowaniu do Pro na nowym komputerze pojawi się pytanie, czy włączyć na nim synchronizację; wystarczy hasło do konta, bez kodu parowania. Gdy zaloguje się nowe urządzenie, pozostałe komputery dostaną powiadomienie. Gdy ten sam artykuł różni się na dwóch komputerach, wybierasz, którą wersję zachować. Nowość: przycisk konta w prawym górnym rogu. Tam zalogujesz się do Pro i zobaczysz wykorzystanie w tym miesiącu oraz zalogowane urządzenia. Nowość: „Pliki” w menu prawego przycisku artykułu pokazują, gdzie są oryginał i wyeksportowane z niego pliki; przeniesiony oryginał zostaje odnaleziony automatycznie. Ustawienia są uporządkowane na nowo i otwierają się oraz zamykają z tą samą animacją co Przestrzeń. Gdy nazwa kategorii na pasku bocznym jest za długa, pod wskaźnikiem rozszerza się i widać ją w całości.
+- **0.8.22** (2026-12-07): Nowość: serwery w Chinach kontynentalnych. Użytkownicy w Chinach kontynentalnych mogą teraz pobierać bezpośrednio, szybciej i stabilniej. Nowość: zakładki. Kliknij małą strzałkę w prawym dolnym rogu, aby wysunąć narzędzia, i dodaj zakładkę do bieżącej strony; zakładki pojawiają się obok paska przewijania po prawej. Kliknięcie przewija do strony, prawy przycisk ją usuwa. Nowość: przejście do strony. Kliknij numer strony na pasku narzędzi (lub naciśnij ⌘G) i wpisz numer strony. Powrót do poprzedniego miejsca: po przejściu z cytowania, numeru strony lub zakładki na dole pojawia się „Wróć do strony N”; kliknięcie przenosi z powrotem (lub ⌘[). Przyciski Notatek i inne w prawym dolnym rogu można teraz schować. Gdy nazwa kategorii na pasku bocznym jest za długa, zatrzymaj na niej wskaźnik, aby zobaczyć ją w całości. Naprawiono: brak menu pod prawym przyciskiem po zaznaczeniu tekstu na kilku stronach. Naprawiono: w niektórych przypadkach wyróżnienia w tłumaczeniu znikały po ponownym otwarciu artykułu. Naprawiono: „Zmień dziedzinę (AI)” nie działało przy bibliotece pogrupowanej według własnych kategorii. Naprawiono: dymek cytowania znikał po naciśnięciu Ctrl / ⌘ w celu skopiowania.
 - **0.8.21** (2026-12-03): Naprawiono znane problemy.
 - **0.8.20** (2026-12-03): Naprawiono kilka znanych problemów.
-- **0.8.19** (2026-12-03): PaperDuet 0.8.19 już jest🎉! Nowość: dymki cytowań. Zatrzymaj wskaźnik na cytowaniu w tekście, a pojawi się odpowiednia pozycja bibliografii; jeśli ten artykuł jest w Twojej bibliotece, możesz go od razu otworzyć. Własne kategorie mogą teraz mieć podkategorie. Zaktualizowano listę artykułów na Półce. Importując adnotacje do Notatek, możesz wybrać tekst oryginalny lub tłumaczenie. Ulepszono efekty wizualne przycisków. Naprawiono: w niektórych zeskanowanych artykułach przetłumaczony tekst był pomieszany, a duże fragmenty pozostawały nieprzetłumaczone.
-- **0.8.18** (2026-12-02): PaperDuet 0.8.18 już jest🎉! Nowość: Terminy wspólne. W panelu Glosariusz artykułu kliknij „＋” za angielskim terminem, aby dodać jego tłumaczenie do terminów wspólnych; od tej pory jest używane przy tłumaczeniu wszystkich artykułów. Kliknij „Terminy wspólne” na Półce, aby przeglądać, dodawać, edytować i eksportować własne terminy. Nowość: własne kategorie. Wybierz do nich artykuły przez wyszukiwanie (użytkownicy PaperDuet Pro i własnego API mogą szukać z pomocą AI). Jeden artykuł może być w kilku kategoriach jednocześnie. Domyślnym modelem tłumaczenia dla nowych użytkowników jest teraz Hy-MT3-1.8B. Podczas pobierania aktualizacji widać stan połączenia, postęp i prędkość pobierania. Lepsze tłumaczenie przypisów w artykułach humanistycznych i społecznych; przypisy już na siebie nie nachodzą. Naprawiono: na niektórych komputerach z Windows nie dało się otworzyć plików PDF. Naprawiono: adnotacje po stronie tłumaczenia czasem się nie pokazywały, ponowne tłumaczenie po zmianie terminu nie działało, a część przetłumaczonego tekstu była szara.
-- **0.8.17** (2026-11-30): PaperDuet 0.8.17 już jest🎉! Nowe kroje pisma do pobrania dla tłumaczeń na koreański i japoński: wybierz w Ustawienia › Wygląd › Krój pisma tłumaczenia; jest używany na ekranie i w eksportowanym PDF. Przy własnym API można ustawić limit żądań na minutę (RPM), aby usługa ich nie odrzucała. Czytanie zużywa mniej zasobów. Pisanie notatek jest płynniejsze. Naprawiono: w systemie Windows tekst w trybie ciemnym był rozmyty i zdwojony.
-- **0.8.16** (2026-11-27): PaperDuet 0.8.16 już jest🎉! Nowość: zapisywanie po przetłumaczeniu – włącz w Ustawienia › Tłumaczenie. Można wkleić kilka linków arXiv naraz – pobierają się w kolejce; żółty znacznik na Półce pokazuje kolejkę i pozwala wstrzymać lub anulować. Nowy lokalny model tłumaczenia: Tencent Hunyuan Hy-MT3-1.8B. Nowość w menu kontekstowym artykułu: Oznacz jako przeczytane. Lepszy przycisk AI w polu wyszukiwania: widoczny przy modelu online (Twoje API lub PaperDuet Pro). Lepszy wskaźnik postępu tłumaczenia. Lepsze rozpoznawanie artykułów dwukolumnowych. Naprawiono: po „Przetłumacz ponownie” obrazy wzorów były przesunięte. Naprawiono: w niektórych językach tekst w Ustawieniach nakładał się na siebie.
-- **0.8.15** (2026-11-24): PaperDuet 0.8.15 już jest🎉! Lepsze pole wyszukiwania: włącz przycisk AI po prawej, opisz szukany artykuł jednym zdaniem i naciśnij Enter. Z modelem online (Twoje API lub PaperDuet Pro) artykuł jest czytany w całości, gdy trafia do biblioteki: streszczenie i kluczowe punkty, automatyczna klasyfikacja i grupowanie, a podobne artykuły są łączone w Przestrzeni. Można to wyłączyć w Ustawieniach. Lepszy postęp czytania: liczony jest według rzeczywistego czasu czytania, a przeczytany artykuł zamienia się w małą iskierkę. Lepszy PaperDuet Pro: strona konta z użyciem w tym miesiącu i zmianą hasła. Lepsze modele lokalne: po zakończeniu tłumaczenia pamięć jest zwalniana. Lepsze rozpoznawanie śródtytułów. Naprawiono: w niektórych artykułach IEEE w tłumaczeniu zostawał tekst oryginału, a słowa nakładały się na siebie. Naprawiono: ponownie otwarty, przetłumaczony już artykuł stale pokazywał „Przygotowywanie tłumaczenia”. Naprawiono: w systemie Windows aktualizacja mogła zatrzymać się na komunikacie „nie można zapisać ggml-base.dll”. Naprawiono: w systemie Windows wyeksportowanego pliku nie dało się pokazać w Eksploratorze plików.
-- **0.8.14** (2026-11-23): PaperDuet 0.8.14 już jest🎉! Ulepszona strona wyboru modelu: jakość każdego modelu i obciążenie komputera widać teraz na pierwszy rzut oka. Nowość: „Wypróbuj PaperDuet Pro (wersja rozwojowa)” – nasza własna usługa AI w chmurze, na razie dostępna tylko dla beta-testerów. Jeśli chcesz spróbować, zgłoś się przez Opinie~ Ulepszone notatki do zakreśleń: zatrzymaj wskaźnik na zakreśleniu albo kliknij je, aby przeczytać notatkę, i edytuj ją od razu w dymku. Strony ze spisem treści są tłumaczone lepiej. Ulepszona biblioteka. Naprawiono: problemy z formatowaniem spisów treści. Naprawiono: nie dało się zapisać tłumaczenia niektórych zabezpieczonych plików PDF.
-- **0.8.13** (2026-11-23): PaperDuet 0.8.13 już jest🎉! Tabele można wreszcie tłumaczyć. W niektórych wcześniejszych wersjach ograniczenia kompilatora zawsze zostawiały w tłumaczeniu tabel błędy formatowania, nad którymi nie dało się zapanować. Nowy kompilator dobrze wypadł w testach na tabelach z blisko 200 artykułów, więc tłumaczenie tabel jest znów dostępne. Jeśli mimo to zauważysz błędy, możesz je wyłączyć w Ustawienia → Co tłumaczyć. Strony ze spisem treści są tłumaczone lepiej. Czcionka tłumaczenia jest czytelniejsza w trybie nocnym. Kliknięcie zakładki rysunku lub tabeli w konspekcie przenosi do jej miejsca na stronie. „Przetłumacz ponownie” w menu artykułu analizuje teraz na nowo także układ strony. Naprawiono: bibliografia niektórych artykułów z czasopism ACS była tłumaczona jak zwykły tekst. Naprawiono: w kilku artykułach dwukolumnowych tłumaczenia obu kolumn nachodziły na siebie. Naprawiono: z qwen-mt-plus (Tongyi Qianwen) tłumaczenia wracały puste. Naprawiono: w systemie Windows aktualizacja mogła się nie powieść z komunikatem „nie można zapisać ggml-base.dll”.
-- **0.8.12** (2026-11-21): PaperDuet 0.8.12 już jest🎉! Nowość: zarządzanie etykietami — zmień nazwę lub emoji etykiety albo ją usuń. Obsługa modeli tłumaczeniowych Qwen, qwen-mt (qwen-mt-plus, qwen-mt-flash i inne). Lepsze rozpoznawanie nagłówków: numerowanych, w formie pytania, numeracji dodatków, śródtytułów czasopism i innych. Wiersze Keywords i klasyfikacja JEL pod streszczeniem są tłumaczone osobno, a nie zlewane w jeden akapit. Naprawiono: dodatki niektórych artykułów były brane za bibliografię i nie były tłumaczone. Naprawiono: przy wybranym chińskim uproszczonym niektóre artykuły wychodziły po chińsku tradycyjnym.
-- **0.8.11** (2026-11-20): PaperDuet 0.8.11 już jest🎉! Nowość: notatki do artykułu. Najedź wskaźnikiem na stronę i kliknij przycisk notatek obok zakreślacza, aby otworzyć okno notatek. Notatki zapisują się automatycznie i można je wyeksportować do Markdown. Z „Sugestii” po lewej stronie okna zakreślenia i adnotacje trafiają do notatki jednym kliknięciem. Półka i Galaktyka mają nowe grupowanie, „Emoji”: przeglądaj artykuły według nadanych im etykiet emoji. Półka w pasku bocznym biblioteki także może zmieniać grupowanie. Glosariusz: terminy można usuwać; zmianę lub usunięcie cofa ⌘Z / Ctrl+Z, a akapity, których to dotyczy, tłumaczy się ponownie jednym kliknięciem. Po najechaniu myszą odpowiadające zdanie jest teraz obrysowane zamiast wypełnione: nie myli się z zakreślaczem, a obrys lepiej nadąża za wskaźnikiem. Paski przewijania są cieńsze i nie zajmują miejsca; przewijanie kółkiem myszy na Macu jest płynniejsze. Zrzuty ekranu można wklejać bezpośrednio do treści opinii. Naprawiono: przy włączonym proxy lub VPN model pozostawał w stanie „Uruchamianie” i nic nie było tłumaczone. Naprawiono: w systemie Windows aktualizacja mogła się nie powieść z komunikatem „nie można zapisać ggml.dll”. Naprawiono: po aktualizacji układ przetłumaczonych już artykułów był analizowany ponownie.
-- **0.8.10** (2026-11-19): PaperDuet 0.8.10 już jest🎉! Półka i Galaktyka mogą teraz grupować artykuły także według pozycji „Autor” lub „Czasopismo”, obok „Dziedzin (AI)”; przełączasz jednym kliknięciem. Pod tytułem każdego artykułu widać autorów, czasopismo i rok, a wyszukiwanie AI znajduje także po autorze i czasopiśmie. Te informacje są pobierane z sieci; można to wyłączyć w Ustawienia → Dane. Glosariusz działa nieco inaczej: kliknij dwukrotnie angielski termin, aby znaleźć go w oryginale; kliknij dwukrotnie tłumaczenie, aby je zmienić. Po najechaniu myszą podświetla się odpowiadające zdanie po obu stronach, a jego akapit otacza delikatna ramka. Przetłumaczony wcześniej artykuł po ponownym otwarciu od razu pokazuje tłumaczenie, bez ponownej analizy układu. Poprawiono też układ niektórych artykułów.
-- **0.8.9** (2026-11-18): PaperDuet 0.8.9 już jest🎉! „Przestrzeń wiedzy” nazywa się teraz „Przestrzeń”, a znajdująca się w niej „Mapa wiedzy” – „Galaktyka”🌌. Kliknij dwukrotnie kategorię w widoku „Galaktyka”, a pod polem wyszukiwania AI otworzy się szuflada z jej artykułami i podkategoriami. Kamera w widoku „Galaktyka” porusza się bardziej naturalnie.
-- **0.8.8** (2026-11-18): PaperDuet 0.8.8 już jest🎉! Nowość: pobieranie po linku do arXiv. Wklej link do arXiv w pole „Upuść artykuły lub folder” na stronie startowej, a PaperDuet zapisze artykuł w wybranym folderze i go otworzy; można wkleić kilka linków naraz. Artykuł napisany już w języku tłumaczenia nie jest tłumaczony automatycznie: obie strony pokazują go bez zmian, a w razie potrzeby jest „Przetłumacz mimo to”. Własne API ma opcję „Wyłącz myślenie” (domyślnie włączoną), która oszczędza tokeny i czas przy modelach z myśleniem. Dokładniejszy spis treści: słowa kluczowe, nazwy czasopism i podobne nie są już brane za tytuły rozdziałów. Naprawiono: w systemie Windows okno stawało się puste po edycji terminu i kliknięciu w innym miejscu. Naprawiono: treści artykułów z niektórych czasopism nie dało się przetłumaczyć.
-- **0.8.7** (2026-11-17): PaperDuet 0.8.7 już jest🎉! Nowość: tłumaczenie w tle. Włącz „Pozwól AI tłumaczyć w tle wszystkie artykuły z półki” w Ustawienia › Tłumaczenie, a PaperDuet po cichu przetłumaczy pozostałe artykuły jeden po drugim, gdy czytasz, i zapisze wybrane pliki; otwarty później artykuł ma już tłumaczenie. Porządkowanie biblioteki przez AI, zaktualizowane✨: nowe artykuły trafiają do pasującej kategorii, a pięć podobnych artykułów samo tworzy nową podkategorię. Twoje własne kategorie i artykuły przypisane ręcznie nigdy nie są zmieniane; w razie wątpliwości mały wykrzyknik po prawej stronie pola wyszukiwania AI pozwala zdecydować Tobie. Działa bez dedykowanej karty graficznej: automatycznie używana jest zintegrowana, można też wybrać „Obliczenia na CPU” w ustawieniach. Zakreślacz potrafi podkreślać✏️; menu zapisu gotowego tłumaczenia zyskało „Oryginalny PDF” i „Dwujęzyczny PDF”. Na półce jest grupa „Nieprzeczytane”; język tłumaczenia przeniesiono do Ustawienia › Tłumaczenie; artykuły w Ustawienia › Dane można przeszukiwać. Naprawiono: artykuły ze znakiem wodnym, których nie dało się przetłumaczyć, oraz układy, w których fragmenty pozostawały nieprzetłumaczone lub nieczytelne.
-- **0.8.6** (2026-11-13): naprawiono znane błędy.
-- **0.8.5** (2026-11-13): PaperDuet 0.8.5 już jest🎉! Przestrzeń wiedzy ma teraz postać galaktyk🌌. Im więcej artykułów, tym większa i jaśniejsza gwiazda, a gdy przeczytasz ich wystarczająco dużo, staje się czarną dziurą! Gwiazdy można też przeciągać: spróbuj i zobacz, jak się poruszają. Możesz tworzyć własne kategorie: kliknij prawym przyciskiem kategorię w przestrzeni wiedzy lub na półce, by dodać nową. Przeciągnij artykuły na kategorię albo wybierz ją w „Przenieś do” w menu kontekstowym, a trafią na swoje miejsce📂. Automatyczny podział przez AI✨: kliknij prawym przyciskiem kategorię i wybierz „Podziel automatycznie”, a wbudowana AI PaperDuet pogrupuje jej artykuły według treści w kilka podkategorii i nada im nazwy. Oczywiście możesz zmienić nazwy na takie, jakie lubisz! Ponadto naprawiono nieczytelne lub brakujące tłumaczenia niektórych plików PDF, a przestrzeń wiedzy jest bardziej przejrzysta. Wypróbuj🚀!
-- **0.8.4** (2026-11-12): Nadszedł PaperDuet 0.8.4 🎉! Karty: otwieraj kilka artykułów naraz. Najedź na kartę, by zobaczyć podgląd, przeciągnij, by zmienić kolejność, a prawy przycisk otwiera pełne menu. Karty ponad ustawioną liczbę usypiają się, by oszczędzać pamięć, i budzą się po kliknięciu ⚡️. Mapa wiedzy jest wygodniejsza: wyszukiwanie AI od razu w lewym górnym rogu i możliwość pokazania gwiazd tematów. Kliknięcie prawym przyciskiem dziedziny, poddziedziny lub gwiazdy eksportuje naraz wszystkie cytowania albo zapisuje je do pliku 📚. Zaznaczanie artykułów: kliknij, by zaznaczyć, przytrzymaj ⌘ lub Ctrl, by zaznaczyć kilka, kliknij dwukrotnie, by otworzyć. Prawym przyciskiem można je razem otagować, przenieść lub wyeksportować cytowania (BibTeX / EndNote / RefMan / RefWorks). PDF-y, w których tekst jest narysowany jako kształty (np. niektóre artykuły z CVPR), można teraz tłumaczyć: na Macu i w Windows tekst odczytuje systemowe rozpoznawanie tekstu 🔍. Nowość w menu kontekstowym artykułu: „Przetłumacz ponownie” tłumaczy cały artykuł od początku wybranym modelem. Poza tym naprawiono m.in. brak tłumaczenia po powiększeniu przy synchronicznym przewijaniu na starszych macOS oraz pojawianie się promptu TranslateGemma w tłumaczeniu, a zużycie pamięci jest mniejsze. Wypróbuj teraz 🚀!
-- **0.8.2** (2026-11-11): dodano pasek na Mapie wiedzy do regulowania widocznych poziomów.
-- **0.8.1** (2026-11-11): naprawiono znane błędy.
-- **0.8.0** (2026-11-11): Oto PaperDuet 0.8 🎉! Nowy komponent AI: biblioteka sama porządkuje się według treści, Wyszukiwanie AI znajduje artykuły po znaczeniu i prowadzi prosto do najtrafniejszego fragmentu, a podobne artykuły są połączone w Przestrzeni wiedzy 🧠! Import jest dużo szybszy: upuść artykuły lub folder, a Półka i Przestrzeń wiedzy od razu wstępnie je uporządkują; dokładniejsze porządkowanie kończy się po cichu w tle i wstrzymuje się, gdy tłumaczysz ⚡️. Przestrzeń wiedzy pokazuje tylko nazwy dziedzin, a tytuł artykułu pojawia się po najechaniu na niego, więc nie ma już tłoku. W prawym dolnym rogu jest mały dzwonek 🔔 z ogłoszeniami, ankietami i opisem każdej aktualizacji. Poza tym naprawiliśmy kilka problemów z migotaniem i awariami. Wypróbuj 🚀!
+- **0.8.19** (2026-12-03): Nowość: dymki cytowań. Zatrzymaj wskaźnik na cytowaniu w tekście, a pojawi się odpowiednia pozycja bibliografii; jeśli ten artykuł jest w Twojej bibliotece, możesz go od razu otworzyć. Własne kategorie mogą teraz mieć podkategorie. Zaktualizowano listę artykułów na Półce. Importując adnotacje do Notatek, możesz wybrać tekst oryginalny lub tłumaczenie. Ulepszono efekty wizualne przycisków. Naprawiono: w niektórych zeskanowanych artykułach przetłumaczony tekst był pomieszany, a duże fragmenty pozostawały nieprzetłumaczone.
+- **0.8.18** (2026-12-02): Nowość: Terminy wspólne. W panelu Glosariusz artykułu kliknij „＋” za angielskim terminem, aby dodać jego tłumaczenie do terminów wspólnych; od tej pory jest używane przy tłumaczeniu wszystkich artykułów. Kliknij „Terminy wspólne” na Półce, aby przeglądać, dodawać, edytować i eksportować własne terminy. Nowość: własne kategorie. Wybierz do nich artykuły przez wyszukiwanie (użytkownicy PaperDuet Pro i własnego API mogą szukać z pomocą AI). Jeden artykuł może być w kilku kategoriach jednocześnie. Domyślnym modelem tłumaczenia dla nowych użytkowników jest teraz Hy-MT3-1.8B. Podczas pobierania aktualizacji widać stan połączenia, postęp i prędkość pobierania. Lepsze tłumaczenie przypisów w artykułach humanistycznych i społecznych; przypisy już na siebie nie nachodzą. Naprawiono: na niektórych komputerach z Windows nie dało się otworzyć plików PDF. Naprawiono: adnotacje po stronie tłumaczenia czasem się nie pokazywały, ponowne tłumaczenie po zmianie terminu nie działało, a część przetłumaczonego tekstu była szara.
+- **0.8.17** (2026-11-30): Nowe kroje pisma do pobrania dla tłumaczeń na koreański i japoński: wybierz w Ustawienia › Wygląd › Krój pisma tłumaczenia; jest używany na ekranie i w eksportowanym PDF. Przy własnym API można ustawić limit żądań na minutę (RPM), aby usługa ich nie odrzucała. Czytanie zużywa mniej zasobów. Pisanie notatek jest płynniejsze. Naprawiono: w systemie Windows tekst w trybie ciemnym był rozmyty i zdwojony.
+- **0.8.16** (2026-11-27): Nowość: zapisywanie po przetłumaczeniu – włącz w Ustawienia › Tłumaczenie. Można wkleić kilka linków arXiv naraz – pobierają się w kolejce; żółty znacznik na Półce pokazuje kolejkę i pozwala wstrzymać lub anulować. Nowy lokalny model tłumaczenia: Tencent Hunyuan Hy-MT3-1.8B. Nowość w menu kontekstowym artykułu: Oznacz jako przeczytane. Lepszy przycisk AI w polu wyszukiwania: widoczny przy modelu online (Twoje API lub PaperDuet Pro). Lepszy wskaźnik postępu tłumaczenia. Lepsze rozpoznawanie artykułów dwukolumnowych. Naprawiono: po „Przetłumacz ponownie” obrazy wzorów były przesunięte. Naprawiono: w niektórych językach tekst w Ustawieniach nakładał się na siebie.
+- **0.8.15** (2026-11-24): Lepsze pole wyszukiwania: włącz przycisk AI po prawej, opisz szukany artykuł jednym zdaniem i naciśnij Enter. Z modelem online (Twoje API lub PaperDuet Pro) artykuł jest czytany w całości, gdy trafia do biblioteki: streszczenie i kluczowe punkty, automatyczna klasyfikacja i grupowanie, a podobne artykuły są łączone w Przestrzeni. Można to wyłączyć w Ustawieniach. Lepszy postęp czytania: liczony jest według rzeczywistego czasu czytania, a przeczytany artykuł zamienia się w małą iskierkę. Lepszy PaperDuet Pro: strona konta z użyciem w tym miesiącu i zmianą hasła. Lepsze modele lokalne: po zakończeniu tłumaczenia pamięć jest zwalniana. Lepsze rozpoznawanie śródtytułów. Naprawiono: w niektórych artykułach IEEE w tłumaczeniu zostawał tekst oryginału, a słowa nakładały się na siebie. Naprawiono: ponownie otwarty, przetłumaczony już artykuł stale pokazywał „Przygotowywanie tłumaczenia”. Naprawiono: w systemie Windows aktualizacja mogła zatrzymać się na komunikacie „nie można zapisać ggml-base.dll”. Naprawiono: w systemie Windows wyeksportowanego pliku nie dało się pokazać w Eksploratorze plików.
+- **0.8.14** (2026-11-23): Ulepszona strona wyboru modelu: jakość każdego modelu i obciążenie komputera widać teraz na pierwszy rzut oka. Nowość: „Wypróbuj PaperDuet Pro (wersja rozwojowa)” – nasza własna usługa AI w chmurze, na razie dostępna tylko dla beta-testerów. Jeśli chcesz spróbować, zgłoś się przez Opinie. Ulepszone notatki do zakreśleń: zatrzymaj wskaźnik na zakreśleniu albo kliknij je, aby przeczytać notatkę, i edytuj ją od razu w dymku. Strony ze spisem treści są tłumaczone lepiej. Ulepszona biblioteka. Naprawiono: problemy z formatowaniem spisów treści. Naprawiono: nie dało się zapisać tłumaczenia niektórych zabezpieczonych plików PDF.
+- **0.8.13** (2026-11-23): Tabele można tłumaczyć. W niektórych wcześniejszych wersjach ograniczenia kompilatora zawsze zostawiały w tłumaczeniu tabel błędy formatowania, nad którymi nie dało się zapanować. Nowy kompilator dobrze wypadł w testach na tabelach z blisko 200 artykułów, więc tłumaczenie tabel jest znów dostępne. Jeśli mimo to zauważysz błędy, możesz je wyłączyć w Ustawienia → Co tłumaczyć. Strony ze spisem treści są tłumaczone lepiej. Czcionka tłumaczenia jest czytelniejsza w trybie nocnym. Kliknięcie zakładki rysunku lub tabeli w konspekcie przenosi do jej miejsca na stronie. „Przetłumacz ponownie” w menu artykułu analizuje teraz na nowo także układ strony. Naprawiono: bibliografia niektórych artykułów z czasopism ACS była tłumaczona jak zwykły tekst. Naprawiono: w kilku artykułach dwukolumnowych tłumaczenia obu kolumn nachodziły na siebie. Naprawiono: z qwen-mt-plus (Tongyi Qianwen) tłumaczenia wracały puste. Naprawiono: w systemie Windows aktualizacja mogła się nie powieść z komunikatem „nie można zapisać ggml-base.dll”.
+- **0.8.12** (2026-11-21): Nowość: zarządzanie etykietami — zmień nazwę lub emoji etykiety albo ją usuń. Obsługa modeli tłumaczeniowych Qwen, qwen-mt (qwen-mt-plus, qwen-mt-flash i inne). Lepsze rozpoznawanie nagłówków: numerowanych, w formie pytania, numeracji dodatków, śródtytułów czasopism i innych. Wiersze Keywords i klasyfikacja JEL pod streszczeniem są tłumaczone osobno, a nie zlewane w jeden akapit. Naprawiono: dodatki niektórych artykułów były brane za bibliografię i nie były tłumaczone. Naprawiono: przy wybranym chińskim uproszczonym niektóre artykuły wychodziły po chińsku tradycyjnym.
+- **0.8.11** (2026-11-20): Nowość: notatki do artykułu. Najedź wskaźnikiem na stronę i kliknij przycisk notatek obok zakreślacza, aby otworzyć okno notatek. Notatki zapisują się automatycznie i można je wyeksportować do Markdown. Z „Sugestii” po lewej stronie okna zakreślenia i adnotacje trafiają do notatki jednym kliknięciem. Półka i Galaktyka mają nowe grupowanie, „Emoji”: przeglądaj artykuły według nadanych im etykiet emoji. Półka w pasku bocznym biblioteki także może zmieniać grupowanie. Glosariusz: terminy można usuwać; zmianę lub usunięcie cofa ⌘Z / Ctrl+Z, a akapity, których to dotyczy, tłumaczy się ponownie jednym kliknięciem. Po najechaniu myszą odpowiadające zdanie jest teraz obrysowane zamiast wypełnione: nie myli się z zakreślaczem, a obrys lepiej nadąża za wskaźnikiem. Paski przewijania są cieńsze i nie zajmują miejsca; przewijanie kółkiem myszy na Macu jest płynniejsze. Zrzuty ekranu można wklejać bezpośrednio do treści opinii. Naprawiono: przy włączonym proxy lub VPN model pozostawał w stanie „Uruchamianie” i nic nie było tłumaczone. Naprawiono: w systemie Windows aktualizacja mogła się nie powieść z komunikatem „nie można zapisać ggml.dll”. Naprawiono: po aktualizacji układ przetłumaczonych już artykułów był analizowany ponownie.
+- **0.8.10** (2026-11-19): Półka i Galaktyka mogą teraz grupować artykuły także według pozycji „Autor” lub „Czasopismo”, obok „Dziedzin (AI)”; przełączasz jednym kliknięciem. Pod tytułem każdego artykułu widać autorów, czasopismo i rok, a wyszukiwanie AI znajduje także po autorze i czasopiśmie. Te informacje są pobierane z sieci; można to wyłączyć w Ustawienia → Dane. Glosariusz działa nieco inaczej: kliknij dwukrotnie angielski termin, aby znaleźć go w oryginale; kliknij dwukrotnie tłumaczenie, aby je zmienić. Po najechaniu myszą podświetla się odpowiadające zdanie po obu stronach, a jego akapit otacza delikatna ramka. Przetłumaczony wcześniej artykuł po ponownym otwarciu od razu pokazuje tłumaczenie, bez ponownej analizy układu. Poprawiono też układ niektórych artykułów.
+- **0.8.9** (2026-11-18): „Przestrzeń wiedzy” nazywa się teraz „Przestrzeń”, a znajdująca się w niej „Mapa wiedzy” – „Galaktyka”. Kliknij dwukrotnie kategorię w widoku „Galaktyka”, a pod polem wyszukiwania AI otworzy się szuflada z jej artykułami i podkategoriami. Kamera w widoku „Galaktyka” porusza się bardziej naturalnie.
+- **0.8.8** (2026-11-18): Nowość: pobieranie po linku do arXiv. Wklej link do arXiv w pole „Upuść artykuły lub folder” na stronie startowej, a PaperDuet zapisze artykuł w wybranym folderze i go otworzy; można wkleić kilka linków naraz. Artykuł napisany już w języku tłumaczenia nie jest tłumaczony automatycznie: obie strony pokazują go bez zmian, a w razie potrzeby jest „Przetłumacz mimo to”. Własne API ma opcję „Wyłącz myślenie” (domyślnie włączoną), która oszczędza tokeny i czas przy modelach z myśleniem. Dokładniejszy spis treści: słowa kluczowe, nazwy czasopism i podobne nie są już brane za tytuły rozdziałów. Naprawiono: w systemie Windows okno stawało się puste po edycji terminu i kliknięciu w innym miejscu. Naprawiono: treści artykułów z niektórych czasopism nie dało się przetłumaczyć.
+- **0.8.7** (2026-11-17): Nowość: tłumaczenie w tle. Włącz „Pozwól AI tłumaczyć w tle wszystkie artykuły z półki” w Ustawienia › Tłumaczenie, a PaperDuet po cichu przetłumaczy pozostałe artykuły jeden po drugim, gdy czytasz, i zapisze wybrane pliki; otwarty później artykuł ma już tłumaczenie. Porządkowanie biblioteki przez AI, zaktualizowane: nowe artykuły trafiają do pasującej kategorii, a pięć podobnych artykułów samo tworzy nową podkategorię. Twoje własne kategorie i artykuły przypisane ręcznie nigdy nie są zmieniane; w razie wątpliwości mały wykrzyknik po prawej stronie pola wyszukiwania AI pozwala zdecydować Tobie. Działa bez dedykowanej karty graficznej: automatycznie używana jest zintegrowana, można też wybrać „Obliczenia na CPU” w ustawieniach. Zakreślacz potrafi podkreślać; menu zapisu gotowego tłumaczenia zyskało „Oryginalny PDF” i „Dwujęzyczny PDF”. Na półce jest grupa „Nieprzeczytane”; język tłumaczenia przeniesiono do Ustawienia › Tłumaczenie; artykuły w Ustawienia › Dane można przeszukiwać. Naprawiono: artykuły ze znakiem wodnym, których nie dało się przetłumaczyć, oraz układy, w których fragmenty pozostawały nieprzetłumaczone lub nieczytelne.
+- **0.8.6** (2026-11-13): Naprawiono znane błędy.
+- **0.8.5** (2026-11-13): Przestrzeń wiedzy ma teraz postać galaktyk. Im więcej artykułów, tym większa i jaśniejsza gwiazda, a gdy przeczytasz ich wystarczająco dużo, staje się czarną dziurą. Gwiazdy można też przeciągać: spróbuj i zobacz, jak się poruszają. Możesz tworzyć własne kategorie: kliknij prawym przyciskiem kategorię w przestrzeni wiedzy lub na półce, by dodać nową. Przeciągnij artykuły na kategorię albo wybierz ją w „Przenieś do” w menu kontekstowym, a trafią na swoje miejsce. Automatyczny podział przez AI: kliknij prawym przyciskiem kategorię i wybierz „Podziel automatycznie”, a wbudowana AI PaperDuet pogrupuje jej artykuły według treści w kilka podkategorii i nada im nazwy. Oczywiście możesz zmienić nazwy na takie, jakie lubisz. Ponadto naprawiono nieczytelne lub brakujące tłumaczenia niektórych plików PDF, a przestrzeń wiedzy jest bardziej przejrzysta.
+- **0.8.4** (2026-11-12): Karty: otwieraj kilka artykułów naraz. Najedź na kartę, by zobaczyć podgląd, przeciągnij, by zmienić kolejność, a prawy przycisk otwiera pełne menu. Karty ponad ustawioną liczbę usypiają się, by oszczędzać pamięć, i budzą się po kliknięciu. Mapa wiedzy jest wygodniejsza: wyszukiwanie AI od razu w lewym górnym rogu i możliwość pokazania gwiazd tematów. Kliknięcie prawym przyciskiem dziedziny, poddziedziny lub gwiazdy eksportuje naraz wszystkie cytowania albo zapisuje je do pliku. Zaznaczanie artykułów: kliknij, by zaznaczyć, przytrzymaj ⌘ lub Ctrl, by zaznaczyć kilka, kliknij dwukrotnie, by otworzyć. Prawym przyciskiem można je razem otagować, przenieść lub wyeksportować cytowania (BibTeX / EndNote / RefMan / RefWorks). PDF-y, w których tekst jest narysowany jako kształty (np. niektóre artykuły z CVPR), można teraz tłumaczyć: na Macu i w Windows tekst odczytuje systemowe rozpoznawanie tekstu. Nowość w menu kontekstowym artykułu: „Przetłumacz ponownie” tłumaczy cały artykuł od początku wybranym modelem. Poza tym naprawiono m.in. brak tłumaczenia po powiększeniu przy synchronicznym przewijaniu na starszych macOS oraz pojawianie się promptu TranslateGemma w tłumaczeniu, a zużycie pamięci jest mniejsze.
+- **0.8.2** (2026-11-11): Dodano pasek na Mapie wiedzy do regulowania widocznych poziomów.
+- **0.8.1** (2026-11-11): Naprawiono znane błędy.
+- **0.8.0** (2026-11-11): Nowy komponent AI: biblioteka sama porządkuje się według treści, Wyszukiwanie AI znajduje artykuły po znaczeniu i prowadzi prosto do najtrafniejszego fragmentu, a podobne artykuły są połączone w Przestrzeni wiedzy. Import jest dużo szybszy: upuść artykuły lub folder, a Półka i Przestrzeń wiedzy od razu wstępnie je uporządkują; dokładniejsze porządkowanie kończy się po cichu w tle i wstrzymuje się, gdy tłumaczysz. Przestrzeń wiedzy pokazuje tylko nazwy dziedzin, a tytuł artykułu pojawia się po najechaniu na niego, więc nie ma już tłoku. W prawym dolnym rogu jest mały dzwonek z ogłoszeniami, ankietami i opisem każdej aktualizacji. Poza tym naprawiliśmy kilka problemów z migotaniem i awariami.
 - **0.7.9** (2026-11-10): własny słownik terminów: w Słowniku można dodawać, zmieniać i usuwać terminy, a te oznaczone „We wszystkich artykułach” działają w każdym artykule; panel biblioteki od razu pokazuje Półkę, a pierwsza etykieta artykułu stoi przed jego nazwą; w ustawieniach można jednym kliknięciem wyczyścić pamięć podręczną i zobaczyć wszystkie skróty; naprawiono powiększanie z Control na Macu.
 - **0.7.8** (2026-11-10): zeskanowane artykuły tłumaczą się poprawnie; dodany folder może być automatycznie aktualizowany, a nowe pliki PDF z niego są importowane z własną etykietą na Półce; w ustawieniach można zachować nazwy plików PDF jako nazwy artykułów; własne API działają z usługami lokalnymi, takimi jak Ollama; naprawiono nieprzetłumaczony tekst w formularzach i po zmianie rozmiaru okna.
 - **0.7.7** (2026-11-09): naprawiono znane problemy z logiką obsługi.
 - **0.7.6** (2026-11-09): nowy przewodnik po stronie startowej: Półka, wyszukiwanie AI, Według daty / Według tematu, prawy przycisk na artykule i Przestrzeń wiedzy.
-- **0.7.5** (2026-11-09): przebudowaliśmy całą stronę startową 🎉! Nowa Półka łączy historię czytania, dziedziny i etykiety — od razu widać, co czytało się w każdym tygodniu. Przestrzeń wiedzy zmieniła się w mały wszechświat: dziedziny to słońca, artykuły to planety, a w trybie ciemnym w tle świeci prawdziwa Droga Mleczna 🌌! Kliknij artykuł prawym przyciskiem, aby zmienić kategorię, dodać etykiety, zmienić nazwę lub napisać notatkę. Wyszukiwanie AI rozumie zwykłe pytania, np. „czytałem kiedyś artykuł o Transformerach”, i od razu go znajduje 🔍! Po zakończeniu tłumaczenia przetłumaczony PDF, przetłumaczony Markdown i notatki zapisują się razem w osobnym folderze artykułu. Wypróbuj już teraz 🚀!
+- **0.7.5** (2026-11-09): przebudowaliśmy całą stronę startową. Nowa Półka łączy historię czytania, dziedziny i etykiety — od razu widać, co czytało się w każdym tygodniu. Przestrzeń wiedzy zmieniła się w mały wszechświat: dziedziny to słońca, artykuły to planety, a w trybie ciemnym w tle świeci prawdziwa Droga Mleczna. Kliknij artykuł prawym przyciskiem, aby zmienić kategorię, dodać etykiety, zmienić nazwę lub napisać notatkę. Wyszukiwanie AI rozumie zwykłe pytania, np. „czytałem kiedyś artykuł o Transformerach”, i od razu go znajduje. Po zakończeniu tłumaczenia przetłumaczony PDF, przetłumaczony Markdown i notatki zapisują się razem w osobnym folderze artykułu.
 - **0.7.4** (2026-11-08): naprawiono zgłoszony na GitHubie problem z zakreślaniem.
 - **0.7.3** (2026-11-08): zakreślacz (Shift zmienia kolor) i przełącznik jasny/ciemny; tłumaczenie samo ponawia próbę zamiast się zatrzymać; zrzuty ekranu w opiniach.
 - **0.7.2** (2026-11-05): dopracowane animacje.
 - **0.7.1** (2026-11-05): usprawniliśmy korzystanie z biblioteki.
-- **0.7.0** (2026-11-05): przebudowaliśmy AI Library 🎉! Doszła Przestrzeń wiedzy, a z AI Library korzysta się teraz znacznie wygodniej. Przyciski górnego paska są też prostsze i bardziej praktyczne.
+- **0.7.0** (2026-11-05): przebudowaliśmy AI Library. Doszła Przestrzeń wiedzy, a z AI Library korzysta się teraz znacznie wygodniej. Przyciski górnego paska są też prostsze i bardziej praktyczne.
 - **0.6.12** (2026-11-05): aby rozwiązać problemy z układem stron, wizualny model układu sprawdza teraz każdą stronę: tabele, wzory, rysunki, nagłówki i stopki nie są już tłumaczone przez pomyłkę, a tekst wzięty za tabelę jest tłumaczony, dzięki czemu tłumaczenie jest znacznie dokładniejsze i stabilniejsze. Model układu pobiera się w tle razem z modelem tłumaczenia.
 - **0.6.11** (2026-11-04): Dziękujemy wielu użytkownikom za bardzo cenne zgłoszenia błędów; ze względu na prywatność nie możemy podziękować im publicznie. Ta aktualizacja naprawia przede wszystkim artykuły, które w ogóle się nie tłumaczyły z powodu błędu rekurencji, akapity częściowo nieprzetłumaczone, bo reguła sprawdzająca błędnie je oceniała, oraz niedokładne rozpoznawanie układu strony. Mamy nadzieję, że ta aktualizacja zapewni wszystkim lepsze wrażenia.
 - **0.6.10** (2026-11-04): poprawiono problemy z połączeniem z API.
 - **0.6.9** (2026-11-03): poprawiono przycinające się przewijanie w wersji na Linuksa.
 - **0.6.8** (2026-11-03): nowy model LMT-60-0.6B: najmniejszy (805 MB) i najszybszy, dla słabszych komputerów.
-- **0.6.7** (2026-11-03): z radością publikujemy wersję na Linuksa!
+- **0.6.7** (2026-11-03): PaperDuet jest już dostępny na Linuksa.
 - **0.6.6** (2026-11-03): lepsze rozpoznawanie układu niektórych artykułów z czasopism: dwie kolumny już się nie mieszają, streszczenie na kolorowym tle jest tłumaczone, a spis treści pokazuje tylko tytuły rozdziałów.
 - **0.6.5** (2026-10-31): w artykułach z numeracją wierszy (np. w rękopisach) numery nie trafiają już do tłumaczenia i nie dzielą akapitów.
 - **0.6.4** (2026-10-30): poprawiono kilka znanych problemów z formatowaniem.
@@ -277,23 +299,25 @@ Tak, do osobistej nauki i badań, a także dla uczelni, szkół, instytutów bad
 - **0.5.5** (2026-10-25): naprawiono rozbijanie luźno złożonych wierszy w artykułach z czasopism na pojedyncze słowa, przez co słowa wypadały z tłumaczenia lub trafiały w złe miejsce; abstrakt jest tłumaczony zaraz po tytule; rzadziej pojawia się błąd „Analiza układu nie powiodła się”; myślniki w artykułach Elsevier nie są już odczytywane jako „e”.
 - **0.5.4** (2026-10-24): czystszy interfejs bez zbędnych tekstów objaśniających; pole wyszukiwania AI pokazuje teraz „Szukaj z AI”.
 - **0.5.3** (2026-10-24): PaperDuet pyta teraz jednorazowo, czy chcesz udostępniać anonimowe dane o użytkowaniu i diagnostyce, aby pomóc go ulepszać; nigdy treść artykułów, a udostępnianie możesz w każdej chwili wyłączyć w Ustawieniach › Dane.
-- **0.5.2** (2026-10-24): wyszukiwanie AI 🔍 w bibliotece znajduje przeczytane artykuły po tytule, tekście oryginału, tłumaczeniu, streszczeniu lub tagach, po polsku lub po angielsku; wyszukiwanie i „Uporządkuj z AI” przesuwają znalezione artykuły na górę, a pozostałe wyszarzają.
-- **0.5.1** (2026-10-24): biblioteka zamiast panelu folderów, ze wszystkimi przeczytanymi lub zaimportowanymi artykułami, z nazwami zmienianymi na miejscu i streszczeniami; import wielu plików PDF lub całego folderu; „Uporządkuj z AI” ✨ filtruje artykuły według dziedziny i tematu; poprawki nieczytelnych tabel i akapitów, których w niektórych artykułach nie udawało się przetłumaczyć.
-- **0.5.0** (2026-10-24): streszczenie artykułu 💡 pod żarówką, gdy cały artykuł jest przetłumaczony; panel folderów otwiera swój folder jednym kliknięciem; wersja dla Windows.
+- **0.5.2** (2026-10-24): wyszukiwanie AI w bibliotece znajduje przeczytane artykuły po tytule, tekście oryginału, tłumaczeniu, streszczeniu lub tagach, po polsku lub po angielsku; wyszukiwanie i „Uporządkuj z AI” przesuwają znalezione artykuły na górę, a pozostałe wyszarzają.
+- **0.5.1** (2026-10-24): biblioteka zamiast panelu folderów, ze wszystkimi przeczytanymi lub zaimportowanymi artykułami, z nazwami zmienianymi na miejscu i streszczeniami; import wielu plików PDF lub całego folderu; „Uporządkuj z AI” filtruje artykuły według dziedziny i tematu; poprawki nieczytelnych tabel i akapitów, których w niektórych artykułach nie udawało się przetłumaczyć.
+- **0.5.0** (2026-10-24): streszczenie artykułu pod żarówką, gdy cały artykuł jest przetłumaczony; panel folderów otwiera swój folder jednym kliknięciem; wersja dla Windows.
 - **0.4.1** (2026-10-23): jaśniejsze opisy na liście modeli i w Ustawieniach.
 - **0.4.0** (2026-10-23): interfejs jest dostępny w 9 językach. Domyślnie korzysta z języka systemu, a zmienić go możesz w Ustawieniach › Wygląd › Język interfejsu.
 - **0.3.2** (2026-10-23): kolejne poprawki wyrównania przy tłumaczeniu na inne języki.
 - **0.3.1** (2026-10-23): ulepszenia pierścienia postępu i paska narzędzi.
-- **0.3.0** (2026-10-23): osiem języków tłumaczenia 🎉, przełączanych jednym kliknięciem na pasku narzędzi; lepszy pierścień postępu i płynniejsza obsługa.
+- **0.3.0** (2026-10-23): osiem języków tłumaczenia, przełączanych jednym kliknięciem na pasku narzędzi; lepszy pierścień postępu i płynniejsza obsługa.
 - **0.2.1** (2026-10-23): pięć modeli tłumaczeniowych do wyboru; nowy ekran startowy.
 - **0.2.0** (2026-10-23): sprawdzanie uaktualnień w aplikacji i uaktualnianie jednym kliknięciem.
 - **0.1.0** (2026-10-22): pierwsze wydanie.
+
+</details>
 
 Pełna historia: [CHANGELOG.md](CHANGELOG.md).
 
 ## Licencja
 
-PaperDuet jest bezpłatny do użytku niekomercyjnego na warunkach [PolyForm Noncommercial License 1.0.0](LICENSE). Możesz go używać i udostępniać do celów osobistych, edukacyjnych, badawczych lub non-profit; udostępniając go, dołącz licencję i wiersz `Required Notice: Copyright (c) 2026 Kalen Yongda Wei`. W sprawie użytku komercyjnego napisz na [support@paperduet.com](mailto:support@paperduet.com).
+[PolyForm Noncommercial License 1.0.0](LICENSE) pozwala bezpłatnie korzystać z PaperDuet i udostępniać aplikację do celów osobistych, edukacyjnych, badawczych i innych niekomercyjnych. Przy udostępnianiu dołącz tekst licencji oraz wiersz `Required Notice: Copyright (c) 2026 Kalen Yongda Wei`. W sprawie licencji komercyjnej napisz na [support@paperduet.com](mailto:support@paperduet.com).
 
 Copyright © 2026 Kalen Yongda Wei.
 

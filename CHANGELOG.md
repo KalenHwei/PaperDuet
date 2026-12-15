@@ -10,9 +10,9 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ### Fixed
 
-- Signing in and importing PDFs on Android.
-- Saving the translation of a large paper on Windows, which never finished.
-- Saving a translation on Windows failing in some cases with “the file already exists”.
+- Android users could have trouble signing in or importing PDFs.
+- On Windows, saving a translation could stall on large papers.
+- On Windows, PaperDuet could incorrectly report that a file already existed when saving a translation.
 
 ## [0.8.27] - 2026-12-12
 
@@ -69,7 +69,7 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ### Added
 
-- Cloud sync: papers, translations, annotations and notes sync automatically between the computers you sign in on, encrypted on your computer so your content stays completely private (currently for Pro beta users only) 🎉
+- Pro beta users can sync papers, translations, annotations, and notes across signed-in computers. PaperDuet encrypts the files locally before syncing.
 - After you sign in to Pro on a new computer, you are asked whether to turn on sync there; your account password is all it takes, no pairing code. When a new device signs in, your other computers are notified.
 - When the same paper differs between two computers, you choose which version to keep.
 - An account button in the upper right corner. Sign in to Pro there, and see this month’s usage and the devices signed in.
@@ -84,7 +84,7 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ### Added
 
-- Servers in mainland China. Users in mainland China can now download directly, faster and more reliably 🎉
+- Users in mainland China can now download PaperDuet directly from servers in the region.
 - Bookmarks. Click the small arrow in the lower right corner to bring out the tools, and bookmark the page you are on; bookmarks sit beside the scroll bar on the right. Click one to slide to its page, right-click it to delete it.
 - Go to a page. Click the page number in the toolbar (or press ⌘G) and type the page you want.
 - Back to where you were: after jumping away from a citation, a page number or a bookmark, “Back to Page N” appears at the bottom; click it to go back (or press ⌘[).
