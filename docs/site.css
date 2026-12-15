@@ -1700,3 +1700,15 @@ html:lang(zh) .ability-label { letter-spacing:0; word-break:keep-all; }
   .ability+.ability::before {background:linear-gradient(transparent,#ffd08770,transparent);}
 }
 @media(forced-colors:active) { .gilded {color:CanvasText;} }
+
+/* A recording enlarged in place (site.js: enlarge): the page dims and goes a little out of focus. */
+.zoom { position:fixed; inset:0; z-index:1000; pointer-events:none; cursor:zoom-out; background:#070b1800;
+  -webkit-backdrop-filter:blur(0); backdrop-filter:blur(0);
+  transition:background .5s var(--ease), backdrop-filter .5s var(--ease), -webkit-backdrop-filter .5s var(--ease); }
+.zoom.open { pointer-events:auto; background:#070b188c; -webkit-backdrop-filter:blur(7px); backdrop-filter:blur(7px); }
+.zoom:focus { outline:none; }
+.zoom-frame { position:fixed; transform-origin:0 0; border-radius:18px; overflow:hidden; background:#0b1020; box-shadow:0 40px 110px -20px #000000a6, 0 0 0 1px #ffffff2e; will-change:transform; transition:transform .52s cubic-bezier(.22,.9,.25,1), border-radius .52s cubic-bezier(.22,.9,.25,1); }
+.zoom:not(.open) .zoom-frame:empty { visibility:hidden; }
+.zoom-frame video { display:block; width:100%; height:100%; object-fit:cover; }
+.shot .frame:focus-visible { outline:2px solid var(--button); outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { .zoom, .zoom-frame { transition:none; } }

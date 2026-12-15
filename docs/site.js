@@ -341,6 +341,7 @@
     let current = 0;
     const inside = new Set();
     const hold = new Set();
+    let zoomedFrom = null; // the recording now enlarged, if any
     function run(v) {
       if (v.dataset.src && !v.hasAttribute("src")) v.src = v.dataset.src;
       if (v===coverFilm || v===prologue) v.defaultPlaybackRate = v.playbackRate = 1.5;
@@ -348,6 +349,7 @@
       if (p) p.catch(()=>{}); // A blocked autoplay leaves the play button available.
     }
     function sync(v) {
+      if (v===zoomedFrom) return; // enlarged: it keeps playing until it is put back
       if (inside.has(v) && !document.hidden && !modal.open && !hold.has(v)) run(v);
       else v.pause();
     }
@@ -554,13 +556,83 @@
       else inside.delete(v);
       sync(v);
     }
-    tours.forEach(({shot,film,index,heading})=>{
-      const controls=el("div","tools");
-      const expand=button("expand",watch+" · "+heading,()=>show(index));
-      controls.append(playback(film));
-      controls.append(expand);
-      shot.append(controls);
-      get(".frame",shot).addEventListener("click",()=>show(index));
+    // A recording clicked grows out of its place: the very same video, moved out and enlarged while it
+    // keeps playing, no copy and no reload. The page dims and goes a little out of focus behind it.
+    // A click anywhere, or Esc, carries it back to its place.
+    const zoom=el("div","zoom");
+    zoom.setAttribute("role","dialog");
+    zoom.setAttribute("aria-modal","true");
+    zoom.tabIndex=-1;
+    const zoomFrame=el("div","zoom-frame");
+    zoom.append(zoomFrame);
+    document.body.append(zoom);
+    let zoomReturn=null, zoomHome=null, zoomBack=0;
+    const zoomRadius=18, zoomTime=520;
+    function zoomSize(film, r) {
+      const ratio=(film.videoWidth && film.videoHeight) ? film.videoWidth/film.videoHeight : r.width/r.height;
+      const w=Math.min(window.innerWidth*.9, window.innerHeight*.84*ratio), h=w/ratio;
+      return {left:(window.innerWidth-w)/2, top:(window.innerHeight-h)/2, width:w, height:h};
+    }
+    // The frame sits where it ends up; a transform takes it from (or back to) the recording's place,
+    // with the corners rounded so that, scaled down, they match the small frame's.
+    function placeAt(to, r) {
+      const s=r.width/to.width;
+      zoomFrame.style.transform="translate("+(r.left-to.left)+"px,"+(r.top-to.top)+"px) scale("+s+","+(r.height/to.height)+")";
+      zoomFrame.style.borderRadius=(zoomHome.radius/s)+"px";
+    }
+    function enlarge(film, opener) {
+      if (zoomedFrom || zoomBack) return;
+      const frame=film.parentElement, r=film.getBoundingClientRect();
+      zoomedFrom=film;
+      zoomReturn=opener;
+      zoomHome={frame, next:film.nextSibling, height:frame.style.height, radius:parseFloat(getComputedStyle(frame).borderTopLeftRadius)||0};
+      frame.style.height=frame.offsetHeight+"px"; // keeps its place while the recording is away
+      const to=zoomSize(film, r);
+      Object.assign(zoomFrame.style,{left:to.left+"px",top:to.top+"px",width:to.width+"px",height:to.height+"px",transition:"none"});
+      placeAt(to, r);
+      zoomFrame.append(film); // moved in the same task, so it never stops playing
+      run(film);
+      zoom.classList.add("open");
+      root.classList.add("lock-view");
+      zoomFrame.getBoundingClientRect();
+      zoomFrame.style.transition="";
+      zoomFrame.style.transform="none";
+      zoomFrame.style.borderRadius=zoomRadius+"px";
+      zoom.focus({preventScroll:true});
+    }
+    function shrink() {
+      if (!zoomedFrom) return;
+      const film=zoomedFrom, home=zoomHome;
+      zoomedFrom=null;
+      const to=zoomFrame.getBoundingClientRect(), r=home.frame.getBoundingClientRect();
+      placeAt(to, r);
+      zoom.classList.remove("open");
+      root.classList.remove("lock-view");
+      if (zoomReturn) zoomReturn.focus({preventScroll:true});
+      const settle=()=>{
+        zoomBack=0;
+        home.frame.insertBefore(film, home.next && home.next.parentNode===home.frame ? home.next : null);
+        home.frame.style.height=home.height;
+        zoomFrame.style.transition="none";
+        zoomFrame.style.transform="none";
+        sync(film);
+      };
+      if (reduce) settle(); else zoomBack=setTimeout(settle, zoomTime+20);
+    }
+    zoom.addEventListener("click",shrink);
+    zoom.addEventListener("keydown",e=>{ if (e.key==="Escape" || e.key==="Enter" || e.key===" ") { e.preventDefault(); shrink(); } });
+    window.addEventListener("resize",()=>{
+      if (!zoomedFrom) return;
+      const to=zoomSize(zoomedFrom, zoomFrame.getBoundingClientRect());
+      Object.assign(zoomFrame.style,{left:to.left+"px",top:to.top+"px",width:to.width+"px",height:to.height+"px"});
+    });
+    tours.forEach(({shot,film,heading})=>{
+      const frame=get(".frame",shot);
+      frame.tabIndex=0;
+      frame.setAttribute("role","button");
+      frame.setAttribute("aria-label",watch+" · "+heading);
+      frame.addEventListener("click",()=>enlarge(film,frame));
+      frame.addEventListener("keydown",e=>{ if (e.key==="Enter" || e.key===" ") { e.preventDefault(); enlarge(film,frame); } });
       if (reduce) hold.add(film);
     });
 
@@ -1085,8 +1157,7 @@
     proStage.append(gold,proTitle,promises);
     vista.append(sun,air,flecks,proStage);
     announcement.append(vista);
-    // (Not on paperduet.com.cn: a site filed for personal use announces no paid service.)
-    if (!document.body.hasAttribute("data-downloads")) models.after(announcement);
+    models.after(announcement);
     const benefits=Array.from(promises.children);
     let lastProgress=-1,lastExit=-1;
     function updateSunlight(vh) {
