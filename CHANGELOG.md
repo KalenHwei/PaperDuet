@@ -6,6 +6,14 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.29] - 2026-12-15
+
+### Changed
+
+- Multi-device sync uses less data and less quota.
+- Local models free their memory 10 seconds after use.
+- Layout recognition and translation tuned, from user feedback, for medical textbooks and some journal papers.
+
 ## [0.8.28] - 2026-12-13
 
 ### Fixed

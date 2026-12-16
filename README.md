@@ -234,6 +234,7 @@ Personal study and research are free. Schools, universities, research institutes
 <details>
 <summary>Show release history</summary>
 
+- **0.8.29** (2026-12-15): PaperDuet 0.8.29 is here🎉! Multi-device sync upgraded: it now uses less data and less of your quota! Local models now free their memory 10 seconds after use, to keep memory use down. Better layout recognition and translation: based on user feedback, tuned for medical textbooks and some journal papers. To update on Android, visit the website or the GitHub page.
 - **0.8.28** (2026-12-13): Fixed two issues on Android that prevented sign-in and PDF imports. On Windows, saving a translation could stall on large papers or report that the file already existed. Both issues are fixed. For Android updates, download the latest APK from the website or GitHub.
 - **0.8.27** (2026-12-12): We trained a new model for page layout analysis, PaperDuet Layout 0.1.0. It runs 50 times faster and uses one-third as much memory as our previous approach, which used an open-source model. To use the previous model, go to Settings › Translation › Layout analysis. For Android updates, download the latest APK from the website or GitHub.
 - **0.8.26** (2026-12-11): References can now be translated. Fixed translated copies of some locked PDFs that were saved blank or garbled. For Android updates, download the latest APK from the website or GitHub.
