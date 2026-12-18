@@ -6,6 +6,21 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.30] - 2026-12-17
+
+### Added
+
+- The glossary works with more local models.
+- Translation fonts: Source Han Serif, LXGW WenKai, and the Latin font Lora.
+
+### Changed
+
+- Glossary rebuilt: terms are more accurate and more complete, for better translations of specialist papers.
+
+### Fixed
+
+- The local model could fail to start during the first trial translation.
+
 ## [0.8.29] - 2026-12-15
 
 ### Changed
