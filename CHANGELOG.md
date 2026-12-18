@@ -6,6 +6,21 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.31] - 2026-12-18
+
+### Added
+
+- Saving a translation shows each file's progress.
+
+### Changed
+
+- Better translation of section headings.
+
+### Fixed
+
+- Captions under side-by-side figures were merged into one, with overlapping translations.
+- The body text of some PDFs was not translated.
+
 ## [0.8.30] - 2026-12-17
 
 ### Added
