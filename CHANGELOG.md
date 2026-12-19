@@ -6,6 +6,13 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.32] - 2026-12-19
+
+### Fixed
+
+- In two-column papers, the translation of a paragraph with many formulas came out jumbled and overlapping.
+- Swiping sideways on a trackpad moved the two panes out of step and stuttered.
+
 ## [0.8.31] - 2026-12-18
 
 ### Added
