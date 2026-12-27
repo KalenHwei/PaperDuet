@@ -104,7 +104,7 @@ A traduzione finita, fai clic sulla spunta verde. Salva nella stessa cartella il
   <img src="docs/images/screenshot-dark.png" width="880" alt="PaperDuet in modalità scura con l’indice bilingue, lo schema del Transformer e le stesse frasi evidenziate nelle due lingue.">
 </p>
 
-## Sette modelli per tradurre offline
+## Otto modelli per tradurre offline
 
 Al primo avvio sul computer, scegli un modello di traduzione. Una volta scaricato, puoi usarlo senza connessione. Per cambiarlo, vai in Impostazioni › Modello › Cambia modello.
 
@@ -116,6 +116,7 @@ Al primo avvio sul computer, scegli un modello di traduzione. Una volta scaricat
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | Traduzioni fedeli alla formulazione originale |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | Per computer con risorse limitate |
 | [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | Tencent Hunyuan | 8.0 GB | Testi scorrevoli in cinese su computer con almeno 16 GB di memoria |
+| [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | Il modello più piccolo, solo verso il cinese |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (sperimentale) | Google | 4.1 GB | Opzione sperimentale per confrontare le traduzioni |
 
 ## PaperDuet Pro · In arrivo
@@ -233,6 +234,7 @@ L’uso è gratuito per lo studio e la ricerca personali, per le scuole, le univ
 <details>
 <summary>Mostra la cronologia delle versioni</summary>
 
+- **0.8.33** (2026-12-27): PaperDuet 0.8.33: l’aggiornamento più importante della serie 0.8! 🎉 PaperDuet arriverà presto su tutte le piattaforme: iOS, iPadOS e Android, oltre a macOS, Windows e Linux. Per ognuna è prevista una versione compilata nativamente. Ecco PaperDuet Layout (PDL) 0.2.0, il modello di IA per l’analisi del layout addestrato da noi. L’impaginazione è molto più precisa e affidabile, anche con elementi complessi come formule e tabelle. È disponibile in tre dimensioni, L, M e H, selezionabili in Impostazioni › Traduzione › Analisi del layout: M predefinita su computer, L su dispositivi mobili. Novità: una modalità di lettura immersiva con dimensione del testo, carattere, interlinea e colore della carta regolabili. Pulsanti più semplici: nella vista a due pagine il pulsante di collegamento🔗 è ora integrato nel pulsante a due pagine. Fai di nuovo clic per collegare o scollegare lo scorrimento dei due lati. Nuovo modello di traduzione locale: Rikai 0.5B, aggiunto per tradurre sul dispositivo con Android, iOS e iPadOS. Funziona anche su computer; si sceglie in Impostazioni › Modello. Novità: i modelli scaricati si possono eliminare, quelli di traduzione in Impostazioni › Modello e quelli di layout in Impostazioni › Traduzione › Analisi del layout. Corretto: con molti articoli l’avvio era lento. Corretto: negli articoli scansionati a due colonne le colonne si mescolavano e gli apici spezzavano i paragrafi. Corretto: nei PDF esportati mancavano alcuni simboli delle formule. La telemetria integrata nella libreria ONNX Runtime di Microsoft è ora disattivata. Per aggiornare su Android, visita il sito o la pagina GitHub. In seguito daremo la precedenza alla pubblicazione su Google Play. Infine, se ti interessano il post-training dei modelli, il marketing o la promozione, scrivi a kalen_wei@paperduet.com.
 - **0.8.32** (2026-12-19): PaperDuet 0.8.32 è qui🎉! Corretto: negli articoli a due colonne la traduzione di un paragrafo con molte formule risultava disordinata e sovrapposta. Corretto: scorrendo di lato sul trackpad i due pannelli non erano sincronizzati e andavano a scatti. Per aggiornare su Android, visita il sito o la pagina GitHub.
 - **0.8.31** (2026-12-18): PaperDuet 0.8.31 è qui🎉! Il salvataggio di una traduzione mostra l’avanzamento di ogni file. Corretto: le didascalie sotto figure affiancate venivano unite in una sola, con le traduzioni sovrapposte. Corretto: in alcuni PDF il testo principale non veniva tradotto. Traduzione migliore dei titoli di sezione. Per aggiornare su Android, visita il sito o la pagina GitHub.
 - **0.8.30** (2026-12-17): PaperDuet 0.8.30 è qui🎉! Glossario rifatto: termini più precisi e più completi, per tradurre meglio gli articoli specialistici. Il glossario ora funziona con più modelli locali. Nuovi font per la traduzione: Source Han Serif, LXGW WenKai e il font latino Lora. Corretto: alla prima traduzione di prova il modello locale a volte non si avviava. Per aggiornare su Android, visita il sito o la pagina GitHub.
@@ -327,6 +329,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## Ringraziamenti
 
-PaperDuet si basa su [Tauri](https://tauri.app), [pdf.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [llama.cpp](https://github.com/ggml-org/llama.cpp), [React](https://react.dev), [Zustand](https://github.com/pmndrs/zustand) e [Lucide](https://lucide.dev). I modelli di traduzione vengono dal team Index di bilibili (Index-Translate-2B), da Tencent Hunyuan (Hy-MT2), da NiuTrans (LMT) e da Google (TranslateGemma); sono distribuiti con licenza Apache-2.0, tranne TranslateGemma, soggetto ai [Termini di utilizzo di Gemma](https://ai.google.dev/gemma/terms). I testi completi delle licenze sono nell’app (Impostazioni › Info › Licenze di terze parti).
+PaperDuet si basa su [Tauri](https://tauri.app), [pdf.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [llama.cpp](https://github.com/ggml-org/llama.cpp), [React](https://react.dev), [Zustand](https://github.com/pmndrs/zustand) e [Lucide](https://lucide.dev). I modelli di traduzione vengono dal team Index di bilibili (Index-Translate-2B), da Tencent Hunyuan (Hy-MT2), da NiuTrans (LMT) e da Google (TranslateGemma); sono distribuiti con licenza Apache-2.0, tranne TranslateGemma, soggetto ai [Termini di utilizzo di Gemma](https://ai.google.dev/gemma/terms), e Rikai (rikai), con rikAI Community License (gratuito per privati, scuole e aziende con ricavi annui fino a 300.000 USD). I testi completi delle licenze sono nell’app (Impostazioni › Info › Licenze di terze parti).
 
 L’articolo nelle animazioni è [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762) di Vaswani et al.

@@ -6,6 +6,27 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.33] - 2026-12-27
+
+### Added
+
+- PaperDuet Layout 0.2.0, the layout analysis model trained for PaperDuet, in three sizes (L, M and H; Settings › Translation › Layout analysis). It finds paragraphs, formulas, tables and the reading order by itself. Computers use M by default, phones and tablets L; 0.1.0 and the original method can still be chosen.
+- A reading mode with adjustable text size, typeface, line spacing and paper color, for one side or both.
+- Rikai 0.5B, a small on-device translation model (321 MB, into Chinese only), on Android and on computers.
+- Downloaded models can be deleted: translation models in Settings › Model, layout models in Settings › Translation › Layout analysis.
+
+### Changed
+
+- The button that linked the scrolling of the two sides is now part of the two-page button: click it again to link or unlink them.
+- Android: redrawn, with on-device translation, a highlighter and, held sideways, the two sides next to each other.
+- The telemetry built into Microsoft's ONNX Runtime library, which runs the layout models, is turned off. It is on by default in the library, and earlier versions of PaperDuet may have sent Microsoft a device identifier through it.
+
+### Fixed
+
+- PaperDuet was slow to start with many papers in the library.
+- In scanned two-column papers the two columns were read as one, and superscripts broke paragraphs apart.
+- Some formula symbols were missing from exported PDFs.
+
 ## [0.8.32] - 2026-12-19
 
 ### Fixed

@@ -104,7 +104,7 @@
   <img src="docs/images/screenshot-dark.png" width="880" alt="ダークモードの画面。左右に Transformer の構成図と同じ色のハイライト、サイドバーに対訳の目次">
 </p>
 
-## パソコンで使える 7 種類の翻訳モデル
+## パソコンで使える 8 種類の翻訳モデル
 
 初回起動時にモデルを選びます。ダウンロード後は、インターネットに接続せずに翻訳できます。別のモデルに切り替えるには「設定 › モデル › モデルを変更」を開きます。
 
@@ -116,6 +116,7 @@
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | 原文の表現に忠実な翻訳 |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | メモリに余裕のないパソコン向け |
 | [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | Tencent Hunyuan | 8.0 GB | 自然な中国語訳向け。メモリ 16 GB 以上を推奨 |
+| [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | 最小のモデル。中国語への翻訳のみ |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) （試験的） | Google | 4.1 GB | Google の翻訳モデルを試す場合に |
 
 ## PaperDuet Pro · 近日公開
@@ -233,6 +234,7 @@ LM Studio、llama.cpp、Hugging Face からダウンロード済みの対応モ�
 <details>
 <summary>更新履歴を表示</summary>
 
+- **0.8.33**（2026-12-27）：PaperDuet 0.8.33、0.8 系で最も大きなアップデートです！🎉PaperDuet はまもなくすべてのプラットフォームに対応します。現在の macOS、Windows、Linux に加え、iOS、iPadOS、Android にも対応し、いずれもネイティブビルドで提供します。独自に学習した AI レイアウト解析モデル PaperDuet Layout (PDL) 0.2.0 を導入しました。組版の精度と安定性が大きく向上し、数式や表などの複雑な要素にも強くなりました。L、M、H の 3 つのサイズがあり、設定 › 翻訳 › レイアウト解析 で切り替えられます。デスクトップ版の既定は M、モバイル版の既定は L です。没入型の読書モードを追加しました。文字サイズ、書体、行間、用紙の色を調整できます。ボタンを整理しました。2 ページ表示のリンク🔗ボタンを 2 ページボタンに統合し、もう一度押すと左右のスクロールの連動を切り替えられます。モバイル端末でのローカル翻訳のために、ローカル翻訳モデル Rikai 0.5B を追加しました。Android、iOS、iPadOS のほか、デスクトップ版でも使え、設定 › モデル で選択できます。ダウンロード済みのモデルを削除できるようになりました。翻訳モデルは 設定 › モデル、レイアウトモデルは 設定 › 翻訳 › レイアウト解析 で削除できます。論文が多いときに起動が重くなる問題を修正しました。スキャンされた 2 段組みの論文で左右の段が混ざる問題と、上付き文字で段落が分断される問題を修正しました。書き出した PDF で一部の数式記号が欠ける問題を修正しました。Microsoft の ONNX Runtime ライブラリに組み込まれている情報送信（テレメトリ）機能を無効にしました。Android 版の更新は公式サイトまたは GitHub のページからどうぞ。今後は Google Play での公開を優先します。モデルの事後学習、マーケティング、プロモーションなどに興味のある方は、kalen_wei@paperduet.com までご連絡ください。
 - **0.8.32**（2026-12-19）：PaperDuet 0.8.32 が登場🎉！2 段組みの論文で、数式の多い段落の訳文が乱れたり重なったりする問題を修正しました。 トラックパッドで左右にスワイプすると 2 つの画面がずれて、かくつく問題を修正しました。 Android 版の更新は公式サイトまたは GitHub のページからどうぞ。
 - **0.8.31**（2026-12-18）：PaperDuet 0.8.31 が登場🎉！訳文の保存時に、ファイルごとの進み具合を表示します。 横に並んだ図の下のキャプションが一つにまとまり、訳文が重なる問題を修正しました。 一部の PDF で本文が翻訳されない問題を修正しました。 小見出しの翻訳を改善しました。 Android 版の更新は公式サイトまたは GitHub のページからどうぞ。
 - **0.8.30**（2026-12-17）：PaperDuet 0.8.30 が登場🎉！用語集を作り直しました：用語がより正確に、より漏れなく拾われ、専門的な論文の翻訳品質が向上します。 用語集がより多くのローカルモデルで使えるようになりました。 訳文フォントを追加：思源宋体、霞鶩文楷、欧文フォント Lora。 初回の試し翻訳でローカルモデルが起動に失敗することがある問題を修正しました。 Android 版の更新は公式サイトまたは GitHub のページからどうぞ。
@@ -327,6 +329,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## 謝辞
 
-PaperDuet は [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand)、[Lucide](https://lucide.dev) を使って作られています。翻訳モデルは bilibili Index チーム（Index-Translate-2B）、Tencent Hunyuan（Hy-MT2）、NiuTrans（LMT）、Google（TranslateGemma）によるものです。TranslateGemma は [Gemma 利用規約](https://ai.google.dev/gemma/terms)、それ以外は Apache-2.0 で公開されています。ライセンスの全文はアプリ内（設定 › 情報 › サードパーティのライセンス）で読めます。
+PaperDuet は [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand)、[Lucide](https://lucide.dev) を使って作られています。翻訳モデルは bilibili Index チーム（Index-Translate-2B）、Tencent Hunyuan（Hy-MT2）、NiuTrans（LMT）、Google（TranslateGemma）によるものです。TranslateGemma は [Gemma 利用規約](https://ai.google.dev/gemma/terms)、Rikai（rikai）は rikAI Community License（個人、学校、年間売上 30 万米ドル以下の企業は無料）、それ以外は Apache-2.0 で公開されています。ライセンスの全文はアプリ内（設定 › 情報 › サードパーティのライセンス）で読めます。
 
 アニメーションで使っている論文は、Vaswani らの [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762) です。

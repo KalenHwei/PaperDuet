@@ -115,8 +115,9 @@
 | [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | 哔哩哔哩 Index 团队 | 2.1 GB | 针对 PaperDuet 的术语表和翻译检查做了适配 |
 | [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | 腾讯混元 | 1.9 GB | 体积小，翻译速度快 |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | 小牛翻译 NiuTrans | 4.7 GB | 译文更贴近原文措辞 |
-| [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | 小牛翻译 NiuTrans | 0.8 GB | 文件最小，适合配置较低的电脑 |
+| [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | 小牛翻译 NiuTrans | 0.8 GB | 适合配置较低的电脑 |
 | [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | 腾讯混元 | 8.0 GB | 中文译文流畅，建议使用内存不低于 16 GB 的电脑 |
+| [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | 文件最小，仅支持译为中文 |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) （实验性） | Google | 4.1 GB | 可用于对比不同模型的译文 |
 
 ## PaperDuet Pro 即将推出
@@ -234,6 +235,7 @@ H、N、1 到 5 作用于选中的文字。Windows 和 Linux 上用 Ctrl 代替 
 <details>
 <summary>展开历次更新</summary>
 
+- **0.8.33**（2026-12-27）：PaperDuet 0.8.33 迎来 0.8 版本最重要的一次更新！🎉PaperDuet 将在近期全面支持全平台业务：包括移动端 iOS、iPadOS、Android，以及当前支持的 macOS、Windows、Linux。全平台均提供原生编译支持。隆重推出我们自训练的 AI 版面分析模型 PaperDuet Layout (PDL) 0.2.0，大幅强化文章的排版精度、鲁棒性、涉及公式与表格等复杂组件性能。提供 L、M、H 三种参数量模型，可在 设置 › 翻译 › 版面分析 中切换，桌面端默认使用 M，移动端默认使用 L。新增沉浸式阅读模式：字号、字体、行距与背景纸张颜色均可调整。优化按钮逻辑：将页面在双页情况下的链接🔗按钮整合进双页按钮中，现在再次点击双页按钮即可绑定与解绑双页的滚动。为支持移动端的本地翻译需求，新增本地翻译模型 Rikai 0.5B：包括 Android、iOS 与 iPadOS。另外同时支持桌面端平台，现可在 设置 › 模型 中访问与修改。新增删除已下载模型的功能：翻译模型可在 设置 › 模型 中删除，版面模型可在 设置 › 翻译 › 版面分析 中删除。修复论文较多时启动卡顿的问题。修复扫描版双栏论文左右栏混排、上标切碎段落的问题。修复导出 PDF 时部分公式符号丢失的问题。关闭微软 ONNX Runtime 库自带的反馈功能。安卓版更新请访问官网或 GitHub 主页。未来将优先上线 Google Play。另外，如果您对模型后训练、Marketing、推广等感兴趣，欢迎联系 kalen_wei@paperduet.com～
 - **0.8.32**（2026-12-19）：PaperDuet 0.8.32 来了🎉！修复双栏论文中公式较多的段落译文错乱、重叠的问题。修复触控板左右滑动时两栏不同步、卡顿的问题。安卓版更新请访问官网或 GitHub 主页。
 - **0.8.31**（2026-12-18）：PaperDuet 0.8.31 来了🎉！保存译文时显示每个文件的进度。修复并排图片下的图题被合并、译文重叠的问题。修复部分 PDF 正文不被翻译的问题。优化小标题的翻译。安卓版更新请访问官网或 GitHub 主页。
 - **0.8.30**（2026-12-17）：PaperDuet 0.8.30 来了🎉！术语表重做：术语更准、更全，提升专业论文翻译质量。支持更多本地模型的术语表功能。新增译文字体：思源宋体、霞鹜文楷、西文字体 Lora。修复首次试译时本地模型可能启动失败的问题。安卓版更新请访问官网或 GitHub 主页。
@@ -328,6 +330,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## 致谢
 
-PaperDuet 基于 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 构建。翻译模型来自哔哩哔哩 Index 团队（Index-Translate-2B）、腾讯混元（Hy-MT2）、小牛翻译（LMT）和 Google（TranslateGemma），除 TranslateGemma 遵循 [Gemma 使用条款](https://ai.google.dev/gemma/terms) 外均为 Apache-2.0 许可证。完整的许可证文本见应用内“设置 › 关于 › 第三方许可证”。
+PaperDuet 基于 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 构建。翻译模型来自哔哩哔哩 Index 团队（Index-Translate-2B）、腾讯混元（Hy-MT2）、小牛翻译（LMT）和 Google（TranslateGemma），除 TranslateGemma 遵循 [Gemma 使用条款](https://ai.google.dev/gemma/terms)、Rikai（rikai）遵循 rikAI Community License（个人、学校及年收入不超过 30 万美元的公司可免费使用）外均为 Apache-2.0 许可证。完整的许可证文本见应用内“设置 › 关于 › 第三方许可证”。
 
 动图里的论文是 Vaswani 等人的 [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762)。
