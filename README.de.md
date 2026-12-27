@@ -65,7 +65,7 @@ Auf der Startseite siehst du, wie viele Artikel du gelesen hast, wie lange und w
 
 ## Wenn die Idee bleibt und der Titel verblasst.
 
-Suche etwa nach „das Paper, das Bilder in Patches für einen Transformer zerlegt“. Die KI-Suche prüft Titel, Originale, Übersetzungen und Zusammenfassungen und markiert Treffer im Text. Für die Suche auf Deutsch oder Englisch brauchst du deinen API-Schlüssel oder PaperDuet Pro.
+Suche etwa nach „das Paper, das Bilder in Patches für einen Transformer zerlegt“. Die KI-Suche prüft Titel, Originale, Übersetzungen und Zusammenfassungen und markiert Treffer im Text. Für die Suche auf Deutsch oder Englisch brauchst du deinen API-Schlüssel.
 
 <p align="center">
   <img src="assets/de/ask.gif" width="880" alt="Bei der Suche nach einem Artikel, der Bilder in Patches zerlegt, steht die Arbeit zum Vision Transformer an erster Stelle.">
@@ -119,19 +119,6 @@ Wähle beim ersten Start ein Übersetzungsmodell. Nach dem Download kannst du es
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | Das kleinste Modell, nur ins Chinesische |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (experimentell) | Google | 4.1 GB | Übersetzungsmodell von Google zum Testen |
 
-## PaperDuet Pro · Demnächst verfügbar
-
-- **Schnelle KI-Übersetzung in der Cloud**<br>
-  Übersetze ganze Artikel, ohne ein Modell herunterzuladen.
-- **Themengruppen per KI**<br>
-  Ordne Artikel nach Themen und sieh dir verwandte Arbeiten auf der Sternkarte an.
-- **KI-Suche**<br>
-  Beschreibe, woran du dich erinnerst, um einen Artikel wiederzufinden.
-- **Cloud-Sync für alle Geräte**<br>
-  Halte Artikel, Übersetzungen, Markierungen und Notizen auf allen Geräten synchron.
-
-*Einige Funktionen sind schon in der Betaversion von Pro verfügbar.*
-
 ## Installation
 
 Auf dem Mac brauchst du einen Apple Chip ab M1 und mindestens macOS 13.3. Für Windows eignen sich die 64-Bit-Versionen von Windows 10 und 11. Für Linux brauchst du Ubuntu ab 22.04 oder eine vergleichbare Distribution in der 64-Bit-Version. Die Android-App läuft auf 64-Bit-Smartphones ab Android 7.
@@ -159,7 +146,7 @@ Auf dem Mac brauchst du einen Apple Chip ab M1 und mindestens macOS 13.3. Für W
 
 1. Lade auf deinem Smartphone unter [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) die aktuelle APK-Datei mit der Endung `_arm64.apk` herunter.
 2. Öffne die Datei. Falls Android nachfragt, erlaube die Installation aus dieser Quelle.
-3. Melde dich bei PaperDuet Pro an oder verwende deine eigene API. Auf Android sind keine lokalen Übersetzungsmodelle verfügbar.
+3. Lade das lokale Modell, um offline zu übersetzen (nur ins Chinesische), oder verwende deine eigene API.
 
 Updates für Android findest du auf der Website von PaperDuet und auf GitHub unter „Releases“.
 
@@ -223,11 +210,11 @@ Für private Studien und Forschung sowie für Schulen, Hochschulen, Forschungsin
 
 ## Datenschutz
 
-- Artikel, Übersetzungen und Notizen werden auf deinem Gerät gespeichert. Nutzt du eine API zum Übersetzen, erhält der gewählte Dienst den zu übersetzenden Text. Wenn du deine Bibliothek über eine eigene API oder PaperDuet Pro organisierst, erhält der Dienst auch die Artikeltexte, um sie zusammenzufassen und einzuordnen. Diese Funktion lässt sich in den Einstellungen deaktivieren.
+- Artikel, Übersetzungen und Notizen werden auf deinem Gerät gespeichert. Nutzt du eine API zum Übersetzen, erhält der gewählte Dienst den zu übersetzenden Text. Wenn du deine Bibliothek über eine eigene API organisierst, erhält der Dienst auch die Artikeltexte, um sie zusammenzufassen und einzuordnen. Diese Funktion lässt sich in den Einstellungen deaktivieren.
 - Nur mit deiner Zustimmung übermittelt PaperDuet anonyme Nutzungs- und Diagnosedaten. Dazu gehören App-Version, Betriebssystem, Sprache der Benutzeroberfläche, Modell und Fehlerarten. Artikelinhalte sind ausgeschlossen. Du kannst die Übermittlung jederzeit in den Einstellungen ausschalten.
 - Bei einem Fehler erhält der Entwickler einen Bericht mit Fehlerbeschreibung, App-Version, Betriebssystem, den Namen der letzten Aktionen und Angaben wie dem Seitenbereich des Artikels. Dateipfade und Artikelinhalte sind ausgeschlossen. Unter Einstellungen › Daten kannst du Fehlerberichte deaktivieren.
 - Wenn du in der App auf „Senden“ klickst, erhält der Entwickler dein Feedback mit App-Version und Betriebssystem. Deine E-Mail-Adresse wird nur mitgeschickt, wenn du sie angibst.
-- Nach dem Modelldownload kannst du offline und ohne Anmeldung übersetzen. Für Downloads, die Suche nach Updates, Diagnosedaten, Fehlerberichte und Feedback benötigt PaperDuet eine Internetverbindung. Über Crossref und arXiv ruft PaperDuet Angaben zu Autoren, Zeitschrift oder Konferenz und Erscheinungsjahr ab. Diese Abfrage kannst du unter Einstellungen › Daten ausschalten. Wenn du in der Betaversion von PaperDuet Pro die Cloud-Synchronisierung aktivierst, verschlüsselt PaperDuet Artikel, Übersetzungen, Anmerkungen und Notizen auf deinem Computer, bevor sie mit deinen anderen angemeldeten Computern synchronisiert werden.
+- Nach dem Modelldownload kannst du offline und ohne Anmeldung übersetzen. Für Downloads, die Suche nach Updates, Diagnosedaten, Fehlerberichte und Feedback benötigt PaperDuet eine Internetverbindung. Über Crossref und arXiv ruft PaperDuet Angaben zu Autoren, Zeitschrift oder Konferenz und Erscheinungsjahr ab. Diese Abfrage kannst du unter Einstellungen › Daten ausschalten.
 
 ## Änderungen
 

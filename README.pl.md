@@ -65,7 +65,7 @@ Każda kratka na półce to tydzień. Im ciemniejsza, tym więcej czasu zajęła
 
 ## Gdy tytuł umyka, a myśl zostaje.
 
-Wpisz na przykład „artykuł, który dzieli obrazy na fragmenty dla Transformera”. Wyszukiwarka AI sprawdza tytuły, oryginały, tłumaczenia i streszczenia w bibliotece. Wyróżnia znalezione słowa w kontekście. Do wyszukiwania po polsku lub angielsku potrzebujesz własnego klucza API lub PaperDuet Pro.
+Wpisz na przykład „artykuł, który dzieli obrazy na fragmenty dla Transformera”. Wyszukiwarka AI sprawdza tytuły, oryginały, tłumaczenia i streszczenia w bibliotece. Wyróżnia znalezione słowa w kontekście. Do wyszukiwania po polsku lub angielsku potrzebujesz własnego klucza API.
 
 <p align="center">
   <img src="assets/pl/ask.gif" width="880" alt="Pierwszym wynikiem wyszukiwania o podziale obrazów na fragmenty jest artykuł o modelu Vision Transformer.">
@@ -119,19 +119,6 @@ Przy pierwszym uruchomieniu na komputerze wybierz model. Po pobraniu możesz tł
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | Najmniejszy model, tylko na chiński |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (eksperymentalny) | Google | 4.1 GB | Do porównywania tłumaczeń z innymi modelami |
 
-## PaperDuet Pro · Już wkrótce
-
-- **Szybkie tłumaczenie AI w chmurze**<br>
-  Tłumacz całe artykuły bez pobierania modelu.
-- **Grupowanie według tematów z AI**<br>
-  Grupuj artykuły według tematu i przeglądaj powiązane prace na mapie w Space.
-- **Wyszukiwanie AI**<br>
-  Opisz, co pamiętasz, aby odnaleźć przeczytany artykuł.
-- **Synchronizacja w chmurze między urządzeniami**<br>
-  Synchronizuj artykuły, tłumaczenia, adnotacje i notatki między urządzeniami.
-
-*Część funkcji jest już dostępna w wersji beta PaperDuet Pro.*
-
 ## Instalacja
 
 PaperDuet działa na Macach z czipem Apple M1 lub nowszym i systemem macOS 13.3 lub nowszym. Obsługuje też 64-bitowe wersje Windows 10 i 11, Ubuntu od wersji 22.04 i porównywalne dystrybucje Linuksa. Na telefonie wymaga 64-bitowego Androida 7 lub nowszego.
@@ -159,7 +146,7 @@ PaperDuet działa na Macach z czipem Apple M1 lub nowszym i systemem macOS 13.3 
 
 1. Na telefonie otwórz stronę [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest) i pobierz plik z końcówką `_arm64.apk`.
 2. Otwórz plik, aby zainstalować aplikację. Jeśli Android poprosi o zgodę na instalację z tego źródła, sprawdź je przed zatwierdzeniem.
-3. Zaloguj się do PaperDuet Pro lub podaj własny klucz API. Wersja na Androida nie obsługuje modeli lokalnych.
+3. Pobierz model lokalny, aby tłumaczyć offline (tylko na chiński), lub podaj własny klucz API.
 
 Aby zaktualizować aplikację na Androidzie, pobierz najnowszy plik APK ze strony PaperDuet lub z sekcji Releases na GitHubie.
 
@@ -223,11 +210,11 @@ Osoby uczące się lub prowadzące własne badania, uczelnie, szkoły, instytuty
 
 ## Prywatność i dane
 
-- Przy tłumaczeniu lokalnym tekst jest przetwarzany na komputerze. Gdy korzystasz z usługi online, dostawca otrzymuje tekst do tłumaczenia. Jeśli do porządkowania biblioteki używasz własnego API lub PaperDuet Pro, usługa otrzymuje też teksty artykułów do streszczenia i klasyfikacji. Automatyczne porządkowanie możesz wyłączyć w ustawieniach.
+- Przy tłumaczeniu lokalnym tekst jest przetwarzany na komputerze. Gdy korzystasz z usługi online, dostawca otrzymuje tekst do tłumaczenia. Jeśli do porządkowania biblioteki używasz własnego API, usługa otrzymuje też teksty artykułów do streszczenia i klasyfikacji. Automatyczne porządkowanie możesz wyłączyć w ustawieniach.
 - Tylko za Twoją zgodą PaperDuet przesyła anonimowe dane o użytkowaniu i diagnostyce. Obejmują one wersję aplikacji, system, język interfejsu, model i rodzaje błędów. Nie zawierają treści artykułów. Zgodę możesz wycofać w ustawieniach.
 - W razie błędu twórca aplikacji otrzymuje raport z opisem błędu, wersją aplikacji, nazwą systemu, nazwami ostatnich czynności i informacjami takimi jak przybliżona liczba stron. Raport nie zawiera ścieżek do plików ani treści artykułów. Wysyłanie raportów wyłączysz w sekcji Ustawienia › Dane.
 - Po kliknięciu „Wyślij” twórca aplikacji otrzyma Twoją opinię, informacje o wersji aplikacji i systemie oraz adres e-mail, jeśli go podasz.
-- PaperDuet korzysta z internetu m.in. do pobierania modeli, sprawdzania aktualizacji oraz wysyłania danych diagnostycznych, raportów o błędach i opinii. Z Crossref i arXiv pobiera informacje o autorach, miejscu i roku publikacji. Możesz to wyłączyć w sekcji Ustawienia › Dane. Jeśli włączysz synchronizację w chmurze w wersji beta PaperDuet Pro, aplikacja zaszyfruje artykuły, tłumaczenia, adnotacje i notatki na komputerze przed przesłaniem ich na inne komputery powiązane z tym samym kontem.
+- PaperDuet korzysta z internetu m.in. do pobierania modeli, sprawdzania aktualizacji oraz wysyłania danych diagnostycznych, raportów o błędach i opinii. Z Crossref i arXiv pobiera informacje o autorach, miejscu i roku publikacji. Możesz to wyłączyć w sekcji Ustawienia › Dane.
 
 ## Historia zmian
 

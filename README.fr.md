@@ -65,7 +65,7 @@ L’accueil indique le nombre d’articles lus, le temps de lecture et les jours
 
 ## Quand le titre s’efface et que l’idée reste.
 
-Tapez « l’article qui découpe les images en patches pour un Transformer ». La recherche par IA parcourt titres, originaux, traductions et résumés et surligne les mots trouvés en contexte. Pour chercher en français ou en anglais, utilisez votre clé API ou PaperDuet Pro.
+Tapez « l’article qui découpe les images en patches pour un Transformer ». La recherche par IA parcourt titres, originaux, traductions et résumés et surligne les mots trouvés en contexte. Pour chercher en français ou en anglais, utilisez votre clé API.
 
 <p align="center">
   <img src="assets/fr/ask.gif" width="880" alt="Une recherche sur le découpage des images en petits blocs fait apparaître l’article sur le Vision Transformer en tête de liste.">
@@ -119,19 +119,6 @@ Choisissez un modèle de traduction au premier lancement. Une fois téléchargé
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | Le plus petit modèle, vers le chinois uniquement |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (expérimental) | Google | 4.1 GB | Pour tester le modèle de traduction de Google |
 
-## PaperDuet Pro · Bientôt disponible
-
-- **Traduction rapide par IA dans le cloud**<br>
-  Traduisez un article entier sans télécharger de modèle.
-- **Classement par thème avec l’IA**<br>
-  Regroupez vos articles par thème et retrouvez les travaux voisins sur la carte de Space.
-- **Recherche par IA**<br>
-  Décrivez ce dont vous vous souvenez pour retrouver un article.
-- **Synchro cloud entre appareils**<br>
-  Retrouvez vos articles, traductions, annotations et notes sur tous vos appareils.
-
-*Certaines fonctions sont déjà disponibles dans la version bêta de Pro.*
-
 ## Installation
 
 Sur Mac, il faut une puce Apple M1 ou plus récente et macOS 13.3 au minimum. Sous Windows, utilisez Windows 10 ou 11 en 64 bits. Sous Linux, choisissez Ubuntu 22.04 ou une version ultérieure, ou une distribution équivalente en 64 bits. Sur téléphone, il faut Android 7 au minimum et un processeur 64 bits.
@@ -159,7 +146,7 @@ Sur Mac, il faut une puce Apple M1 ou plus récente et macOS 13.3 au minimum. So
 
 1. Sur votre téléphone, téléchargez le fichier dont le nom se termine par `_arm64.apk` sur la page de la [dernière version](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. Ouvrez le fichier pour lancer l’installation. Si Android vous le demande, autorisez l’installation depuis cette source.
-3. Connectez-vous à PaperDuet Pro ou utilisez votre propre clé API. La version Android ne prend pas en charge les modèles locaux.
+3. Téléchargez le modèle local pour traduire hors ligne (vers le chinois uniquement), ou utilisez votre propre clé API.
 
 Les mises à jour pour Android sont disponibles sur le site de PaperDuet ou dans la rubrique Releases de GitHub.
 
@@ -223,11 +210,11 @@ PaperDuet est gratuit pour vos études et vos recherches personnelles, ainsi que
 
 ## Confidentialité
 
-- Vos articles, traductions et notes sont enregistrés sur votre appareil. Si vous utilisez une API, le service choisi reçoit le texte à traduire. Si vous activez le classement en ligne via votre API ou PaperDuet Pro, le service reçoit aussi le texte des articles pour les résumer et les classer. Vous pouvez désactiver cette fonction dans les réglages.
+- Vos articles, traductions et notes sont enregistrés sur votre appareil. Si vous utilisez une API, le service choisi reçoit le texte à traduire. Si vous activez le classement en ligne via votre API, le service reçoit aussi le texte des articles pour les résumer et les classer. Vous pouvez désactiver cette fonction dans les réglages.
 - Avec votre accord, PaperDuet transmet des données anonymes d’utilisation et de diagnostic. Elles indiquent la version de l’application, le système, la langue de l’interface, le modèle et les types d’erreurs. Elles ne contiennent aucun extrait de vos articles. Vous pouvez désactiver cet envoi à tout moment dans les réglages.
 - En cas d’erreur, le développeur reçoit un rapport indiquant le problème, la version de l’application, le système, le nom des dernières actions et des précisions comme la plage de pages concernée. Le rapport exclut les chemins d’accès aux fichiers et le contenu des articles. Vous pouvez désactiver ces rapports dans Réglages › Données.
 - Quand vous cliquez sur « Envoyer », le développeur reçoit votre message, la version de l’application et le système utilisé, ainsi que votre adresse e-mail si vous l’avez indiquée.
-- Après le téléchargement du modèle, vous pouvez traduire hors ligne sans créer de compte. Les téléchargements, la recherche de mises à jour et l’envoi de données de diagnostic, de rapports d’erreur et de commentaires nécessitent une connexion. PaperDuet interroge Crossref et arXiv pour identifier les auteurs, la revue ou la conférence et l’année de publication. Vous pouvez désactiver cette recherche dans Réglages › Données. Si vous activez la synchronisation cloud dans la bêta de PaperDuet Pro, vos articles, traductions, annotations et notes sont chiffrés sur votre ordinateur avant la synchronisation entre les ordinateurs connectés à votre compte.
+- Après le téléchargement du modèle, vous pouvez traduire hors ligne sans créer de compte. Les téléchargements, la recherche de mises à jour et l’envoi de données de diagnostic, de rapports d’erreur et de commentaires nécessitent une connexion. PaperDuet interroge Crossref et arXiv pour identifier les auteurs, la revue ou la conférence et l’année de publication. Vous pouvez désactiver cette recherche dans Réglages › Données.
 
 ## Journal des modifications
 

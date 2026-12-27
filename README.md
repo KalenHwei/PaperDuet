@@ -66,7 +66,7 @@ Each square on the shelf marks a week. The darker it is, the longer you read. Ch
 
 ## When the idea outlasts the title.
 
-Try “the one that cuts images into patches for a Transformer.” AI Search looks through titles, full texts, translations and summaries, then highlights matches in context. Use your own API key or PaperDuet Pro.
+Try “the one that cuts images into patches for a Transformer.” AI Search looks through titles, full texts, translations and summaries, then highlights matches in context. Use your own API key.
 
 <p align="center">
   <img src="assets/en/ask.gif" width="880" alt="A search for image patches brings up the original Vision Transformer paper.">
@@ -120,19 +120,6 @@ Choose a model on first launch. Once you’ve downloaded it, you can translate o
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | The smallest download, into Chinese only |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (experimental) | Google | 4.1 GB | An experimental option for comparing translations |
 
-## PaperDuet Pro is coming soon.
-
-- **Fast cloud AI translation**<br>
-  Translate entire papers without downloading a model.
-- **AI topic clustering**<br>
-  See papers on the same topic clustered together in Space.
-- **AI Search**<br>
-  Find a paper by describing what you remember.
-- **Cloud sync across devices**<br>
-  Pick up on another device with your papers, translations, annotations, and notes in place.
-
-*Some features are already available in the Pro beta.*
-
 ## Installation
 
 Mac requires Apple silicon (M1 or later) and macOS 13.3 or later. Windows 10 and 11 require a 64-bit PC. For Linux, use 64-bit Ubuntu 22.04 or newer, or a comparable distribution. The Android app runs on 64-bit phones with Android 7 or later.
@@ -160,7 +147,7 @@ Mac requires Apple silicon (M1 or later) and macOS 13.3 or later. Windows 10 and
 
 1. On your phone, download the file ending in `_arm64.apk` from [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. Open the file. If Android asks for permission to install apps from this source, check the source before allowing it.
-3. Sign in to PaperDuet Pro or use your own API key. Android requires an online service and doesn’t run local models.
+3. Download the on-device model to translate offline (into Chinese only), or use your own API key.
 
 For Android updates, download the latest APK from the website or GitHub Releases.
 
@@ -224,11 +211,11 @@ Personal study and research are free. Schools, universities, research institutes
 
 ## Privacy and data
 
-- Local translation runs on your computer. With an online service, the provider receives the text you ask it to translate. If you use your API or PaperDuet Pro to organize your library, the service also receives the paper’s text for summaries and classification. You can turn off automatic organization in Settings.
+- Local translation runs on your computer. With an online service, the provider receives the text you ask it to translate. If you use your API to organize your library, the service also receives the paper’s text for summaries and classification. You can turn off automatic organization in Settings.
 - If you opt in, PaperDuet sends anonymous usage and diagnostic data, including the app version, operating system, interface language, model, and error types. This excludes paper content. You can opt out in Settings.
 - Error reports go to the developer. They include the error, app version, operating system, recent action names, and details such as the page range. They exclude file paths and paper content. Turn off reporting in Settings › Data.
 - When you send feedback, the developer receives your message, the app version, your operating system, and your email address if you include it.
-- Model downloads, update checks, reports, and feedback use the network. You can turn off author, venue, and year lookups through Crossref and arXiv in Settings › Data. If you enable sync in the Pro beta, PaperDuet encrypts papers, translations, annotations, and notes on your computer before syncing them across signed-in computers.
+- Model downloads, update checks, reports, and feedback use the network. You can turn off author, venue, and year lookups through Crossref and arXiv in Settings › Data.
 
 ## Changelog
 

@@ -65,7 +65,7 @@ Cada casilla de la estantería representa una semana. Cuanto más oscura, más t
 
 ## Cuando el título se olvida y la idea permanece.
 
-Escribe «el que corta las imágenes en parches para un Transformer». La búsqueda con IA revisa los títulos, originales, traducciones y resúmenes de tu biblioteca y destaca las coincidencias en cada fragmento. Puedes buscar en español o en inglés con tu propia clave de API o con PaperDuet Pro.
+Escribe «el que corta las imágenes en parches para un Transformer». La búsqueda con IA revisa los títulos, originales, traducciones y resúmenes de tu biblioteca y destaca las coincidencias en cada fragmento. Puedes buscar en español o en inglés con tu propia clave de API.
 
 <p align="center">
   <img src="assets/es/ask.gif" width="880" alt="Una búsqueda sobre imágenes divididas en parches devuelve en primer lugar el artículo sobre Vision Transformer.">
@@ -119,19 +119,6 @@ La primera vez que abras PaperDuet en el ordenador, elige un modelo de traducci�
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | El modelo más pequeño, solo al chino |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (experimental) | Google | 4.1 GB | Opción experimental para comparar traducciones |
 
-## PaperDuet Pro · Próximamente
-
-- **Traducción rápida con IA en la nube**<br>
-  Traduce artículos completos sin descargar un modelo.
-- **Agrupación por temas con IA**<br>
-  Agrupa los artículos por tema y consulta los trabajos relacionados en el mapa de Space.
-- **Búsqueda con IA**<br>
-  Describe lo que recuerdas para encontrar un artículo que leíste.
-- **Sincronización en la nube entre dispositivos**<br>
-  Sincroniza artículos, traducciones, anotaciones y notas entre tus dispositivos.
-
-*Algunas funciones ya están disponibles en la versión beta de Pro.*
-
 ## Instalación
 
 En Mac necesitas un chip de Apple (M1 o posterior) y macOS 13.3 o posterior. En Windows, la versión 10 u 11 de 64 bits. En Linux, Ubuntu 22.04 o posterior de 64 bits u otra distribución equivalente. En el móvil necesitas Android 7 o posterior y un procesador de 64 bits.
@@ -159,7 +146,7 @@ En Mac necesitas un chip de Apple (M1 o posterior) y macOS 13.3 o posterior. En 
 
 1. Desde el móvil, descarga el archivo que termina en `_arm64.apk` de la [última versión](https://github.com/KalenHwei/PaperDuet/releases/latest).
 2. Abre el archivo para instalar PaperDuet. Si Android te pide permiso para instalar aplicaciones de esta fuente, comprueba el origen antes de concederlo.
-3. Inicia sesión en PaperDuet Pro o usa tu propia clave de API. En Android, la traducción requiere conexión a internet y no se ejecutan modelos locales.
+3. Descarga el modelo local para traducir sin conexión (solo al chino) o usa tu propia clave de API.
 
 Para actualizar PaperDuet en Android, descarga el último APK desde la web de PaperDuet o desde GitHub Releases.
 
@@ -223,11 +210,11 @@ El uso es gratuito para el estudio y la investigación personales, así como par
 
 ## Privacidad y uso de datos
 
-- Con un modelo local, la traducción se realiza en tu ordenador. Si usas un servicio en línea, el proveedor recibe el texto que quieres traducir. Si organizas la biblioteca con tu API o con PaperDuet Pro, el servicio también recibe el texto de los artículos para resumirlos y clasificarlos. Puedes desactivar la organización automática en Ajustes.
+- Con un modelo local, la traducción se realiza en tu ordenador. Si usas un servicio en línea, el proveedor recibe el texto que quieres traducir. Si organizas la biblioteca con tu API, el servicio también recibe el texto de los artículos para resumirlos y clasificarlos. Puedes desactivar la organización automática en Ajustes.
 - Solo con tu consentimiento se envían datos anónimos de uso y diagnóstico. Incluyen la versión de la aplicación, el sistema operativo, el idioma de la interfaz, el modelo y los tipos de error. No incluyen el contenido de los artículos. Puedes desactivar el envío en Ajustes.
 - Si se produce un error, PaperDuet envía al desarrollador un informe con la descripción del fallo, la versión de la aplicación, el sistema operativo, los nombres de las últimas acciones y datos como el intervalo de páginas. No incluye rutas de archivos ni el contenido de los artículos. Puedes desactivar estos informes en Ajustes › Datos.
 - Al pulsar «Enviar», el desarrollador recibe tus comentarios, la versión de la aplicación y el sistema operativo. También recibe tu correo electrónico si decides incluirlo.
-- PaperDuet se conecta a internet para descargar modelos, buscar actualizaciones y enviar diagnósticos, informes de errores y comentarios. En Ajustes › Datos puedes desactivar las consultas a Crossref y arXiv para obtener los autores, el medio y el año de publicación. Si activas la sincronización en la nube de la beta de PaperDuet Pro, los artículos, las traducciones, las anotaciones y las notas se cifran en tu ordenador antes de sincronizarse con los demás equipos en los que hayas iniciado sesión.
+- PaperDuet se conecta a internet para descargar modelos, buscar actualizaciones y enviar diagnósticos, informes de errores y comentarios. En Ajustes › Datos puedes desactivar las consultas a Crossref y arXiv para obtener los autores, el medio y el año de publicación.
 
 ## Registro de cambios
 
