@@ -6,6 +6,20 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.34] - 2026-12-28
+
+### Added
+
+- Local Sync: devices on the same Wi-Fi find each other by a name typed in on each, are paired by comparing four digits, and sync papers, translations, annotations, notes and reading records directly, encrypted, without a server.
+- Cloud Sync through a cloud drive of one's own: iCloud Drive, OneDrive, Google Drive, Dropbox (on a computer), or WebDAV (Nutstore, Nextcloud, a NAS). Everything is encrypted on the device first, with a sync password.
+
+### Changed
+
+- “Me” is redone: translation models, APIs and their use over the last 7 days, sync, and devices. The list of local models shows translation quality and performance cost.
+- All the advanced features of PaperDuet Pro (AI search, summaries, papers grouped by themselves) run on an API of one's own.
+- PaperDuet Pro will be discontinued on January 14, 2027. Until then those with an account can sign in for online translation, summaries, organization and search. Its cloud sync is replaced by Local Sync and Cloud Sync as of this version; what is on a device stays there.
+- Android: “Me” is redrawn, its pages can be swiped, and notices are shown on the phone.
+
 ## [0.8.33] - 2026-12-27
 
 ### Added
