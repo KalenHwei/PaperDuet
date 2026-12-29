@@ -113,10 +113,9 @@
 | --- | --- | --- | --- |
 | [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **（推荐）** | 腾讯混元 | 1.3 GB | 体积小，翻译速度快 |
 | [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | 哔哩哔哩 Index 团队 | 2.1 GB | 针对 PaperDuet 的术语表和翻译检查做了适配 |
-| [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | 腾讯混元 | 1.9 GB | 体积小，翻译速度快 |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | 小牛翻译 NiuTrans | 4.7 GB | 译文更贴近原文措辞 |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | 小牛翻译 NiuTrans | 0.8 GB | 适合配置较低的电脑 |
-| [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | 腾讯混元 | 8.0 GB | 中文译文流畅，建议使用内存不低于 16 GB 的电脑 |
+| [Hy-MT3-7B](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) | 腾讯混元 | 5.1 GB | 中文译文流畅，建议使用内存不低于 16 GB 的电脑 |
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | 文件最小，仅支持译为中文 |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) （实验性） | Google | 4.1 GB | 可用于对比不同模型的译文 |
 
@@ -191,7 +190,7 @@ H、N、1 到 5 作用于选中的文字。Windows 和 Linux 上用 Ctrl 代替 
 
 ### 第一次用，选哪个模型？
 
-建议先试 Hy-MT3-1.8B。如果主要译成中文，电脑内存又有 16 GB 或以上，可以试试 Hy-MT2-7B。本地翻译较慢时，也可以选择 **使用 API** 接入在线服务。
+建议先试 Hy-MT3-1.8B。如果主要译成中文，电脑内存又有 16 GB 或以上，可以试试 Hy-MT3-7B。本地翻译较慢时，也可以选择 **使用 API** 接入在线服务。
 
 ### 已经下载的模型能直接用吗？
 
@@ -222,6 +221,7 @@ H、N、1 到 5 作用于选中的文字。Windows 和 Linux 上用 Ctrl 代替 
 <details>
 <summary>展开历次更新</summary>
 
+- **0.8.35**（2026-12-28）：PaperDuet 0.8.35 来了🎉全新“我的”页面：新增 API 每日用量图表，翻译、同步、设备和通用设置。新增“淡金”主题。阅读模式排版性能大提升。书架可按时间、导入时间、分类或名称排列。手机和平板交互更加顺畅，提升应用流畅性。多设备同步与隐私加密：分类、分组方式和已连接的 API 也会加密同步至各设备；修复同步完成后仍显示“正在同步”的问题。AI 搜索与 AI 聚类使用已连接的 API，不再受所选翻译模型限制。新增本地模型 Hy-MT3-7B，取代 Hy-MT2-7B，体积由 8.0 GB 减至 5.1 GB。同步需要各设备均更新至 0.8.35。安卓版更新请访问官网或 GitHub 主页。
 - **0.8.34**（2026-12-28）：PaperDuet 0.8.34 来了。首先感谢各位这段时间对 PaperDuet 的使用和反馈！因为一些不可抗力，PaperDuet Pro 原先的规划将无法继续进行下去了，目前免费体验的内测 Pro 账户与进阶服务将在 1 月 14 日下线，并将 Pro 功能开放给所有人。即日起 PaperDuet 将作为完全免费的软件继续陪伴大家。今后，您可以通过您的 API 与自己的云上存储实现与当前 PaperDuet Pro 一样的功能，我将尽可能提供简洁、好用的接口与引导让您实现与 PaperDuet Pro 规划中一样的体验。免费用户与本地用户目前不受影响，并和之前一样持续收到我的维护与更新。再次感谢大家的使用与陪伴～新增基于本地局域网的同步：设备连接同一 Wi-Fi 时，论文、译文、批注、笔记和学习记录直接在设备之间同步，不经过服务器。新增云同步：通过您自己的网盘同步，支持 iCloud 云盘、OneDrive、Google Drive、坚果云和 WebDAV，内容在设备上加密后再存入网盘。Android 版支持坚果云和 WebDAV。修改“我的”页面：集中管理翻译模型、API、同步和设备，可查看近 7 天的 API 用量。全面支持 API 驱动 PaperDuet Pro 的所有进阶功能。PaperDuet Pro 将于 2027 年 1 月 14 日停用，其云端同步自本版本起由本地同步和云同步取代。设备上的论文、译文和笔记不受影响。同步需要各设备均更新至 0.8.34。安卓版更新请访问官网或 GitHub 主页。
 - **0.8.33**（2026-12-27）：PaperDuet 0.8.33 迎来 0.8 版本最重要的一次更新！🎉PaperDuet 将在近期全面支持全平台业务：包括移动端 iOS、iPadOS、Android，以及当前支持的 macOS、Windows、Linux。全平台均提供原生编译支持。隆重推出我们自训练的 AI 版面分析模型 PaperDuet Layout (PDL) 0.2.0，大幅强化文章的排版精度、鲁棒性、涉及公式与表格等复杂组件性能。提供 L、M、H 三种参数量模型，可在 设置 › 翻译 › 版面分析 中切换，桌面端默认使用 M，移动端默认使用 L。新增沉浸式阅读模式：字号、字体、行距与背景纸张颜色均可调整。优化按钮逻辑：将页面在双页情况下的链接🔗按钮整合进双页按钮中，现在再次点击双页按钮即可绑定与解绑双页的滚动。为支持移动端的本地翻译需求，新增本地翻译模型 Rikai 0.5B：包括 Android、iOS 与 iPadOS。另外同时支持桌面端平台，现可在 设置 › 模型 中访问与修改。新增删除已下载模型的功能：翻译模型可在 设置 › 模型 中删除，版面模型可在 设置 › 翻译 › 版面分析 中删除。修复论文较多时启动卡顿的问题。修复扫描版双栏论文左右栏混排、上标切碎段落的问题。修复导出 PDF 时部分公式符号丢失的问题。关闭微软 ONNX Runtime 库自带的反馈功能。安卓版更新请访问官网或 GitHub 主页。未来将优先上线 Google Play。
 - **0.8.32**（2026-12-19）：PaperDuet 0.8.32 来了🎉！修复双栏论文中公式较多的段落译文错乱、重叠的问题。修复触控板左右滑动时两栏不同步、卡顿的问题。安卓版更新请访问官网或 GitHub 主页。
@@ -318,6 +318,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## 致谢
 
-PaperDuet 基于 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 构建。翻译模型来自哔哩哔哩 Index 团队（Index-Translate-2B）、腾讯混元（Hy-MT2）、小牛翻译（LMT）和 Google（TranslateGemma），除 TranslateGemma 遵循 [Gemma 使用条款](https://ai.google.dev/gemma/terms)、Rikai（rikai）遵循 rikAI Community License（个人、学校及年收入不超过 30 万美元的公司可免费使用）外均为 Apache-2.0 许可证。完整的许可证文本见应用内“设置 › 关于 › 第三方许可证”。
+PaperDuet 基于 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 构建。翻译模型来自哔哩哔哩 Index 团队（Index-Translate-2B）、腾讯混元（Hy-MT3）、小牛翻译（LMT）和 Google（TranslateGemma），除 TranslateGemma 遵循 [Gemma 使用条款](https://ai.google.dev/gemma/terms)、Rikai（rikai）遵循 rikAI Community License（个人、学校及年收入不超过 30 万美元的公司可免费使用）外均为 Apache-2.0 许可证。完整的许可证文本见应用内“设置 › 关于 › 第三方许可证”。
 
 动图里的论文是 Vaswani 等人的 [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762)。

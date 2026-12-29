@@ -6,6 +6,29 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.35] - 2026-12-28
+
+### Added
+
+- A chart of API usage by day in “Me”.
+- A second theme, Pale Gold, beside the original one; dark mode in new colors.
+- The shelf can be arranged by date, date added, category or name, ascending or descending.
+- Categories, how papers are grouped, related papers and connected APIs (with their keys) sync too, encrypted; an API in use on one device is used on the others.
+- On-device model Hy-MT3-7B (5.1 GB) in place of Hy-MT2-7B (8.0 GB); a copy of the old one already downloaded can still be used.
+
+### Changed
+
+- “Me” is redone on every platform: translation, sync, devices and general settings.
+- Reading mode: figures, tables and formulas are found by PaperDuet Layout, cut out whole and shown with their captions; formulas with subscripts or superscripts are shown as printed.
+- AI search and AI clustering run on the connected API whichever model translates.
+- The shelf by date is in the order papers were last opened.
+- Phones and tablets: an enlarged page can be dragged in any direction with one finger; the three main pages stay loaded and slide; a paper's summary opens as a card.
+
+### Fixed
+
+- Sync kept showing as running after it had finished.
+- The knowledge space turned against the direction of the drag.
+
 ## [0.8.34] - 2026-12-28
 
 ### Added

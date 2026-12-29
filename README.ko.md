@@ -112,10 +112,9 @@
 | --- | --- | --- | --- |
 | [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **(추천)** | Tencent Hunyuan | 1.3 GB | 가볍고 번역 속도가 빠른 모델 |
 | [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | bilibili Index 팀 | 2.1 GB | 이 모델에 맞춰 번역 검토와 용어집 기능을 조정 |
-| [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | Tencent Hunyuan | 1.9 GB | 가볍고 번역 속도가 빠른 모델 |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | NiuTrans | 4.7 GB | 원문 표현을 충실히 살리는 번역 |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | NiuTrans | 0.8 GB | 메모리가 적은 컴퓨터에 적합 |
-| [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | Tencent Hunyuan | 8.0 GB | 자연스러운 중국어 번역에 적합. 메모리 16GB 이상 권장 |
+| [Hy-MT3-7B](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) | Tencent Hunyuan | 5.1 GB | 자연스러운 중국어 번역에 적합. 메모리 16GB 이상 권장 |
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | 가장 작은 모델. 중국어로만 번역 |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) (실험적) | Google | 4.1 GB | Google의 번역 모델을 시험할 때 |
 
@@ -190,7 +189,7 @@ H, N, 1~5는 선택한 텍스트에 적용됩니다. Windows와 Linux에서는 �
 
 ### 어떤 번역 모델을 선택하면 좋을까요?
 
-처음에는 Hy-MT3-1.8B를 권장합니다. 메모리가 16GB 이상인 컴퓨터에서 자연스러운 중국어 번역을 원한다면 Hy-MT2-7B가 적합합니다. 컴퓨터에서 번역 속도가 느리면 ‘API 사용’을 선택할 수도 있습니다.
+처음에는 Hy-MT3-1.8B를 권장합니다. 메모리가 16GB 이상인 컴퓨터에서 자연스러운 중국어 번역을 원한다면 Hy-MT3-7B가 적합합니다. 컴퓨터에서 번역 속도가 느리면 ‘API 사용’을 선택할 수도 있습니다.
 
 ### 이미 내려받은 모델을 쓸 수 있나요?
 
@@ -221,6 +220,7 @@ LM Studio, llama.cpp, Hugging Face를 통해 이미 다운로드한 모델이 �
 <details>
 <summary>이전 업데이트 보기</summary>
 
+- **0.8.35** (2026-12-28): PaperDuet 0.8.35가 나왔습니다🎉 새로워진 ‘내 정보’ 페이지: API 일별 사용량 그래프가 추가되었으며 번역, 동기화, 기기, 일반 설정을 모았습니다. 새 테마 ‘페일 골드’ 추가. 읽기 모드의 레이아웃 성능이 크게 향상되었습니다. 책장을 날짜, 추가한 날짜, 분류, 이름별로 정렬할 수 있습니다. 휴대폰과 태블릿에서 조작이 더 부드러워지고 앱이 더 매끄럽게 작동합니다. 여러 기기 동기화와 개인정보 암호화: 분류, 그룹 방식, 연결된 API도 암호화되어 각 기기에 동기화됩니다. 동기화가 끝난 뒤에도 ‘동기화 중’으로 표시되던 문제를 수정했습니다. AI 검색과 AI 분류는 연결된 API를 사용하며, 선택한 번역 모델의 제한을 받지 않습니다. 로컬 모델 Hy-MT3-7B 추가: Hy-MT2-7B를 대체하며 크기가 8.0 GB에서 5.1 GB로 줄었습니다. 동기화하려면 모든 기기를 0.8.35로 업데이트해야 합니다. Android 버전 업데이트는 공식 웹사이트 또는 GitHub 페이지를 이용해 주세요.
 - **0.8.34** (2026-12-28): PaperDuet 0.8.34가 나왔습니다. 먼저 그동안 PaperDuet을 사용하고 의견을 보내 주셔서 감사합니다! 불가피한 사정으로 PaperDuet Pro의 원래 계획을 더 이상 이어 갈 수 없게 되었습니다. 현재 무료로 체험 중인 베타 Pro 계정과 고급 서비스는 1월 14일에 종료되며, Pro 기능은 모든 분께 개방됩니다. 오늘부터 PaperDuet은 완전한 무료 소프트웨어로 계속 함께하겠습니다. 앞으로는 직접 준비한 API와 클라우드 저장소로 현재 PaperDuet Pro와 같은 기능을 사용할 수 있습니다. PaperDuet Pro에서 계획했던 경험을 그대로 누리실 수 있도록 간결하고 쓰기 쉬운 설정과 안내를 최대한 제공하겠습니다. 무료 사용자와 로컬 모델 사용자는 현재 영향을 받지 않으며, 이전과 같이 유지 보수와 업데이트를 계속 받습니다. PaperDuet과 함께해 주셔서 다시 한번 감사드립니다. 로컬 네트워크를 이용한 동기화(로컬 동기화) 추가: 기기가 같은 Wi-Fi에 연결되어 있으면 논문, 번역문, 주석, 노트, 학습 기록이 서버를 거치지 않고 기기 간에 직접 동기화됩니다. 클라우드 동기화 추가: 사용 중인 클라우드 드라이브(iCloud Drive, OneDrive, Google Drive, WebDAV)로 동기화합니다. 내용은 기기에서 암호화된 후 드라이브에 저장됩니다. Android 버전은 WebDAV를 지원합니다. ‘내 정보’ 페이지 변경: 번역 모델, API, 동기화, 기기를 한곳에서 관리하고 최근 7일간의 API 사용량을 볼 수 있습니다. PaperDuet Pro의 모든 고급 기능을 자신의 API로 사용할 수 있습니다. PaperDuet Pro는 2027년 1월 14일에 종료됩니다. Pro의 클라우드 동기화는 이번 버전부터 로컬 동기화와 클라우드 동기화로 대체됩니다. 기기에 있는 논문, 번역문, 노트는 영향을 받지 않습니다. 동기화하려면 모든 기기를 0.8.34로 업데이트해야 합니다. Android 버전 업데이트는 웹사이트나 GitHub 페이지에서 받으세요.
 - **0.8.33** (2026-12-27): PaperDuet 0.8.33, 0.8 버전에서 가장 중요한 업데이트입니다! 🎉 PaperDuet가 곧 모든 플랫폼을 지원합니다. 현재 지원하는 macOS, Windows, Linux에 더해 iOS, iPadOS, Android까지, 모든 플랫폼에 네이티브 빌드를 제공합니다. 직접 학습한 AI 레이아웃 분석 모델 PaperDuet Layout (PDL) 0.2.0을 선보입니다. 조판의 정확도와 안정성이 크게 높아졌고, 수식과 표 같은 복잡한 요소도 더 잘 처리합니다. L, M, H 세 가지 크기가 있으며 설정 › 번역 › 레이아웃 분석에서 바꿀 수 있습니다. 데스크톱은 M, 모바일은 L이 기본입니다. 몰입형 읽기 모드 추가: 글자 크기, 글꼴, 줄 간격, 배경 종이 색을 조절할 수 있습니다. 버튼 정리: 두 페이지 보기의 연결🔗 버튼을 두 페이지 버튼에 합쳤습니다. 두 페이지 버튼을 한 번 더 누르면 양쪽 스크롤을 연결하거나 해제합니다. 모바일 기기의 로컬 번역을 위해 로컬 번역 모델 Rikai 0.5B를 추가했습니다. Android, iOS, iPadOS는 물론 데스크톱에서도 쓸 수 있으며 설정 › 모델에서 선택합니다. 다운로드한 모델을 삭제할 수 있습니다. 번역 모델은 설정 › 모델에서, 레이아웃 모델은 설정 › 번역 › 레이아웃 분석에서 삭제합니다. 논문이 많을 때 시작이 느려지던 문제를 수정했습니다. 스캔한 2단 논문에서 좌우 단이 섞이고 위 첨자가 문단을 끊던 문제를 수정했습니다. 내보낸 PDF에서 일부 수식 기호가 빠지던 문제를 수정했습니다. Microsoft ONNX Runtime 라이브러리에 내장된 정보 전송(텔레메트리) 기능을 껐습니다. Android 버전 업데이트는 웹사이트나 GitHub 페이지에서 받으세요. 앞으로 Google Play에 먼저 출시할 예정입니다.
 - **0.8.32** (2026-12-19): PaperDuet 0.8.32가 나왔습니다🎉! 2단 논문에서 수식이 많은 문단의 번역문이 뒤섞이고 겹치던 문제를 수정했습니다. 트랙패드로 좌우로 밀 때 두 화면이 어긋나고 끊기던 문제를 수정했습니다. Android 버전 업데이트는 웹사이트나 GitHub 페이지에서 받으세요.
@@ -317,6 +317,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## 감사의 말
 
-PaperDuet는 [Tauri](https://tauri.app), [pdf.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [llama.cpp](https://github.com/ggml-org/llama.cpp), [React](https://react.dev), [Zustand](https://github.com/pmndrs/zustand), [Lucide](https://lucide.dev)로 만들었습니다. 번역 모델은 bilibili Index 팀(Index-Translate-2B), Tencent Hunyuan(Hy-MT2), NiuTrans(LMT), Google(TranslateGemma)이 만들었습니다. TranslateGemma는 [Gemma 이용 약관](https://ai.google.dev/gemma/terms)을, Rikai(rikai)는 rikAI Community License(개인, 학교, 연 매출 30만 달러 이하 기업은 무료)를, 나머지는 Apache-2.0을 따릅니다. 라이선스 전문은 앱 안(설정 › 정보 › 타사 라이선스)에서 볼 수 있습니다.
+PaperDuet는 [Tauri](https://tauri.app), [pdf.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [llama.cpp](https://github.com/ggml-org/llama.cpp), [React](https://react.dev), [Zustand](https://github.com/pmndrs/zustand), [Lucide](https://lucide.dev)로 만들었습니다. 번역 모델은 bilibili Index 팀(Index-Translate-2B), Tencent Hunyuan(Hy-MT3), NiuTrans(LMT), Google(TranslateGemma)이 만들었습니다. TranslateGemma는 [Gemma 이용 약관](https://ai.google.dev/gemma/terms)을, Rikai(rikai)는 rikAI Community License(개인, 학교, 연 매출 30만 달러 이하 기업은 무료)를, 나머지는 Apache-2.0을 따릅니다. 라이선스 전문은 앱 안(설정 › 정보 › 타사 라이선스)에서 볼 수 있습니다.
 
 애니메이션에 나오는 논문은 Vaswani 외의 [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762)입니다.

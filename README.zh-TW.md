@@ -112,10 +112,9 @@
 | --- | --- | --- | --- |
 | [Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) **（推薦）** | 騰訊混元 | 1.3 GB | 檔案小，翻譯速度快 |
 | [Index-Translate-2B](https://huggingface.co/IndexTeam/Index-Translate-2B) | 嗶哩嗶哩 Index 團隊 | 2.1 GB | PaperDuet 已針對此模型調整品質檢查與術語表 |
-| [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | 騰訊混元 | 1.9 GB | 檔案小，翻譯速度快 |
 | [LMT-60-4B](https://huggingface.co/NiuTrans/LMT-60-4B) | 小牛翻譯 NiuTrans | 4.7 GB | 譯文貼近原文 |
 | [LMT-60-0.6B](https://huggingface.co/NiuTrans/LMT-60-0.6B) | 小牛翻譯 NiuTrans | 0.8 GB | 適合記憶體較少的電腦 |
-| [Hy-MT2-7B](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | 騰訊混元 | 8.0 GB | 中文譯文自然流暢，建議搭配 16 GB 以上記憶體 |
+| [Hy-MT3-7B](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) | 騰訊混元 | 5.1 GB | 中文譯文自然流暢，建議搭配 16 GB 以上記憶體 |
 | [Rikai 0.5B](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B) | rikai | 0.3 GB | 檔案最小，僅支援譯為中文 |
 | [TranslateGemma-4B](https://huggingface.co/mradermacher/translategemma-4b-it-GGUF) （實驗性） | Google | 4.1 GB | 可試用 Google 的翻譯模型 |
 
@@ -190,7 +189,7 @@ H、N、1 到 5 作用於選取的文字。Windows 和 Linux 上用 Ctrl 代替 
 
 ### 該選哪個翻譯模型？
 
-建議先試用 Hy-MT3-1.8B。若主要翻成中文，且電腦記憶體有 16 GB 以上，可選 Hy-MT2-7B。若電腦執行本機模型的速度較慢，也可選擇「使用 API」。
+建議先試用 Hy-MT3-1.8B。若主要翻成中文，且電腦記憶體有 16 GB 以上，可選 Hy-MT3-7B。若電腦執行本機模型的速度較慢，也可選擇「使用 API」。
 
 ### 已經下載的模型可以直接用嗎？
 
@@ -221,6 +220,7 @@ H、N、1 到 5 作用於選取的文字。Windows 和 Linux 上用 Ctrl 代替 
 <details>
 <summary>展開歷次更新</summary>
 
+- **0.8.35**（2026-12-28）：PaperDuet 0.8.35 來了🎉全新「我的」頁面：新增 API 每日用量圖表，翻譯、同步、裝置和一般設定。新增「淡金」主題。閱讀模式排版效能大幅提升。書架可按時間、匯入時間、分類或名稱排列。手機和平板互動更加順暢，提升應用程式流暢度。多裝置同步與隱私加密：分類、分組方式和已連接的 API 也會加密同步至各裝置；修正同步完成後仍顯示「正在同步」的問題。AI 搜尋與 AI 聚類使用已連接的 API，不再受所選翻譯模型限制。新增本機模型 Hy-MT3-7B，取代 Hy-MT2-7B，大小由 8.0 GB 減至 5.1 GB。同步需要各裝置均更新至 0.8.35。Android 版更新請前往官網或 GitHub 主頁。
 - **0.8.34**（2026-12-28）：PaperDuet 0.8.34 來了。首先感謝各位這段時間對 PaperDuet 的使用和回饋！因為一些不可抗力，PaperDuet Pro 原先的規劃將無法繼續進行下去了，目前免費體驗的內測 Pro 帳戶與進階服務將在 1 月 14 日下線，並將 Pro 功能開放給所有人。即日起 PaperDuet 將作為完全免費的軟體繼續陪伴大家。今後，您可以透過您的 API 與自己的雲端儲存空間實現與目前 PaperDuet Pro 一樣的功能，我將盡可能提供簡潔、好用的介面與引導，讓您實現與 PaperDuet Pro 規劃中一樣的體驗。免費使用者與本機使用者目前不受影響，並和之前一樣持續收到我的維護與更新。再次感謝大家的使用與陪伴～新增基於區域網路的同步：裝置連接同一 Wi-Fi 時，論文、譯文、註解、筆記和學習記錄直接在裝置之間同步，不經過伺服器。新增雲端同步：透過您自己的雲端硬碟同步，支援 iCloud 雲碟、OneDrive、Google Drive、堅果雲和 WebDAV，內容在裝置上加密後再存入雲端硬碟。Android 版支援堅果雲和 WebDAV。修改「我的」頁面：集中管理翻譯模型、API、同步和裝置，可查看近 7 天的 API 用量。全面支援以 API 驅動 PaperDuet Pro 的所有進階功能。PaperDuet Pro 將於 2027 年 1 月 14 日停用，其雲端同步自本版本起由本機同步和雲端同步取代。裝置上的論文、譯文和筆記不受影響。同步需要各裝置均更新至 0.8.34。Android 版更新請前往官網或 GitHub 主頁。
 - **0.8.33**（2026-12-27）：PaperDuet 0.8.33 迎來 0.8 版本最重要的一次更新！🎉PaperDuet 將在近期全面支援所有平台：包括行動端 iOS、iPadOS、Android，以及目前支援的 macOS、Windows、Linux。所有平台均提供原生編譯版本。隆重推出我們自行訓練的 AI 版面分析模型 PaperDuet Layout (PDL) 0.2.0，大幅提升排版精度與穩健性，以及對公式、表格等複雜元素的處理能力。提供 L、M、H 三種參數量的模型，可在 設定 › 翻譯 › 版面分析 中切換，桌面端預設使用 M，行動端預設使用 L。新增沉浸式閱讀模式：字級、字型、行距與背景紙張顏色均可調整。最佳化按鈕邏輯：將雙頁檢視下的連結🔗按鈕整合進雙頁按鈕，現在再次點擊雙頁按鈕即可綁定或解除兩頁的同步捲動。為滿足行動端的本機翻譯需求，新增本機翻譯模型 Rikai 0.5B，支援 Android、iOS 與 iPadOS，也同時支援桌面端，可在 設定 › 模型 中選用。新增刪除已下載模型的功能：翻譯模型可在 設定 › 模型 中刪除，版面模型可在 設定 › 翻譯 › 版面分析 中刪除。修正論文較多時啟動卡頓的問題。修正掃描版雙欄論文左右欄混排、上標切碎段落的問題。修正匯出 PDF 時部分公式符號遺失的問題。關閉微軟 ONNX Runtime 函式庫內建的回報功能。Android 版更新請前往官網或 GitHub 主頁。未來將優先上架 Google Play。
 - **0.8.32**（2026-12-19）：PaperDuet 0.8.32 來了🎉！修正雙欄論文中公式較多的段落譯文錯亂、重疊的問題。 修正觸控板左右滑動時兩欄不同步、卡頓的問題。 Android 版更新請前往官網或 GitHub 主頁。
@@ -317,6 +317,6 @@ Copyright © 2026 Kalen Yongda Wei.
 
 ## 致謝
 
-PaperDuet 以 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 打造。翻譯模型來自嗶哩嗶哩 Index 團隊（Index-Translate-2B）、騰訊混元（Hy-MT2）、小牛翻譯（LMT）和 Google（TranslateGemma）；除了 TranslateGemma 採用 [Gemma 使用條款](https://ai.google.dev/gemma/terms)、Rikai（rikai）採用 rikAI Community License（個人、學校及年營收不超過 30 萬美元的公司可免費使用）外，其餘都以 Apache-2.0 授權釋出。完整授權條款可以在 App 內查看（設定 › 關於 › 第三方授權條款）。
+PaperDuet 以 [Tauri](https://tauri.app)、[pdf.js](https://mozilla.github.io/pdf.js/)、[pdf-lib](https://pdf-lib.js.org)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[React](https://react.dev)、[Zustand](https://github.com/pmndrs/zustand) 和 [Lucide](https://lucide.dev) 打造。翻譯模型來自嗶哩嗶哩 Index 團隊（Index-Translate-2B）、騰訊混元（Hy-MT3）、小牛翻譯（LMT）和 Google（TranslateGemma）；除了 TranslateGemma 採用 [Gemma 使用條款](https://ai.google.dev/gemma/terms)、Rikai（rikai）採用 rikAI Community License（個人、學校及年營收不超過 30 萬美元的公司可免費使用）外，其餘都以 Apache-2.0 授權釋出。完整授權條款可以在 App 內查看（設定 › 關於 › 第三方授權條款）。
 
 動畫中的論文是 Vaswani 等人的 [_Attention Is All You Need_](https://arxiv.org/abs/1706.03762)。
