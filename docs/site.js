@@ -282,21 +282,21 @@
     const platform = /Android/i.test(navigator.userAgent) ? 3+store : store && onApplePhone ? 3 : /Windows/i.test(navigator.userAgent) ? 1 :
       /Linux/i.test(navigator.userAgent) ? 2 : 0;
     // Short homepage copy. Retain the detailed model notes in the user guide.
-    const edition = ({"en": ["Translate with a local model or your own API key.", "Coming soon", "Fast cloud AI translation", "AI topic clustering", "AI Search", "Cloud sync across devices"],
-      "zh-CN": ["支持本地模型与API。", "即将推出", "高速云端 AI 翻译", "AI 聚类", "AI 检索", "多平台数据云同步"],
-      "zh-TW": ["支援本機模型與 API。", "即將推出", "高速雲端 AI 翻譯", "AI 主題分群", "AI 檢索", "跨平台雲端同步"],
-      "ja": ["ローカルモデルと API に対応しています。", "近日公開", "クラウドでの高速 AI 翻訳", "AI によるトピック別分類", "AI 検索", "デバイス間のクラウド同期"],
-      "ko": ["로컬 모델과 API를 모두 지원합니다.", "출시 예정", "고속 클라우드 AI 번역", "AI 주제별 분류", "AI 검색", "기기 간 클라우드 동기화"],
-      "de": ["Übersetze mit einem lokalen Modell oder deinem eigenen API-Schlüssel.", "Demnächst verfügbar", "Schnelle KI-Übersetzung in der Cloud", "Themengruppen per KI", "KI-Suche", "Cloud-Sync für alle Geräte"],
-      "fr": ["Traduisez avec un modèle local ou votre propre clé API.", "Bientôt disponible", "Traduction rapide par IA dans le cloud", "Classement par thème avec l’IA", "Recherche par IA", "Synchro cloud entre appareils"],
-      "es": ["Traduce con un modelo local o con tu propia clave de API.", "Próximamente", "Traducción rápida con IA en la nube", "Agrupación por temas con IA", "Búsqueda con IA", "Sincronización en la nube entre dispositivos"],
-      "it": ["Traduci con un modello locale o con la tua chiave API.", "In arrivo", "Traduzione rapida con l’IA nel cloud", "Raggruppamento per tema con l’IA", "Ricerca con l’IA", "Sincronizzazione cloud tra dispositivi"],
-      "pl": ["Tłumacz za pomocą lokalnego modelu lub własnego klucza API.", "Już wkrótce", "Szybkie tłumaczenie AI w chmurze", "Grupowanie według tematów z AI", "Wyszukiwanie AI", "Synchronizacja w chmurze między urządzeniami"],
-      "ru": ["Для перевода можно использовать локальную модель или свой ключ API.", "Скоро", "Быстрый перевод с ИИ в облаке", "Группировка по темам с ИИ", "Поиск с ИИ", "Облачная синхронизация между устройствами"]})[lang];
+    const edition = ({"en": "Translate with a local model or your own API key.",
+      "zh-CN": "支持本地模型与API。",
+      "zh-TW": "支援本機模型與 API。",
+      "ja": "ローカルモデルと API に対応しています。",
+      "ko": "로컬 모델과 API를 모두 지원합니다.",
+      "de": "Übersetze mit einem lokalen Modell oder deinem eigenen API-Schlüssel.",
+      "fr": "Traduisez avec un modèle local ou votre propre clé API.",
+      "es": "Traduce con un modelo local o con tu propia clave de API.",
+      "it": "Traduci con un modello locale o con la tua chiave API.",
+      "pl": "Tłumacz za pomocą lokalnego modelu lub własnego klucza API.",
+      "ru": "Для перевода можно использовать локальную модель или свой ключ API."})[lang];
     const annotationTitle = get("h2 .nw:last-child",notes);
     if (annotationTitle && lang==="zh-CN") annotationTitle.textContent="两处留痕。";
     if (annotationTitle && lang==="zh-TW") annotationTitle.textContent="兩處留痕。";
-    get(".text > p:last-child",layout).append((lang.startsWith("zh")||lang==="ja"?"":" ")+edition[0]);
+    get(".text > p:last-child",layout).append((lang.startsWith("zh")||lang==="ja"?"":" ")+edition);
     get(".more .section-title").textContent="What's more";
     all("#models .note").forEach(n=>n.remove());
     const tours = [layout,space,shelf,search,notes,finish].map((section,index)=>{
@@ -1093,104 +1093,6 @@
       updateModels(window.innerHeight);
     });
 
-    // An announcement only. There are no offers or purchase controls in this scene.
-    const announcement=el("section","sunrise");
-    announcement.id="pro";
-    announcement.setAttribute("aria-labelledby","pro-title");
-    const vista=el("div","sunrise-pin");
-    const sun=el("div","sunlight");
-    sun.setAttribute("aria-hidden","true");
-    const air=el("div","rays");
-    air.setAttribute("aria-hidden","true");
-    const proStage=el("div","pro-stage");
-    const gold=el("div","pro-mark");
-    gold.setAttribute("aria-hidden","true");
-    const brandmark=el("div","pro-glyph");
-    gold.append(brandmark);
-    const proTitle=el("h2","pro-title");
-    proTitle.id="pro-title";
-    const product=el("span","pro-product","PaperDuet ");
-    product.append(el("span","gilded","Pro"));
-    const release=el("span","pro-soon",edition[1]);
-    proTitle.append(product,release);
-    const promises=el("ul","pro-abilities");
-
-    // Individual translation, topic, search and sync glyphs share a two-tone pen.
-    const figures=[
-      '<path d="M4 10h20M14 5v5M7 16c2 7 6 11 12 14M21 11C20 19 14 27 5 31"/><path class="glint" d="m21 42 9-23 9 23m-14.5-8h11"/><path class="spark" d="M37 3c.9 5.9 1.7 6.7 7.5 7.6-5.8.8-6.6 1.6-7.5 7.5-.9-5.9-1.7-6.7-7.5-7.5C35.3 9.7 36.1 8.9 37 3Z"/>',
-      '<path class="glint" d="M14.5 15.5 21 22m5 1 9-7m-11 12v7m-12-1 8-7m8 0 8 7M11 16l-3 4m25-9-4-2"/><circle cx="24" cy="25" r="5"/><circle cx="12" cy="12" r="4.8"/><circle cx="10" cy="36" r="3.6"/><circle cx="37" cy="14" r="4.5"/><circle cx="38" cy="36" r="4"/><g class="spark"><circle cx="24" cy="39" r="3.4"/><circle cx="6" cy="23" r="2.7"/><circle cx="25" cy="8" r="3"/></g>',
-      '<path d="M36 19a15.6 15.6 0 1 1-13-13M32 32l10 10"/><path class="glint" d="M13 25a9 9 0 0 0 7 5"/><path class="spark" d="M31 2c1.1 8.7 2.8 10.4 11.5 11.5C33.8 14.6 32.1 16.3 31 25c-1.1-8.7-2.8-10.4-11.5-11.5C28.2 12.4 29.9 10.7 31 2Z"/>',
-      '<path d="M9 32a8.5 8.5 0 0 1 3-16.4A13 13 0 0 1 37.5 18a8 8 0 0 1 2 15"/><path class="glint" d="M14 30a10.5 10.5 0 0 1 18.8-5l.3-5.6m-.3 5.6-5.5.1M34 33a10.5 10.5 0 0 1-18.8 5l-.3 5.6m.3-5.6h5.5"/>'
-    ];
-    figures.forEach((drawing,i)=>{
-      const part=el("li","ability");
-      const illustration=el("span","ability-art");
-      illustration.setAttribute("aria-hidden","true");
-      illustration.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">'+drawing+'</svg>';
-      part.append(illustration,el("span","ability-label",edition[i+2]));
-      promises.append(part);
-    });
-
-    // The embroidery behind the icon is vector artwork, with a separate layer for light.
-    function silk() {
-      // Each strand is tangent to the curve at its centre.
-      let strands="", shine="";
-      for(let i=0;i<=48;i++) {
-        const t=i/48, y=86+301*t, r=140+215*t;
-        strands+='<path d="M-20 '+y+' C313 '+(84+440*t)+' 430 '+(608-339*t)+' 800 '+(428-129*t)+' S1310 '+(46+456*t)+' 1620 '+r+'"/>';
-      }
-      for(let i=0;i<15;i++) {
-        shine+='<path d="M-30 '+(409+i*9)+' C420 '+(177+i*6)+' 438 '+(380+i*6)+' 900 '+(386+i*2)+' S1359 '+(167+i*7)+' 1638 '+(54+i*14)+'"/>';
-      }
-      return '<svg viewBox="0 0 1600 700" preserveAspectRatio="none" fill="none" aria-hidden="true">'+
-        '<defs><linearGradient id="silk-gilt" x2="1" y2="0">'+
-        '<stop stop-color="#f89514" stop-opacity=".36"/><stop offset=".12" stop-color="#fffbeb" stop-opacity=".93"/><stop offset=".31" stop-color="#f9c372" stop-opacity=".4"/><stop offset=".46" stop-color="#fff9c8" stop-opacity=".06"/><stop offset=".55" stop-color="#ffde79" stop-opacity=".02"/><stop offset=".73" stop-color="#ffe6a3"/><stop offset=".88" stop-color="#fffbed"/><stop offset="1" stop-color="#f7980a" stop-opacity=".57"/></linearGradient>'+
-        '<linearGradient id="silk-flare" x2=".2" y2="1"><stop stop-color="#ffae2b" stop-opacity=".16"/><stop offset=".52" stop-color="#ffd777" stop-opacity=".48"/><stop offset="1" stop-color="#fff9e5" stop-opacity=".74"/></linearGradient></defs>'+
-        '<path fill="url(#silk-flare)" d="M-30 74 C314 92 441 581 800 423 S1380 116 1630 132 L1630 355 C1350 486 1170 323 800 301 S302 539 -30 387Z"/>'+
-        '<g stroke="url(#silk-gilt)" stroke-width="1">'+strands+'</g><g stroke="white" opacity=".46" stroke-width=".85">'+shine+'</g></svg>';
-    }
-    air.innerHTML=silk();
-    const flecks=el("div","motes");
-    flecks.setAttribute("aria-hidden","true");
-    for(let i=0;i<54;i++) {
-      const point=el("i",i%8 ? "dust" : "twinkle");
-      const x=2+((i*91+29)%98),y=8+((i*43+5)%70);
-      if ((x>35 && x<65) || (x>25 && x<75 && y>46)) continue;
-      point.style.cssText="left:"+x+"%;top:"+y+"%;--delay:-"+(i*.83%7).toFixed(2)+"s;--glow-size:"+(i%8?2+i%3:12+(i%5)*2)+"px";
-      flecks.append(point);
-    }
-    proStage.append(gold,proTitle,promises);
-    vista.append(sun,air,flecks,proStage);
-    announcement.append(vista);
-    models.after(announcement);
-    const benefits=Array.from(promises.children);
-    let lastProgress=-1,lastExit=-1;
-    function updateSunlight(vh) {
-      const rect=announcement.getBoundingClientRect();
-      const active=rect.top<vh && rect.bottom>0;
-      announcement.classList.toggle("in-sight",active);
-      nav.classList.toggle("champagne",rect.top<48 && rect.bottom>48);
-      if (reduce || !active) return;
-      const compact=vh<=560 || (window.innerWidth<=820 && vh<=670);
-      const t=compact ? 1 : cap01((vh-rect.top)/vh/1.42);
-      const exit=compact ? 0 : phase((vh-rect.bottom)/vh,0,.17);
-      if (exit!==lastExit) {
-        vista.style.setProperty("--dusk",unit(exit));
-        lastExit=exit;
-      }
-      if (t===lastProgress) return;
-      vista.style.setProperty("--dawn",unit(1-phase(t,.56,.705)));
-      lastProgress=t;
-      const show=(part,a,b)=>part.style.setProperty("--rise",unit(phase(t,a,b)));
-      show(sun,.02,.61);
-      show(air,.18,.75);
-      show(flecks,.37,.8);
-      show(gold,.22,.56);
-      show(product,.38,.64);
-      show(release,.46,.70);
-      benefits.forEach((item,i)=>show(item,.51+i*.043,.72+i*.043));
-    }
-
     // One shared lens, with each platform's guide and download travelling together.
     const install = get("#start");
     {
@@ -1314,7 +1216,6 @@
       updateTour(vh);
       updateModels(vh);
       updateBubbles(vh);
-      updateSunlight(vh);
     }
     function queueMotion() {
       if (!frameTick && !unloaded) frameTick=requestAnimationFrame(renderMotion);
