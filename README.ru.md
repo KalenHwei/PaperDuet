@@ -21,6 +21,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Mac-Apple%20silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Скачать для Mac (Apple silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-64%20%D0%B1%D0%B8%D1%82-111111?style=for-the-badge" alt="Скачать для Windows (64 бит)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Linux-64%20%D0%B1%D0%B8%D1%82-111111?style=for-the-badge" alt="Скачать для Linux (64 бит)" height="36"></a>
+  <a href="https://apps.apple.com/app/id6852648445"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%D0%B8%20iPad-111111?style=for-the-badge&logo=appstore&logoColor=white" alt="Скачать для iPhone и iPad в App Store" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Android-64%20%D0%B1%D0%B8%D1%82-111111?style=for-the-badge" alt="Скачать для Android (64 бит)" height="36"></a>
 </p>
 
@@ -29,6 +30,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 и новее на Apple silicon">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 и 11, 64 бит">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 и новее, 64 бит">
+  <img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS-15%2B-111111?style=flat-square" alt="iOS или iPadOS 15 и новее">
   <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 или новее, 64 бит">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Языки перевода: 10 на выбор">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="Лицензия: PolyForm Noncommercial 1.0.0"></a>
@@ -140,6 +142,11 @@
 1. На странице [последнего выпуска](https://github.com/KalenHwei/PaperDuet/releases/latest) скачайте пакет `.deb` для Ubuntu или Debian. Если у вас другой дистрибутив или нет прав администратора, выберите файл `.AppImage`.
 2. Для установки пакета `.deb` выполните в терминале `sudo apt install ./PaperDuet_*_amd64.deb` и откройте PaperDuet из меню приложений. Файл `.AppImage` не требует установки. Выполните `chmod +x PaperDuet_*_amd64.AppImage` и откройте файл.
 3. Выберите модель. PaperDuet использует локальную копию или загрузит модель, если её ещё нет.
+
+**iPhone · iPad**
+
+1. На iPhone или iPad скачайте PaperDuet из [App Store](https://apps.apple.com/app/id6852648445). Нужна iOS или iPadOS 15 либо новее. В материковом Китае и во Франции приложение пока недоступно.
+2. Загрузите локальную модель для перевода без интернета (только на китайский) или подключите сервис перевода с помощью своего ключа API.
 
 **Android**
 

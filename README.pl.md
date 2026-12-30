@@ -21,6 +21,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Pobierz%20na%20Maca-Apple%20silicon-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Pobierz na Maca (Apple silicon)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Pobierz%20na%20Windows-64--bit-111111?style=for-the-badge" alt="Pobierz na Windows (64-bit)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Pobierz%20na%20Linuksa-64--bit-111111?style=for-the-badge" alt="Pobierz na Linuksa (64-bit)" height="36"></a>
+  <a href="https://apps.apple.com/app/id6852648445"><img src="https://img.shields.io/badge/App%20Store-iPhone%20i%20iPad-111111?style=for-the-badge&logo=appstore&logoColor=white" alt="Pobierz na iPhone’a i iPada z App Store" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/Pobierz%20na%20Androida-64--bit-111111?style=for-the-badge" alt="Pobierz na Androida (64-bit)" height="36"></a>
 </p>
 
@@ -29,6 +30,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 lub nowszy, Mac z czipem Apple">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 i 11, wersja 64-bitowa">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 lub nowszy, wersja 64-bitowa">
+  <img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS-15%2B-111111?style=flat-square" alt="iOS lub iPadOS 15 lub nowszy">
   <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 lub nowszy, wersja 64-bitowa">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="Języki tłumaczenia: 10 do wyboru">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="Licencja: PolyForm Noncommercial 1.0.0"></a>
@@ -140,6 +142,11 @@ PaperDuet działa na Macach z czipem Apple M1 lub nowszym i systemem macOS 13.3 
 1. Ze strony [najnowszego wydania](https://github.com/KalenHwei/PaperDuet/releases/latest) pobierz pakiet `.deb` dla Ubuntu lub Debiana. Jeśli używasz innej dystrybucji lub nie masz uprawnień administratora, wybierz plik `.AppImage`.
 2. Aby zainstalować pakiet `.deb`, uruchom `sudo apt install ./PaperDuet_*_amd64.deb` w terminalu i otwórz PaperDuet z menu aplikacji. Plik `.AppImage` otworzysz bez instalacji po wykonaniu polecenia `chmod +x PaperDuet_*_amd64.AppImage`.
 3. Wybierz model. PaperDuet użyje kopii z komputera lub pobierze brakujące pliki.
+
+**iPhone · iPad**
+
+1. Na iPhonie lub iPadzie pobierz PaperDuet z [App Store](https://apps.apple.com/app/id6852648445). Wymagany jest iOS lub iPadOS 15 albo nowszy. Aplikacja nie jest jeszcze dostępna w Chinach kontynentalnych ani we Francji.
+2. Pobierz model lokalny, aby tłumaczyć offline (tylko na chiński), lub podaj własny klucz API.
 
 **Android**
 

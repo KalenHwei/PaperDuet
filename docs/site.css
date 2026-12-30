@@ -783,7 +783,6 @@ body { transition: padding-top 0.4s var(--ease); }
   .choose { min-height:46px; }
   .cover .preview { width:96%; }
   .descend { bottom:15px; gap:1px; font-size:13px; }
-  .choose.expanded .alternates { left:0; }
   .alternates .btn.primary { font-size:14px; }
   .alternates .btn { white-space:normal; text-align:left; }
   .platform-switch button { flex-direction:column; height:74px; justify-content:end; line-height:1.2; gap:10px; }
@@ -1306,7 +1305,7 @@ html:is(:lang(zh),:lang(ja),:lang(ko)) .pearl-label {
   --rim:6px;
   position:relative;
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(var(--tabs,4),minmax(0,1fr));
   gap:0;
   margin:0;
   padding:var(--rim);
@@ -1321,7 +1320,7 @@ html:is(:lang(zh),:lang(ja),:lang(ko)) .pearl-label {
 .platform-lens {
   position:absolute;
   inset:var(--rim) auto var(--rim) var(--rim);
-  width:calc((100% - 2 * var(--rim))/4);
+  width:calc((100% - 2 * var(--rim))/var(--tabs,4));
   border-radius:inherit;
   background:
     radial-gradient(100% 94% at 50% -15%, #fff, transparent),
@@ -1434,6 +1433,7 @@ html:is(:lang(zh),:lang(ja),:lang(ko)) .pearl-label {
     line-height:1.25;
   }
   .guide-glass .platform-switch svg { width:18px; height:18px; }
+  .platform-switch .dot { display:none; }
   .guide-glass .platform-switch .apple { margin-top:0; height:18px; }
   .platform-lens { border-radius:23px; }
   .guide-sheet { padding:27px 13px 15px; }

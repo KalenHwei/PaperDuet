@@ -21,6 +21,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Mac%20%C2%B7%20Apple%20%E6%99%B6%E7%89%87-111111?style=for-the-badge&logo=apple&logoColor=white" alt="下載 Mac 版（Apple 晶片）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Windows%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Windows 版（64 位元）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Linux%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Linux 版（64 位元）" height="36"></a>
+  <a href="https://apps.apple.com/app/id6852648445"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%C2%B7%20iPad-111111?style=for-the-badge&logo=appstore&logoColor=white" alt="在 App Store 下載 iPhone 和 iPad 版" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Android%20%C2%B7%2064%20%E4%BD%8D%E5%85%83-111111?style=for-the-badge" alt="下載 Android 版（64 位元）" height="36"></a>
 </p>
 
@@ -29,6 +30,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 以上，Apple 晶片">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10 和 11，64 位元">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux：Ubuntu 22.04 以上，64 位元">
+  <img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS-15%2B-111111?style=flat-square" alt="iOS / iPadOS 15 以上">
   <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 以上，64 位元">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="譯文語言：十種可選">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="授權：PolyForm Noncommercial 1.0.0"></a>
@@ -140,6 +142,11 @@ Mac 需搭載 Apple 晶片（M1 或後續晶片）並執行 macOS 13.3 以上版
 1. 從 [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) 下載最新版。Ubuntu 或 Debian 請選 `.deb` 檔，其他發行版或沒有管理員權限的使用者請選 `.AppImage` 檔。
 2. 若使用 `.deb` 檔，請在終端機執行 `sudo apt install ./PaperDuet_*_amd64.deb`，再從應用程式選單開啟 PaperDuet。若使用 `.AppImage` 檔，請執行 `chmod +x PaperDuet_*_amd64.AppImage`，再直接開啟檔案。
 3. 選擇翻譯模型。PaperDuet 會先尋找電腦上的模型檔，找不到時才會下載。
+
+**iPhone · iPad**
+
+1. 在 iPhone 或 iPad 上前往 [App Store](https://apps.apple.com/app/id6852648445) 下載，需要 iOS 或 iPadOS 15 以上版本。中國大陸和法國尚未上架。
+2. 下載裝置上的本機模型離線翻譯（僅譯為中文），或輸入自己的 API 金鑰。
 
 **Android**
 

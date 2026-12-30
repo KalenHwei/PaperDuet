@@ -21,6 +21,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Mac%20%C2%B7%20Apple%20%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac 版をダウンロード（Apple シリコン）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Windows%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Windows 版をダウンロード（64 ビット）" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Linux%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Linux 版をダウンロード（64 ビット）" height="36"></a>
+  <a href="https://apps.apple.com/app/id6852648445"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%C2%B7%20iPad-111111?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store で iPhone・iPad 版をダウンロード" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Android%20%C2%B7%2064%20%E3%83%93%E3%83%83%E3%83%88-111111?style=for-the-badge" alt="Android 版をダウンロード（64 ビット）" height="36"></a>
 </p>
 
@@ -29,6 +30,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="macOS 13.3 以降、Apple シリコン">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10・11、64 ビット">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux：Ubuntu 22.04 以降、64 ビット">
+  <img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS-15%2B-111111?style=flat-square" alt="iOS / iPadOS 15 以降">
   <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 以降、64 ビット">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="訳文の言語：10 種類から選択">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="ライセンス：PolyForm Noncommercial 1.0.0"></a>
@@ -140,6 +142,11 @@ Mac は Apple シリコン（M1 以降）搭載で macOS 13.3 以降、Windows �
 1. [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest) から、Ubuntu と Debian では `.deb`、それ以外の環境や管理者権限がない場合は `.AppImage` をダウンロードします。
 2. `.deb` はターミナルで `sudo apt install ./PaperDuet_*_amd64.deb` を実行し、アプリケーションメニューから開きます。`.AppImage` は `chmod +x PaperDuet_*_amd64.AppImage` を実行してからファイルを直接開きます。
 3. 翻訳モデルを選びます。ダウンロード済みのモデルがあればそれを使い、なければダウンロードします。
+
+**iPhone · iPad**
+
+1. iPhone または iPad で [App Store](https://apps.apple.com/app/id6852648445) からダウンロードします。iOS または iPadOS 15 以降が必要です。中国本土とフランスではまだ配信していません。
+2. 端末用のローカルモデルをダウンロードしてオフラインで翻訳する（中国語のみ）か、お使いの API に接続します。
 
 **Android**
 

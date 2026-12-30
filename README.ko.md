@@ -21,6 +21,7 @@
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Mac%20%C2%B7%20Apple%20%EC%8B%A4%EB%A6%AC%EC%BD%98-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac용 다운로드(Apple 실리콘)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Windows용 다운로드(64비트)" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Linux%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Linux용 다운로드(64비트)" height="36"></a>
+  <a href="https://apps.apple.com/app/id6852648445"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%C2%B7%20iPad-111111?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store에서 iPhone 및 iPad용 다운로드" height="36"></a>
   <a href="https://github.com/KalenHwei/PaperDuet/releases/latest"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Android%20%C2%B7%2064%EB%B9%84%ED%8A%B8-111111?style=for-the-badge" alt="Android용 다운로드(64비트)" height="36"></a>
 </p>
 
@@ -29,6 +30,7 @@
   <img src="https://img.shields.io/badge/macOS-13.3%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square" alt="Apple 실리콘, macOS 13.3 이상">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%C2%B7%2064--bit-111111?style=flat-square" alt="Windows 10·11, 64비트">
   <img src="https://img.shields.io/badge/Linux-Ubuntu%2022.04%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Linux: Ubuntu 22.04 이상, 64비트">
+  <img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS-15%2B-111111?style=flat-square" alt="iOS / iPadOS 15 이상">
   <img src="https://img.shields.io/badge/Android-7%2B%20%C2%B7%2064--bit-111111?style=flat-square" alt="Android 7 이상, 64비트">
   <img src="https://img.shields.io/badge/languages-10_to_translate_into-111111?style=flat-square" alt="번역 언어: 10가지 중 선택">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-111111?style=flat-square" alt="라이선스: PolyForm Noncommercial 1.0.0"></a>
@@ -140,6 +142,11 @@ Mac은 Apple 실리콘(M1 이상)과 macOS 13.3 이상이 필요합니다. Windo
 1. [Releases](https://github.com/KalenHwei/PaperDuet/releases/latest)에서 Ubuntu와 Debian용 설치 파일인 `.deb`를 다운로드합니다. 다른 배포판을 쓰거나 관리자 권한이 없으면 `.AppImage`를 선택합니다.
 2. `.deb` 파일은 터미널에서 `sudo apt install ./PaperDuet_*_amd64.deb`를 실행해 설치한 뒤 앱 메뉴에서 엽니다. `.AppImage` 파일은 `chmod +x PaperDuet_*_amd64.AppImage`를 실행한 뒤 바로 엽니다.
 3. 번역 모델을 선택합니다. 다운로드해 둔 모델이 있으면 해당 파일을 사용하고, 없으면 새로 다운로드합니다.
+
+**iPhone · iPad**
+
+1. iPhone이나 iPad에서 [App Store](https://apps.apple.com/app/id6852648445)를 열어 다운로드합니다. iOS 또는 iPadOS 15 이상이 필요하며, 중국 본토와 프랑스에서는 아직 제공되지 않습니다.
+2. 기기용 로컬 모델을 다운로드해 오프라인으로 번역하거나(중국어로만), 사용 중인 API를 연결합니다.
 
 **Android**
 

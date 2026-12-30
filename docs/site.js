@@ -2,6 +2,9 @@
 (function () {
   var root = document.documentElement;
   root.classList.add("js");
+  // An iPhone, or an iPad (which calls itself a Mac, but has a touch screen).
+  var onApplePhone = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var io, vo, cleanupMotion;
   var videos = document.querySelectorAll(".frame video");
@@ -274,7 +277,9 @@
     const opening = get(".hero-shot");
     const prologue = get("video", opening);
     const lang = root.lang;
-    const platform = /Android/i.test(navigator.userAgent) ? 3 : /Windows/i.test(navigator.userAgent) ? 1 :
+    // (The iPhone and iPad app comes before Android's; paperduet.com.cn does not have it.)
+    const store = get(".js-dl-ios") ? 1 : 0;
+    const platform = /Android/i.test(navigator.userAgent) ? 3+store : store && onApplePhone ? 3 : /Windows/i.test(navigator.userAgent) ? 1 :
       /Linux/i.test(navigator.userAgent) ? 2 : 0;
     // Short homepage copy. Retain the detailed model notes in the user guide.
     const edition = ({"en": ["Translate with a local model or your own API key.", "Coming soon", "Fast cloud AI translation", "AI topic clustering", "AI Search", "Cloud sync across devices"],
@@ -1208,6 +1213,7 @@
       switcher.setAttribute("aria-labelledby",heading.id);
       lens.setAttribute("aria-hidden","true");
       switcher.append(lens);
+      switcher.style.setProperty("--tabs",osLabels.length);
       content.append(switcher,viewport);
 
       function chooseOS(i) {
@@ -1260,7 +1266,7 @@
         sheet.setAttribute("role","tabpanel");
         sheet.setAttribute("aria-labelledby",tab.id);
         sheet.append(directions[i]);
-        if (i===3) sheet.append(androidUpdates);
+        if (i===osLabels.length-1) sheet.append(androidUpdates);
         const action=el("div","install-button");
         action.append(installers[i].cloneNode(true));
         sheet.append(action);
@@ -1382,6 +1388,8 @@
   // the one in the top bar follows the visitor's system), and show its version.
   var onWindows = /Windows/i.test(navigator.userAgent);
   var onAndroid = /Android/i.test(navigator.userAgent);
+  var store = onApplePhone && document.querySelector(".js-dl-ios");
+  if (store) document.querySelectorAll(".js-dl-auto").forEach(function (a) { a.href = store.href; });
   var onLinux = /Linux/i.test(navigator.userAgent) && !onAndroid;
   var point = function (sel, href) {
     if (href) document.querySelectorAll(sel).forEach(function (a) { a.href = href; });
@@ -1391,7 +1399,7 @@
     point(".js-dl-win", exe);
     point(".js-dl-linux", deb);
     point(".js-dl-android", apk);
-    point(".js-dl-auto", onAndroid && apk ? apk : onWindows ? exe : onLinux ? deb : dmg);
+    if (!store) point(".js-dl-auto", onAndroid && apk ? apk : onWindows ? exe : onLinux ? deb : dmg);
     if (version) document.querySelectorAll(".js-ver").forEach(function (s) { s.textContent = " \u00b7 v" + version; });
   };
   // The copy in mainland China (paperduet.com.cn) reads its own list, written when a version is uploaded
