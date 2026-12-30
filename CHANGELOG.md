@@ -6,6 +6,28 @@ All notable changes to PaperDuet are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.8.36] - 2026-12-30
+
+### Added
+
+- Phones and tablets ask once whether anonymous usage data may be shared, as the desktop app does; nothing is sent unless agreed to.
+
+### Changed
+
+- Side-by-side PDFs keep the links of both sides: web addresses, and links within the paper, which lead to the same side.
+- Exported files are named after the paper, with what they are after the name, and go straight into the chosen folder.
+- Side-by-side PDFs are about half the size: what both sides share is stored once.
+- Scrolling two columns on a tablet is smoother.
+- Knowledge space on phones and tablets: a category tapped lists its papers; a tap on an empty area clears the selection.
+- The side panel stays open until its button is pressed.
+- A translated title is aligned as the original is.
+- The first-launch count includes the name of the platform (such as Windows or Android) with the app version.
+
+### Fixed
+
+- Characters pulled far apart in justified paragraphs with a long web address.
+- A local model already downloaded kept showing as loading.
+
 ## [0.8.35] - 2026-12-28
 
 ### Added
